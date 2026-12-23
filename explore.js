@@ -22,7 +22,7 @@ function explorer({pop, onmove}){
     const r=d3.hierarchy({x:n,k:n.show.map(x=>({x,k:(x.show||[]).map(y=>({x:y}))}))},d=>d.k).sum(d=>d.k&&d.k.length?0:Math.max(d.x.v,0));
     /* parents with children that do not add up exactly still get their own printed size */
     r.children.forEach(c=>{const s=c.value;c.value=c.data.x.v;(c.children||[]).forEach(g=>g.value*=c.value/(s||1))});r.value=r.children.reduce((s,c)=>s+c.value,0);r.sort((a,b)=>(!!a.data.x.more-!!b.data.x.more)||b.value-a.value);
-    return d3.treemap().paddingTop(d=>d.depth===1&&d.children?label(d.data.x,d.x1-d.x0,d.y1-d.y0).room:0).size([w,h]).tile(d3.treemapSquarify.ratio(1.25)).round(true)(r).children}
+    return d3.treemap().paddingTop(d=>d.depth===1&&d.children?label(d.data.x,d.x1-d.x0,d.y1-d.y0).room:0).paddingRight(d=>d.depth===1?3:0).paddingBottom(d=>d.depth===1?3:0).size([w,h]).tile(d3.treemapSquarify.ratio(1.25)).round(true)(r).children}
   /* biggest type that fits the piece without breaking a word; no label if even 13px will not fit */
   const pen=document.createElement('canvas').getContext('2d'),wide=(t,f)=>{pen.font=`700 ${f}px Figtree,system-ui,sans-serif`;return pen.measureText(t).width+1};
   const brief=v=>money(v).replace(' billion','B').replace(' million','M');
@@ -39,7 +39,7 @@ function explorer({pop, onmove}){
   function tiles(n){const L=el('div','layer');
     for(const c of layout(n)){const x=c.data.x,w=c.x1-c.x0,h=c.y1-c.y0,b=el('button','piece'+(x.show?' opens':''));b.type='button';b.c=c;b.n=x;b.style.setProperty('--c',color(x));put(b,c.x0+1.5,c.y0+1.5,w-3,h-3);
       b.setAttribute('aria-label',`${x.n}, ${money(x.v)}, ${share(x.v,n.v)} of ${n.n}${x.show?'. Open':''}`);
-      if(c.children&&label(x,w,h).room)for(const g of c.children){const s=el('i');put(s,g.x0-c.x0,g.y0-c.y0,g.x1-g.x0,g.y1-g.y0);b.append(s)}
+      if(c.children&&label(x,w,h).room)for(const g of c.children){const s=el('i');s.n=g.data.x;put(s,g.x0-c.x0,g.y0-c.y0,g.x1-g.x0,g.y1-g.y0);b.append(s)}
       const t=label(x,w,h);if(t.f){const s=el('span'),name=el('b','',t.name);if(t.side)s.className='side';s.style.fontSize=t.f+'px';name.style.webkitLineClamp=t.lines;s.append(name);if(t.text)s.append(el('small','',t.text));b.append(s)}
       if(x===pick)b.classList.add('on');L.append(b)}
     return L}
@@ -90,7 +90,7 @@ function explorer({pop, onmove}){
     if(k.some(x=>x.v<0))O.append(el('li','soft small note','Negative amounts are corrections or refunds. They can’t be drawn as pieces.'))}
 
   box.addEventListener('click',e=>{const b=e.target.closest('.piece');if(!b||box.classList.contains('moving'))return;const f=b.matches(':focus-visible');go(b.n);if(f)(layer.querySelector('.on')||layer.firstChild)?.focus()});
-  box.addEventListener('pointermove',e=>{const b=e.target.closest('.piece');if(b&&e.pointerType==='mouse')tip(`${b.n.n}\n${money(b.n.v)}, ${share(b.n.v,at.v)} of ${at.n}`+(b.n.show?'\nClick to break it open':''),e);else $('tip').style.opacity=0});
+  box.addEventListener('pointermove',e=>{const b=e.target.closest('.piece');const n=e.target.n||b?.n;if(b&&e.pointerType==='mouse')tip(`${n.n}\n${money(n.v)}, ${share(n.v,n===b.n?at.v:b.n.v)} of ${n===b.n?at.n:b.n.n}`+(b.n.show?`\nClick to open ${n===b.n?'it':b.n.n}`:''),e);else $('tip').style.opacity=0});
   box.addEventListener('pointerleave',()=>$('tip').style.opacity=0);box.addEventListener('click',()=>$('tip').style.opacity=0);
   $('back').onclick=()=>go(parent(pick||at));
   addEventListener('keydown',e=>{if(e.key==='Escape'&&(pick||at!==TREE)&&$('explore').contains(document.activeElement)&&document.activeElement!==$('find'))go(parent(pick||at))});

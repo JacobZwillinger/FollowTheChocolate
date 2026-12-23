@@ -21,6 +21,10 @@ It is a static site with no build tools. The only library is `d3-hierarchy`, loa
 - `python3 scripts/build_tree.py` checks that activities add up to programs, programs to agencies, and agencies to the audited $17,652,203 thousand. It stops if they don't. Then it writes `tree.js`.
 - `explore.js` draws the chart. Every piece has a link, such as `#ht0` or `#human`.
 
+## Other cities
+
+`cities/` has a page for each of the 20 biggest US cities. `scripts/extract_census.py` gets the Census figures used to compare them, `scripts/cities/` has one script and the file format for each city's own budget, and `python3 scripts/build_cities.py` checks everything and writes the pages.
+
 ## Things to know
 
 - The chart uses the city's budget accounting ($17.7 billion). The 30-year comparisons use governmental-fund accounting ($19.6 billion). Don't mix the two.

@@ -1,0 +1,6151 @@
+{
+"ID0": {
+"short": "Business Improvement Districts",
+"desc": "Mostly money collected from properties in business districts and handed back to those districts, which decide the rates and how it is spent.",
+"ask": "What results does each business improvement district report to the public for the money it receives?",
+"items": {
+"EC0040": [
+"Business district payments",
+"Payments to business improvement districts across the city, such as Downtown, Georgetown and Anacostia."
+],
+"R04001": [
+"Money returned to business districts",
+"The city collects each district's special assessment with property taxes, then passes the money back."
+]
+}
+},
+"BX0": {
+"short": "Arts and Humanities Commission",
+"desc": "Grants to artists, theaters, museums, arts teachers and neighborhood groups, plus murals and sculptures in public places.",
+"ask": "How are operating grants divided between large arts institutions and small neighborhood groups?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP010": [
+"Managing grants",
+"Staff who run the grant competitions and oversee awards."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the commission."
+],
+"AMP023": [
+"Resource management",
+""
+],
+"AMP028": [
+"Public affairs",
+"Communicating with residents, artists and the press."
+],
+"AMP030": [
+"Leadership office",
+"The executive staff who direct the commission."
+],
+"EC0006": [
+"Arts grants and public art",
+"Competitive grants to artists and arts groups, and art placed in public spaces."
+],
+"R00601": [
+"Arts education",
+"Grants for arts programs for students and older adults, including field trips to performances and exhibits."
+],
+"R00603": [
+"Small building grants",
+"Grants to help arts groups buy or renovate their spaces."
+],
+"R00604": [
+"Humanities grants",
+"Grants for local history and cultural understanding, awarded through a DC grant-making organization."
+],
+"R00606": [
+"Artists and neighborhood projects",
+"Grants to individual DC artists and to groups running arts projects in neighborhoods."
+],
+"R00607": [
+"Public art",
+"Murals, sculptures and other temporary or permanent art in public places."
+],
+"R00608": [
+"Operating grants for arts groups",
+"Grants that help nonprofit arts and humanities groups cover their general operating costs."
+],
+"R00609": [
+"Large building grants",
+"Bigger grants for arts groups to improve major facilities they own or lease long term."
+]
+}
+},
+"DB0": {
+"short": "Housing Department",
+"desc": "Helps residents buy and repair homes, finances affordable housing, and oversees rent control and condo conversions.",
+"ask": "How many first-time buyers received down payment help in fiscal 2025, and how many who applied were not served?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Budgeting, accounting and financial management for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP004": [
+"Checking compliance",
+"Monitoring whether contracts and grants, including federal ones, follow the rules."
+],
+"AMP012": [
+"Computers and IT",
+"Technology systems and support for the department."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the department."
+],
+"AMP019": [
+"Buildings and property",
+"Managing the department's offices, property and supplies."
+],
+"AMP030": [
+"Leadership office",
+"The executive staff who direct the department."
+],
+"EC0019": [
+"Creating affordable housing",
+"Financing for affordable rentals, homes for sale and community facilities."
+],
+"R01901": [
+"Financing for housing projects",
+"Financing for nonprofit and for-profit developers building affordable homes, plus oversight of those projects."
+],
+"EC0020": [
+"Homebuyer and neighborhood help",
+"Help for homebuyers and tenants, and for small businesses in neighborhoods."
+],
+"R02002": [
+"Help buying a first home",
+"Down payment and closing cost help for lower-income first-time buyers and for DC government employees."
+],
+"R02003": [
+"Storefront improvements",
+"Work to improve the fronts of neighborhood businesses."
+],
+"R02004": [
+"Housing counseling",
+"Counseling for tenants, homeowners and people hoping to buy a home."
+],
+"R02006": [
+"Small business advice",
+"Technical help for small businesses, in support of the department's programs."
+],
+"EC0021": [
+"Preserving affordable housing",
+"Keeping existing homes affordable and in safe condition."
+],
+"R02102": [
+"Home repairs",
+"Helps households pay for repairs that fix housing code violations, such as plumbing, wiring or heating."
+],
+"R02104": [
+"Saving affordable buildings",
+"Funds short-term financing to buy or repair buildings so their homes stay affordable."
+],
+"EC0022": [
+"Rent control and housing rules",
+"Oversees rent control, condo conversions and required affordable units."
+],
+"R02201": [
+"Condo conversions and tenant purchase",
+"Oversees tenants' right to buy their building and the conversion of rentals to condos or co-ops."
+],
+"R02202": [
+"Affordable units in new buildings",
+"Runs the rules requiring some new developments to include affordable units."
+],
+"R02203": [
+"Rent control",
+"Runs the rent stabilization program, handles landlord and tenant petitions, and keeps rental records."
+]
+}
+},
+"EN0": {
+"short": "Small Business Department",
+"desc": "Helps local small businesses start, grow and win government contracts, and funds Main Street groups and sidewalk cleaning crews.",
+"ask": "How are the neighborhoods served by Clean Teams and Main Streets chosen, and which commercial corridors are not covered?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP012": [
+"Computers and IT",
+"Technology systems and support for the department."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the department."
+],
+"AMP029": [
+"Day-to-day operations",
+"Managing the department's daily operations."
+],
+"EC0030": [
+"Business training and financing help",
+"Classes, coaching and connections to lenders for DC businesses."
+],
+"R03001": [
+"Business coaching and loan readiness",
+"Workshops, one-on-one counseling and help preparing for loans and city contracts."
+],
+"EC0031": [
+"Enforcing small business goals",
+"Checks that agencies and contractors meet their small business spending goals."
+],
+"R03101": [
+"Monitoring agencies and contractors",
+"Tracks whether city agencies and prime contractors spend the required share with small businesses."
+],
+"EC0032": [
+"Certifying local businesses",
+"Registers local businesses for an edge when bidding on city contracts."
+],
+"R03201": [
+"Certification reviews",
+"Registers eligible businesses so they receive preference points on city contracts."
+],
+"EC0033": [
+"Neighborhood business corridors",
+"Supports shopping streets with cleaning crews and Main Street groups."
+],
+"R03301": [
+"Clean Teams",
+"Crews that remove litter, graffiti and illegal signs along commercial streets."
+],
+"R03302": [
+"Main Streets",
+"Funding to help neighborhoods attract shops, keep them open and improve storefronts and streetscapes."
+],
+"EC0034": [
+"Support for entrepreneurs",
+"Training, grants and advice aimed at removing barriers to starting a business."
+],
+"R03401": [
+"Entrepreneur grants and training",
+"Runs grant, training and technical help programs for local businesses and entrepreneurs."
+],
+"EC0035": [
+"Help winning federal contracts",
+"Prepares DC small businesses to compete for federal government work."
+],
+"R03501": [
+"Federal contracting advice",
+"Advice for small businesses seeking federal contracts."
+]
+}
+},
+"HY0": {
+"short": "Housing Authority & Rent Vouchers",
+"desc": "City money sent to the DC Housing Authority, mostly for vouchers that help extremely low-income households pay rent.",
+"ask": "How many households used a city-funded voucher in fiscal 2025, and how many funded vouchers went unused?",
+"items": {
+"EC0039": [
+"Rent help and public housing",
+"City payments to the DC Housing Authority for rental help and public housing safety."
+],
+"R03903": [
+"Public housing safety",
+"Supports the Housing Authority's public safety force in and around public housing."
+],
+"R03904": [
+"Other affordable housing payments",
+""
+],
+"R03905": [
+"Local rent vouchers",
+"City-funded vouchers that help extremely low-income people pay rent, similar to the federal voucher program."
+],
+"R03906": [
+"Rent help for current tenants",
+"Continued rental help for low-income households that are already housed."
+]
+}
+},
+"HP0": {
+"short": "Trust Fund Top-Up",
+"desc": "Extra money the city moves from its general budget into the Housing Production Trust Fund. It is a transfer; the fund itself then spends the money on housing.",
+"items": {
+"EC0038": [
+"Transfer to the housing trust fund",
+"General budget money moved into the Housing Production Trust Fund, on top of the fund's own share of deed taxes."
+]
+}
+},
+"CI0": {
+"short": "Cable TV, Film and Music Office",
+"desc": "Runs the city's TV channels, including live coverage of the DC Council, and supports film and entertainment production in the city.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Budgeting, accounting and financial management for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the office is doing."
+],
+"AMP023": [
+"Resource management",
+""
+],
+"EC0008": [
+"Film production",
+"Encourages film and TV productions to shoot in DC and helps them once they are here."
+],
+"R00801": [
+"Film and TV rebates",
+"Runs the rebate program for productions made in DC and shares information about local crews and studios."
+],
+"EC0009": [
+"City television",
+"Around-the-clock programming on the city's own channels."
+],
+"R00901": [
+"City TV channels",
+"Coverage of Council hearings, mayoral events and public meetings, plus educational programs."
+]
+}
+},
+"BD0": {
+"short": "Office of Planning",
+"desc": "Plans how the city's neighborhoods grow, reviews development proposals, and protects historic places.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP030": [
+"Leadership office",
+"The executive staff who direct the office."
+],
+"EC0001": [
+"Citywide plans and data",
+"Long-range planning for the whole city, and the maps and data behind it."
+],
+"R00101": [
+"Citywide planning",
+"Long-range planning on citywide topics such as housing and public facilities."
+],
+"R00102": [
+"Maps, census and data",
+"Population, housing and economic data and maps used in planning decisions."
+],
+"EC0002": [
+"Neighborhood plans and design",
+"Plans for individual neighborhoods and the design of public spaces."
+],
+"R00201": [
+"Neighborhood planning",
+"Small area plans, design guidelines and public space plans for specific neighborhoods."
+],
+"R00202": [
+"Urban design",
+"Design advice and projects that shape public spaces and new development."
+],
+"EC0003": [
+"Project review and historic places",
+"Reviews development proposals and protects historic buildings."
+],
+"R00301": [
+"Reviewing development proposals",
+"Advises the city's zoning boards on proposed projects and zoning changes."
+],
+"R00302": [
+"Historic preservation",
+"Identifies and protects historic properties and advises owners on changes to them."
+]
+}
+},
+"EB0": {
+"short": "Economic Development Office",
+"desc": "The deputy mayor's office that works to attract businesses, funds small business grants, and redevelops city-owned land.",
+"ask": "What jobs, tax revenue or housing did the businesses and projects given incentives promise, and what has been delivered?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP003": [
+"Communications",
+"Sharing information with residents, businesses and the press."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Staff who buy goods and services for the office."
+],
+"AMP011": [
+"Human resources",
+"Hiring and personnel support for the office."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the office."
+],
+"AMP030": [
+"Leadership office",
+"The executive staff who direct the office."
+],
+"EC0027": [
+"Attracting and supporting businesses",
+"Grants, incentives and outreach to bring in and keep businesses and jobs."
+],
+"R02701": [
+"Business development",
+"Works to attract and keep businesses and support entrepreneurs."
+],
+"R02702": [
+"Great Streets grants",
+"Grants for small businesses to improve their space, and investments in shopping areas."
+],
+"R02705": [
+"Incentives and sponsorships",
+"Incentives and recruitment programs to attract businesses, keep them here and create jobs."
+],
+"R02706": [
+"DC Economic Partnership",
+"Supports a nonprofit that promotes DC to businesses, entrepreneurs and developers."
+],
+"EC0028": [
+"Tax-exempt bonds for others",
+"Helps businesses and nonprofits borrow through tax-exempt bonds."
+],
+"R02801": [
+"Running the bond program",
+"Helps borrowers use tax-exempt bonds to build, renovate or buy equipment."
+],
+"EC0029": [
+"Real estate development",
+"Development projects meant to add affordable housing, jobs and community amenities."
+],
+"R02901": [
+"Developing city-owned sites",
+"Manages the city's portfolio of real estate development projects."
+],
+"R02902": [
+"Project financing",
+"Financing for development, infrastructure and other community improvement projects."
+],
+"R02903": [
+"New Communities",
+"Redevelops severely distressed subsidized housing into mixed-income neighborhoods."
+]
+}
+},
+"CQ0": {
+"short": "Tenant Advocate",
+"desc": "Gives tenants legal advice and representation, teaches them their rights, and houses people forced out by fires, floods or building closures.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Budgeting, accounting and financial management for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the office is doing."
+],
+"EC0011": [
+"Emergency housing",
+"Short-term help for tenants suddenly forced from their homes."
+],
+"R01101": [
+"Hotel stays and moving help",
+"Temporary housing, packing, moving and storage for tenants displaced by fires, floods or closures."
+],
+"EC0012": [
+"Help for tenants",
+"Advice, legal help, education and advocacy for renters."
+],
+"R01203": [
+"Teaching tenants their rights",
+"Workshops, presentations and materials on rental housing law."
+],
+"R01204": [
+"Lawyers for tenants",
+"Represents tenants in selected court and administrative cases."
+]
+}
+},
+"BJ0": {
+"short": "Office of Zoning",
+"desc": "Supports the two boards that decide zoning cases and helps the public take part in them.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Budgeting, accounting and financial management for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"EC0005": [
+"Zoning cases and public help",
+"Information and services for residents, applicants and the city's zoning boards."
+],
+"R00502": [
+"Support for the zoning boards",
+"Staff and technical help for the Zoning Commission and the Board of Zoning Adjustment, plus public outreach."
+]
+}
+},
+"DA0": {
+"short": "Property Tax Appeals Commission",
+"desc": "Hears appeals from property owners who believe the city set their property's taxable value wrong.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Budgeting, accounting and financial management for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other office work that supports the agency's programs."
+],
+"EC0017": [
+"Property tax appeals",
+"A second chance to challenge a property assessment before going to court."
+],
+"R01701": [
+"Hearing and deciding appeals",
+"Schedules hearings, inspects properties when needed and issues decisions."
+]
+}
+},
+"DR0": {
+"short": "Rental Housing Commission",
+"desc": "Writes the rules for the city's rent law, sets the yearly rent control adjustment and decides appeals in rent cases.",
+"items": {
+"EC0026": [
+"Rent rules and appeals",
+"Carries out the city's Rental Housing Act."
+],
+"R02601": [
+"Rent rules, increases and appeals",
+"Issues rental housing rules, certifies the yearly rent adjustment and decides appeals."
+]
+}
+},
+"UZ0": {
+"short": "Housing Production Trust Fund",
+"desc": "The city's fund for building and preserving affordable housing, paid out as loans and grants. Its money comes from a share of deed taxes plus any general budget top-ups.",
+"ask": "How many homes did the fund's spending complete, at what income levels, and how much of the money is expected to be repaid?",
+"items": {
+"AMP000": [
+"Running the fund",
+"Staff and other costs of managing the fund."
+],
+"AMP030": [
+"Fund staff and administration",
+"Housing Department staff and office costs charged to the fund."
+],
+"EC0053": [
+"Building affordable housing",
+"Funding for new affordable rentals and homes for sale."
+],
+"R05301": [
+"Apartment buildings",
+"Competitive financing for nonprofit and for-profit developers of affordable housing, plus project oversight."
+],
+"R05302": [
+"Vacant and blighted homes",
+"Gets vacant or run-down homes repaired, sold and lived in again."
+],
+"EC0054": [
+"Preserving affordable homes",
+"Helps tenants and owners buy and repair existing affordable housing."
+],
+"R05401": [
+"Home repairs",
+"Loans or grants to households for repairs that fix housing code violations."
+]
+}
+},
+"DS0": {
+"short": "Paying Back City Bonds",
+"desc": "Yearly principal and interest on money the city borrowed, mostly through long-term bonds for things like schools, roads and buildings.",
+"ask": "How much of each year's payment is interest, and how will planned borrowing change future payments?",
+"items": {}
+},
+"DT0": {
+"short": "Older Housing Bond Payments",
+"desc": "Payments on bonds sold for the New Communities housing redevelopment program, covered by a share of deed taxes.",
+"items": {}
+},
+"ZB0": {
+"short": "Cost of Issuing Bonds",
+"desc": "The fees and other costs of selling new city bonds, separate from repaying the money borrowed.",
+"items": {}
+},
+"ZC0": {
+"short": "Short-Term Borrowing Costs",
+"desc": "The cost of short-term borrowing the city uses to start capital projects before long-term bonds are sold to replace it.",
+"items": {}
+},
+"KZ0": {
+"short": "Highway Fund Transfer",
+"desc": "Fuel tax and street-use fee revenue moved into the city's highway fund, where it provides the local match for federal road money.",
+"ask": "Which road and bridge projects used this local match, and how much federal money came with it?",
+"items": {
+"CO0023": [
+"Transfer to the highway fund",
+"Moves fuel tax and street-use fees out of the general budget to the highway fund."
+],
+"C02301": [
+"Fuel tax and street-use fees",
+"Money set aside for the local share of federally supported road projects."
+]
+}
+},
+"PA0": {
+"short": "Paying Cash for Construction",
+"desc": "Operating money moved to the construction budget so the city can pay for some long-term projects without borrowing.",
+"ask": "Which projects did this cash pay for, and how does the city decide when to use cash instead of borrowing?",
+"items": {
+"CO0026": [
+"Transfer to the construction budget",
+"Moves operating money into the city's long-term construction plan."
+],
+"C02601": [
+"Cash for construction projects",
+"Pays for construction projects with cash, which avoids the interest cost of borrowing."
+]
+}
+},
+"CF0": {
+"short": "Employment Services (jobs agency)",
+"desc": "Job centers, summer jobs for young people and job training, plus the staff who run unemployment insurance, paid family leave and workplace protections.",
+"ask": "How many people who used job centers and training programs found lasting work, and how does that compare across programs?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accounting and budget staff for the agency."
+],
+"AFO002": [
+"Accounting",
+"Records and processes the agency's payments and accounts."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, technology and other support that keeps the agency working."
+],
+"AMP006": [
+"Customer service",
+"Helps people who contact the agency with questions or problems."
+],
+"AMP012": [
+"Computers and IT",
+"Technology, networks and technical support for the agency's own staff."
+],
+"AMP019": [
+"Buildings and supplies",
+"Office space, property and logistics for the agency."
+],
+"O04702": [
+"Tracking agency performance",
+"Measures how well the agency's programs are meeting their goals."
+],
+"GO0047": [
+"Employer services and job data",
+"Helps employers find workers, studies the local job market and trains agency staff."
+],
+"O04701": [
+"Job market data",
+"Publishes employment information for DC and the surrounding region."
+],
+"O04703": [
+"Help for employers",
+"Runs hiring fairs, coordinates services for businesses and responds when companies close."
+],
+"GO0049": [
+"Worker protections",
+"Enforces wage and safety rules and settles disputes between workers and employers."
+],
+"O04901": [
+"Workers' compensation hearings",
+"Holds formal hearings to decide disputed workers' compensation cases."
+],
+"O04902": [
+"Workers' compensation appeals",
+"Reviews decisions made in workers' compensation cases."
+],
+"O04903": [
+"Hiring residents on city projects",
+"Enforces the First Source rules on hiring DC residents for projects that get government help."
+],
+"O04905": [
+"Wage and sick leave enforcement",
+"Checks that employers pay the minimum wage and overtime and provide required sick leave."
+],
+"O04906": [
+"Workers' compensation claims",
+"Processes claims from injured private-sector workers and checks that employers carry insurance."
+],
+"GO0050": [
+"Paid family leave",
+"Runs the program that pays private-sector workers during parental, family, medical and prenatal leave."
+],
+"O05001": [
+"Running the leave program",
+"Call center, policy, training and other central work for paid family leave."
+],
+"O05002": [
+"Leave appeals",
+"Reviews decisions when a worker disputes the outcome of a leave claim."
+],
+"O05003": [
+"Processing leave claims",
+"Takes in and checks leave claims, and handles payment to workers who qualify."
+],
+"O05006": [
+"Collecting the leave tax",
+"Collects the quarterly tax on private employers that funds paid leave."
+],
+"GO0051": [
+"Unemployment insurance",
+"Runs the program that replaces part of the income of workers who lose a job through no fault of their own."
+],
+"O05101": [
+"Preventing overpayments and fraud",
+"Finds, investigates and recovers unemployment benefits that were paid in error or through fraud."
+],
+"O05103": [
+"Handling unemployment benefits",
+"Gets benefits to people who lost work through no fault of their own and are looking for a job."
+],
+"O05104": [
+"Checking accuracy",
+"Reviews samples of payments and tax collections to find the causes of errors."
+],
+"O05105": [
+"Collecting unemployment taxes",
+"Collects the employer taxes and reimbursements that pay for unemployment benefits."
+],
+"GO0052": [
+"Job training and youth jobs",
+"Job centers, training, apprenticeships and youth employment programs."
+],
+"O05201": [
+"American Job Centers",
+"Neighborhood centers where residents get job search help, training and support services."
+],
+"O05202": [
+"Apprenticeships",
+"Promotes apprenticeships and helps residents and sponsoring employers take part."
+],
+"O05204": [
+"DC Infrastructure Academy",
+"Trains residents for work in utilities, energy, transportation and similar fields."
+],
+"O05206": [
+"Summer youth jobs",
+"The Marion Barry Summer Youth Employment Program, which gives young residents paid summer work."
+],
+"O05207": [
+"Youth leadership institute",
+"The Marion Barry Youth Leadership Institute, which teaches leadership and citizenship skills."
+],
+"O05208": [
+"Oversight of training providers",
+"Checks that training vendors follow the rules and gives them technical help."
+],
+"O05209": [
+"Jobs for older residents",
+"Subsidized job placements for lower-income residents aged 55 and up."
+],
+"O05213": [
+"Federal youth job program",
+"Education and job help for people aged 14 to 24 who face barriers to work or school."
+],
+"O05214": [
+"Year-round youth jobs",
+"Subsidized work, academic help and vocational training for young people throughout the year."
+],
+"GO0091": [
+"Help for adults with job barriers",
+"Training, work experience and support for adults who face multiple barriers to employment."
+],
+"O05211": [
+"Project Empowerment",
+"Job readiness training, then the chance of a subsidized job for up to six months."
+]
+}
+},
+"HA0": {
+"short": "Parks and Recreation",
+"desc": "Recreation centers, pools, playgrounds and fields, and the sports, camps, classes and events held there. Major construction is paid for separately.",
+"ask": "Which neighborhoods have the longest waitlists for recreation programs, and how does the city decide where to add more?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accounting and budget staff for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, technology and other support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Public information, media work and announcements."
+],
+"AMP009": [
+"Vehicles",
+"Buying, fueling and maintaining the agency's vehicles."
+],
+"AMP011": [
+"Human resources",
+"Hiring, benefits and other support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Technology, networks and technical support for the agency's own staff."
+],
+"AMP019": [
+"Buildings and supplies",
+"Property, equipment and supply handling for the agency."
+],
+"AMP030": [
+"Director's office",
+"Senior leadership and administration."
+],
+"HS0001": [
+"Planning parks and facilities",
+"Plans and manages new and renovated parks, trails and recreation spaces."
+],
+"H00101": [
+"Project planning and design",
+"Staff who plan and oversee building and renovation projects."
+],
+"HS0002": [
+"Running recreation centers",
+"Operates and maintains recreation centers, pools, playgrounds, fields and courts."
+],
+"H00201": [
+"Recreation center operations",
+"Day-to-day operation and upkeep of recreation centers, pools, playgrounds and fields."
+],
+"HS0003": [
+"Classes, sports and activities",
+"Recreation programs across the city, along with meals, sign-ups and permits."
+],
+"H00301": [
+"Mobile recreation",
+"Brings sports, arts, fitness classes and games to neighborhoods, schools and events."
+],
+"H00302": [
+"Meals and snacks",
+"Meals for eligible children and families in recreation programs outside school hours."
+],
+"H00303": [
+"Programs at recreation sites",
+"Sports, fitness, aquatics, gardening and activities for children, teens, seniors and people with disabilities."
+],
+"H00304": [
+"Sign-ups and permits",
+"Handles program registration and permits for parks and recreation facilities."
+]
+}
+},
+"GB0": {
+"short": "Charter School Board",
+"desc": "The board that approves, oversees and can close public charter schools. It does not run the schools itself.",
+"items": {
+"AMP000": [
+"Overseeing charter schools",
+"The board's whole budget is recorded as one administrative program."
+],
+"AMP030": [
+"Board staff and operations",
+"Reviews charter applications, sets academic standards and monitors school performance."
+]
+}
+},
+"GC0": {
+"short": "Public charter schools",
+"desc": "Payments to independently run, tuition-free public schools, based mainly on how many students enroll and what support those students need.",
+"ask": "How does each charter school spend its public money, and where can families see the figures side by side?",
+"items": {
+"ED0025": [
+"Payments to charter schools",
+"Per-student funding sent to charter schools under the same city formula used for DC Public Schools."
+],
+"E02502": [
+"School buildings allowance",
+"Extra per-student money that helps charter schools maintain and operate their buildings."
+],
+"E02503": [
+"General education",
+"The main per-student funding for teaching in charter schools."
+],
+"E02505": [
+"Special education compliance",
+"Helps schools meet federal and local special education laws. Some other special education money was recorded here too."
+],
+"E02507": [
+"Students at risk",
+"Added funds for students who are homeless, in foster care, on TANF or SNAP, or over-age in high school."
+],
+"E02508": [
+"English learners",
+"Added funds for students who are learning English."
+],
+"E02511": [
+"Mid-year adjustments",
+"Payments when a student is newly identified as needing extra support after the October count."
+],
+"E02517": [
+"Special education",
+"Added funds for specialized instruction for students with disabilities."
+]
+}
+},
+"GA0": {
+"short": "DC Public Schools (DCPS)",
+"desc": "The city-run school system: teachers, principals, aides, school supplies, meals and the central office. Major school construction is paid for separately.",
+"ask": "How much of the DCPS budget is spent inside schools, how much in the central office, and how has that changed?",
+"items": {
+"701100C": [
+"Regular full-time staff",
+"Salaries for permanent full-time teachers, aides, principals and other employees."
+],
+"701200C": [
+"Other staff pay",
+"Pay for employees outside the regular full-time group, such as term or temporary staff."
+],
+"701300C": [
+"Extra pay beyond salary",
+"Pay on top of regular salary, other than overtime."
+],
+"701400C": [
+"Employee benefits",
+"Benefits for current employees, such as health insurance and payroll taxes."
+],
+"701500C": [
+"Overtime",
+"Overtime pay for eligible employees."
+],
+"711100C": [
+"Supplies and materials",
+"Everyday supplies and materials used by schools and offices."
+],
+"712100C": [
+"Utilities, phones and rent",
+"Electricity, gas, phone service and building rent."
+],
+"713100C": [
+"Other services",
+"Services and charges that do not fit in the other groups."
+],
+"713101C": [
+"Security services",
+"Security costs recorded under this account."
+],
+"713200C": [
+"Outside contractors",
+"Companies and organizations hired to provide services."
+],
+"714100C": [
+"Grants and subsidies",
+"Payments recorded as grants or subsidies."
+],
+"715100C": [
+"Other expenses",
+""
+],
+"717100C": [
+"Equipment purchases",
+"Buying equipment and machinery."
+],
+"717200C": [
+"Equipment rentals",
+"Renting equipment and other items."
+]
+}
+},
+"CE0": {
+"short": "DC Public Library",
+"desc": "The central Martin Luther King Jr. library and the neighborhood branches: librarians, books, programs, computers, cleaning and security.",
+"ask": "Which branches are busiest per hour open, and do opening hours match when residents want to use them?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accounting and budget staff for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, technology and other support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Public information, media work and announcements."
+],
+"AMP005": [
+"Purchasing",
+"Handles contracts and buying for the library system."
+],
+"AMP009": [
+"Vehicles",
+"Buying, fueling and maintaining the agency's vehicles."
+],
+"AMP011": [
+"Human resources",
+"Hiring, benefits and other support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Technology, networks and technical support for the agency's own staff."
+],
+"AMP014": [
+"Legal advice",
+"Lawyers who advise the library system."
+],
+"AMP016": [
+"Tracking library performance",
+"Sets goals and measures how the library system is doing."
+],
+"AMP019": [
+"Buildings and supplies",
+"Property, equipment and supply handling for the library system."
+],
+"GO0044": [
+"Buildings and technology",
+"Keeps library buildings clean and working, and runs public technology."
+],
+"O04401": [
+"Renovation project staff",
+"Staff who oversee rebuilding and renovating libraries."
+],
+"O04403": [
+"Cleaning and maintenance",
+"Keeps the central library and neighborhood branches clean and in repair."
+],
+"O04404": [
+"Library website, catalog and network",
+"Runs the network linking the branches, the online catalog, the website and library apps."
+],
+"O04405": [
+"Office operations",
+"Manages supplies, purchasing cards and risk management."
+],
+"GO0045": [
+"Library leadership and outreach",
+"Executive leadership, planning, events and community relations."
+],
+"O04501": [
+"Events and exhibitions",
+"Runs exhibitions and arts programs and works with the library's fundraising foundation."
+],
+"GO0046": [
+"Library services",
+"Librarians, books, programs and security at the central library and branches."
+],
+"O04601": [
+"Services for people with disabilities",
+"Braille, audiobooks, sign language programs and training on accessible technology."
+],
+"O04602": [
+"Services for adults",
+"Literacy, job and technology programs for adults, including people in the DC Jail or without homes."
+],
+"O04603": [
+"Services for children and teens",
+"Reading programs, homework help and other support from birth to age 19."
+],
+"O04604": [
+"Books, movies and digital items",
+"Buys the books, magazines, movies and other media that residents borrow."
+],
+"O04606": [
+"Adult learning",
+"Helps adult learners find tutors and resources and offers practice tests for the GED."
+],
+"O04607": [
+"Martin Luther King Jr. Library",
+"The central library downtown, with DC history collections, meeting rooms and public computers."
+],
+"O04608": [
+"Neighborhood libraries",
+"Staff and programs at the branch libraries, such as story times, book clubs and computer help."
+],
+"O04609": [
+"Library security",
+"Security staff who help keep libraries safe."
+]
+}
+},
+"GL0": {
+"short": "State Athletics Commission",
+"desc": "Oversees sports competition between schools across the city, including fair play, eligibility appeals and student safety.",
+"items": {
+"AMP000": [
+"Overseeing school sports",
+"The commission's whole budget is recorded as one administrative program."
+],
+"AMP015": [
+"Rules and support for school sports",
+"Sets rules, decides appeals and oversees the association that runs competitions."
+]
+}
+},
+"GN0": {
+"short": "Private special education tuition",
+"desc": "Tuition and services for DC students with disabilities whose needs are met at specialized schools outside the regular public system.",
+"ask": "How many students are placed outside DC public and charter schools, and what would it take to serve more of them closer to home?",
+"items": {
+"ED0036": [
+"Special education placements",
+"Pays special education schools and service providers on behalf of DC students with disabilities."
+],
+"E03602": [
+"Tuition and services",
+"Covers instruction, evaluations and related services, plus staff who administer the payments."
+]
+}
+},
+"GW0": {
+"short": "Deputy Mayor for Education",
+"desc": "Coordinates the city's education and job training agencies, and gives grants to groups that run after-school and summer programs.",
+"ask": "How many children who want an after-school or summer spot cannot get one, and in which wards?",
+"items": {
+"AMP000": [
+"Running the office",
+"Leadership and staff who coordinate education policy across agencies."
+],
+"AMP015": [
+"Oversight of education agencies",
+"Coordinates work across schools, libraries, recreation and job training."
+],
+"ED0040": [
+"After-school and summer programs",
+"Grants, training and quality checks for groups that serve young people outside school hours."
+],
+"E04001": [
+"Grants to program providers",
+"Funds and supports organizations that run after-school and summer programs."
+],
+"E04003": [
+"Improving youth programs",
+"Supports program providers, checks program quality and distributes grants."
+],
+"ED0041": [
+"Workforce planning",
+"Coordinates the city's job training system with the needs of employers."
+],
+"E04101": [
+"Workforce council staff",
+"Staff and services that support education, training and career counseling."
+]
+}
+},
+"GD0": {
+"short": "State Superintendent of Education",
+"desc": "DC's state-level education agency. It supports child care, passes federal money to schools, funds college aid and school meals, and runs citywide tests.",
+"ask": "How much of the early learning money reaches child care teachers and families directly, and how much covers other costs?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accounting and budget staff for the agency."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, technology and other support that keeps the agency working."
+],
+"AMP012": [
+"Computers and IT",
+"Technology, networks and technical support for the agency's own staff."
+],
+"AMP030": [
+"Superintendent's office",
+"Senior leadership and administration."
+],
+"ED0026": [
+"College, careers and adult learning",
+"College aid, career training and classes for adult learners."
+],
+"E02601": [
+"Adult and family education",
+"Helps adults improve reading skills, earn a GED or prepare for college or job training."
+],
+"E02602": [
+"Career and technical education",
+"Funds career and technical classes."
+],
+"E02603": [
+"Career academies",
+"Builds career academies in schools and manages a fund for career education."
+],
+"E02604": [
+"College preparation",
+"Helps middle and high school students get ready for college and careers."
+],
+"E02605": [
+"DC college tuition grants",
+"DC TAG, which helps eligible residents pay tuition at colleges in and outside the city."
+],
+"ED0028": [
+"Child care and early learning",
+"Child care subsidies, teacher pay and preschool from birth to kindergarten."
+],
+"E02802": [
+"Raising child care teacher pay",
+"Supports higher pay for early childhood educators. City records also count hundreds of staff positions on this line."
+],
+"E02804": [
+"Preschool expansion",
+"Distributes funds that add to and improve preschool programs."
+],
+"E02805": [
+"Improving child care quality",
+"Helps programs improve and tells families about quality options."
+],
+"E02806": [
+"Child care subsidies",
+"Payments to child care providers that lower the cost of care for eligible families."
+],
+"ED0029": [
+"Support for teachers",
+"Licensing, training and coaching for educators across DC schools."
+],
+"E02902": [
+"Teacher licensing and preparation",
+"Approves teacher training programs and licenses, and helps schools evaluate educators."
+],
+"E02904": [
+"Teacher training and academic help",
+"Training that helps educators reach all learners, including English learners and students with disabilities."
+],
+"ED0030": [
+"Enrollment, lottery and hearings",
+"Runs the annual enrollment audit, residency checks, the My School DC lottery and special education hearings."
+],
+"ED0031": [
+"Federal and special funds for schools",
+"Passes federal money to schools and oversees support for students with greater needs."
+],
+"E03101": [
+"Federal grants to schools",
+"Federal funding passed to DCPS and charter schools, including Title I money for high-poverty schools."
+],
+"E03103": [
+"Students with special circumstances",
+"Oversees private special education placements, behavioral health partnerships and community schools."
+],
+"ED0032": [
+"School meals and health",
+"Student meals, nutrition and health programs."
+],
+"E03201": [
+"Healthy schools programs",
+"Programs that support student health and healthier school environments."
+],
+"E03203": [
+"Meals and nutrition",
+"Supports meals and nutrition programs for children in schools and other settings."
+],
+"ED0027": [
+"Testing, data and research",
+"Citywide student tests, education data and research."
+],
+"E02701": [
+"Planning and data partnerships",
+"Works with community partners on the agency's data tools and reports."
+],
+"E02705": [
+"Research and reporting",
+"Analyzes education data and produces the reports that local and federal laws require."
+]
+}
+},
+"GO0": {
+"short": "Special education school buses",
+"desc": "Buses, drivers and attendants that take eligible students with disabilities to and from school.",
+"ask": "What share of buses arrive on time, and has using more outside contractors changed that or the cost per student?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, offices, technology and other support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Public information, media work and announcements."
+],
+"AMP009": [
+"Bus and vehicle upkeep",
+"Maintains and supports the buses and other vehicles."
+],
+"AMP016": [
+"Planning and performance",
+"Sets goals, uses data and tracks how well the bus service is doing."
+],
+"AMP023": [
+"Managing resources",
+""
+],
+"AMP026": [
+"Staff training",
+"Training for employees of the bus service."
+],
+"ED0037": [
+"Help for parents",
+"Runs the center that families and schools call about bus service."
+],
+"E03701": [
+"Parent Resource Center",
+"Answers calls from parents, schools and advocates about student transportation."
+],
+"ED0038": [
+"Running the buses",
+"Bus routes from four terminals, plus the team that coordinates them."
+],
+"E03801": [
+"5th Street bus terminal",
+"One of the four terminals where bus routes begin."
+],
+"E03802": [
+"Adams Place bus terminal",
+"One of the four terminals where bus routes begin."
+],
+"E03803": [
+"New York Avenue bus terminal",
+"One of the four terminals where bus routes begin."
+],
+"E03804": [
+"Coordinating all routes",
+"Oversees safe, on-time service across all four terminals."
+],
+"E03805": [
+"Southwest bus terminal",
+"One of the four terminals where bus routes begin."
+],
+"ED0039": [
+"Investigations and outreach",
+"Handles complaints and internal investigations and keeps families informed."
+],
+"E03901": [
+"Investigations and compliance",
+"Looks into complaints, accidents and incidents and checks that staff follow the rules."
+],
+"E03902": [
+"Family and public outreach",
+"Shares information with families, schools and the public about student transportation."
+]
+}
+},
+"GE0": {
+"short": "State Board of Education",
+"desc": "The elected board that approves citywide education standards, plus two offices that help families solve problems with schools.",
+"items": {
+"ED0033": [
+"State Board and family help offices",
+"The board itself, the education ombudsman and the student advocate."
+],
+"E03301": [
+"Board members and staff",
+"Advises the State Superintendent and approves education standards and rules."
+],
+"E03302": [
+"Education ombudsman",
+"Helps students and parents resolve disputes with DCPS and charter schools."
+],
+"E03303": [
+"Student advocate",
+"Helps families understand and navigate the public school system."
+]
+}
+},
+"GX0": {
+"short": "Teachers' pensions",
+"desc": "The city's required yearly payment into the teachers' pension fund, for benefits earned since mid-1997.",
+"ask": "What drives the yearly change in the required pension payment, and how well funded is the teachers' plan today?",
+"items": {
+"CO0019": [
+"Teachers' pension fund",
+"The yearly payment the law requires, set by a formula that estimates future pension costs."
+],
+"C01901": [
+"Yearly pension payment",
+"Money the city pays into the fund that covers teachers' retirement benefits."
+]
+}
+},
+"BH0": {
+"short": "Unemployment for ex-city workers",
+"desc": "Unemployment benefits for qualified people who used to work for the DC government. Other workers' benefits are handled elsewhere.",
+"items": {
+"GO0034": [
+"Benefits for former city workers",
+"Unemployment benefits for qualified former DC government employees."
+],
+"O03401": [
+"Unemployment payments",
+"Payments to qualified former city employees while they are out of work."
+]
+}
+},
+"GG0": {
+"short": "University of DC (city subsidy)",
+"desc": "The city's yearly payment to its public university. Tuition, grants and other university income are not included.",
+"ask": "What does the city's payment to the university cover, and how have enrollment and graduation rates changed?",
+"items": {
+"CO0018": [
+"City payment to the university",
+"Local tax support that helps the University of the District of Columbia operate."
+],
+"C01801": [
+"University funding",
+"The yearly transfer from the city to the university."
+]
+}
+},
+"DL0": {
+"short": "Board of Elections",
+"desc": "Runs DC's elections, from registering voters and designing ballots to staffing the vote and certifying the results.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP003": [
+"Communications",
+"Public information and media work."
+],
+"AMP011": [
+"Human resources",
+"Hiring, personnel and staff support for the agency."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency's staff."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"GO0057": [
+"Running elections",
+"Conducts elections, registers voters and keeps the voter rolls."
+],
+"O05701": [
+"Holding elections",
+"Plans and carries out elections, including ballots, equipment, supplies and accessibility."
+],
+"O05702": [
+"Voter registration",
+"Runs the registration system, keeps voter rolls current and handles absentee voting."
+]
+}
+},
+"AG0": {
+"short": "Ethics and open government board",
+"desc": "Enforces ethics rules for DC officials and employees, oversees lobbyist registration, and makes sure public bodies follow open meetings law.",
+"items": {
+"GO0010": [
+"Ethics and open government",
+"Enforces the government's code of conduct and its open meetings rules."
+],
+"O01001": [
+"Ethics rules",
+"Investigates violations, trains employees, and oversees lobbyists and officials' financial disclosures."
+],
+"O01002": [
+"Open meetings and records",
+"Resolves open meetings complaints and advises agencies on public records requests."
+]
+}
+},
+"RJ0": {
+"short": "City's own insurance fund",
+"desc": "Insures city buildings and property, protects the city against liability losses, and offers malpractice coverage to nonprofit health centers.",
+"items": {
+"GO0064": [
+"City insurance policies",
+"Pays for and manages the insurance policies the agency buys or provides."
+],
+"O06403": [
+"Property and liability insurance",
+"Insures city buildings and belongings and protects against claims by others."
+],
+"O06404": [
+"Claims against responsible parties",
+"Handles money collected from, and payments related to, others responsible for a loss."
+]
+}
+},
+"AF0": {
+"short": "Contract Appeals Board",
+"desc": "Settles disputes over city contracts, such as protests from companies that lost a bid and appeals by contractors.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"GO0009": [
+"Deciding contract disputes",
+"Hears bid protests, contractor appeals and city claims against contractors."
+],
+"O00901": [
+"Hearings and rulings",
+"Judges and staff who hear contract cases and issue decisions."
+]
+}
+},
+"AB0": {
+"short": "DC Council",
+"desc": "Pays for the 13-member elected Council that writes DC's laws and approves its budget, including members' offices, committees and shared staff.",
+"ask": "How does the Council decide how much goes to each member's office, to each committee and to shared staff?",
+"items": {
+"O0401": [
+"Shared Council staff",
+"Offices that serve all members with records, legal, budget and technology support."
+],
+"50024": [
+"Council secretary's office",
+"Keeps records of bills and votes and manages the Council's own budget."
+],
+"50025": [
+"Council's lawyers",
+"Helps draft bills, checks that they are legally sound and represents the Council in court."
+],
+"50026": [
+"Council budget office",
+"Advises members on the city budget and studies the cost and effects of legislation."
+],
+"50027": [
+"Council technology",
+"Computers, software and technical support for Council staff."
+],
+"O5601": [
+"Ward 1 council office",
+"Staff and expenses for the member elected by Ward 1."
+],
+"50028": [
+"Ward 1 council office",
+"Staff and expenses for the member elected by Ward 1."
+],
+"O5701": [
+"Ward 2 council office",
+"Staff and expenses for the member elected by Ward 2."
+],
+"50029": [
+"Ward 2 council office",
+"Staff and expenses for the member elected by Ward 2."
+],
+"O5801": [
+"Ward 3 council office",
+"Staff and expenses for the member elected by Ward 3."
+],
+"50030": [
+"Ward 3 council office",
+"Staff and expenses for the member elected by Ward 3."
+],
+"O5901": [
+"Ward 4 council office",
+"Staff and expenses for the member elected by Ward 4."
+],
+"50031": [
+"Ward 4 council office",
+"Staff and expenses for the member elected by Ward 4."
+],
+"O6001": [
+"Ward 5 council office",
+"Staff and expenses for the member elected by Ward 5."
+],
+"50032": [
+"Ward 5 council office",
+"Staff and expenses for the member elected by Ward 5."
+],
+"O6101": [
+"Ward 6 council office",
+"Staff and expenses for the member elected by Ward 6."
+],
+"50033": [
+"Ward 6 council office",
+"Staff and expenses for the member elected by Ward 6."
+],
+"O6201": [
+"Ward 7 council office",
+"Staff and expenses for the member elected by Ward 7."
+],
+"50034": [
+"Ward 7 council office",
+"Staff and expenses for the member elected by Ward 7."
+],
+"O6301": [
+"Ward 8 council office",
+"Staff and expenses for the member elected by Ward 8."
+],
+"50035": [
+"Ward 8 council office",
+"Staff and expenses for the member elected by Ward 8."
+],
+"O6401": [
+"At-large council office A",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"50036": [
+"At-large council office A",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"O6501": [
+"At-large council office B",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"50037": [
+"At-large council office B",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"O6601": [
+"At-large council office C",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"50038": [
+"At-large council office C",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"O6701": [
+"At-large council office D",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"50039": [
+"At-large council office D",
+"Staff and expenses for one of the four at-large members other than the chairman."
+],
+"O6801": [
+"Council chairman's office",
+"Staff and expenses for the chairman, who is elected citywide and presides over the Council."
+],
+"50040": [
+"Council chairman's office",
+"Staff and expenses for the chairman, who is elected citywide and presides over the Council."
+],
+"O6901": [
+"Committee of the Whole",
+"The committee that includes every member and is led by the chairman."
+],
+"50041": [
+"Committee of the Whole",
+"The committee that includes every member and is led by the chairman."
+],
+"O7201": [
+"Health committee",
+"Holds hearings on health bills and oversees the agencies involved."
+],
+"50044": [
+"Health committee",
+"Holds hearings on health bills and oversees the agencies involved."
+],
+"O7301": [
+"Transportation and environment",
+"Committee that reviews bills and agencies dealing with transportation and the environment."
+],
+"50045": [
+"Transportation and environment",
+"Committee that reviews bills and agencies dealing with transportation and the environment."
+],
+"O7701": [
+"Judiciary and public safety",
+"Committee that reviews bills and agencies dealing with justice and public safety."
+],
+"50049": [
+"Judiciary and public safety",
+"Committee that reviews bills and agencies dealing with justice and public safety."
+],
+"O6903": [
+"Housing committee",
+"Holds hearings on housing bills and oversees the agencies involved."
+],
+"50377": [
+"Housing committee",
+"Holds hearings on housing bills and oversees the agencies involved."
+],
+"O6905": [
+"Public works and operations",
+"Committee that reviews bills and agencies dealing with public works and city operations."
+],
+"O6906": [
+"Executive administration and labor",
+"Committee that reviews bills and agencies dealing with city administration and labor."
+],
+"50380": [
+"Executive administration and labor",
+"Committee that reviews bills and agencies dealing with city administration and labor."
+]
+}
+},
+"BE0": {
+"short": "DC Human Resources",
+"desc": "The personnel department for city government. It recruits and trains workers, runs employee benefits and sets workplace policy.",
+"ask": "How long does it take to fill a city job, and which agencies wait longest for new hires?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency's staff."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and senior administration."
+],
+"GO0028": [
+"Employee benefits and retirement",
+"Runs health, voluntary and retirement benefits for city employees and retirees."
+],
+"O02801": [
+"Benefits programs",
+"Delivers health and other benefits to eligible employees and retirees."
+],
+"GO0029": [
+"Hiring and job classification",
+"Helps agencies recruit workers and set official job descriptions."
+],
+"O02902": [
+"Job classification",
+"Sets official job titles and descriptions and guides agency reorganizations."
+],
+"O02903": [
+"Recruiting and hiring",
+"Helps agencies find, select and place new employees."
+],
+"GO0030": [
+"Learning and development",
+"Training, workforce planning and fellowship programs for city employees."
+],
+"O03003": [
+"Employee training courses",
+"Classes that build city employees' knowledge and skills."
+],
+"GO0031": [
+"Workplace rules and compliance",
+"Writes personnel policy and checks that agencies follow it, including background screening."
+],
+"O03103": [
+"Writing personnel policy",
+"Develops the rules and tools that carry out the city's personnel law."
+],
+"GO0032": [
+"Workforce strategy",
+"Studies workforce data and helps agencies plan and improve."
+],
+"O03201": [
+"Measuring workforce performance",
+"Tracks results and workforce data to guide improvements."
+]
+}
+},
+"AM0": {
+"short": "City buildings and leases",
+"desc": "Manages, repairs, cleans, powers and guards city buildings, including schools and recreation centers, and rents extra office space.",
+"ask": "Which leases cost the most, and could any of those offices move into buildings the city already owns?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who manage the agency's budget, accounting and payments."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"GO0012": [
+"Managing city property",
+"Oversees the city's real estate, including leases, Eastern Market and support for building projects."
+],
+"O01201": [
+"Support for building projects",
+"Helps carry out construction and renovation of public buildings for city agencies."
+],
+"O01203": [
+"Managing leases and space",
+"Finds and manages space for agencies in owned and rented buildings."
+],
+"GO0013": [
+"Construction management",
+"Oversees design and construction of new and renovated public buildings."
+],
+"O01301": [
+"Construction planning",
+"Plans and manages building projects for city agencies."
+],
+"GO0014": [
+"Buying and contracts",
+"Handles contracts for construction, maintenance, leases, utilities and security."
+],
+"O01401": [
+"Contracting staff",
+"Staff who award and manage building-related contracts."
+],
+"GO0015": [
+"Utility bills and trash",
+"Electricity, gas, steam, water and trash service for city buildings."
+],
+"O01502": [
+"Electricity",
+"Power bills for city buildings."
+],
+"O01503": [
+"Natural gas",
+"Gas bills for city buildings."
+],
+"O01506": [
+"Trash and recycling",
+"Trash, recycling and food waste collection from city buildings."
+],
+"O01507": [
+"Water and sewer",
+"Water and sewer bills for city buildings."
+],
+"GO0016": [
+"Energy and environment projects",
+"Work to save energy and protect the environment in city buildings, including schools."
+],
+"O01601": [
+"Saving energy",
+"Projects to cut energy use, reduce waste and improve how buildings perform."
+],
+"GO0017": [
+"Building maintenance and repairs",
+"Repairs, cleaning and grounds care for more than 800 city buildings and properties."
+],
+"O01701": [
+"City office buildings",
+"Repairs, cleaning, snow removal and grounds care for general government buildings."
+],
+"O01702": [
+"Human services buildings",
+"Maintenance and repairs for buildings used by human services agencies."
+],
+"O01703": [
+"Parks and recreation centers",
+"Maintenance and repairs for city parks and recreation centers."
+],
+"O01704": [
+"Public safety buildings",
+"Maintenance and repairs for buildings used by public safety agencies."
+],
+"O01705": [
+"Public school buildings",
+"Maintenance and repairs for DC Public Schools buildings."
+],
+"GO0018": [
+"Security guards and building police",
+"Round-the-clock security for city buildings, employees and visitors."
+],
+"O01801": [
+"Building security",
+"Special police, contract guards, electronic security systems and building access control."
+],
+"GO0019": [
+"Rent for leased space",
+"Rent and related charges for space in buildings the city does not own."
+],
+"O01901": [
+"Rent payments to landlords",
+"Base rent, operating costs, property tax and parking charged under city leases."
+]
+}
+},
+"BG0": {
+"short": "Workers' comp for city staff",
+"desc": "Pays lost wages, medical bills and return-to-work help for city employees hurt on the job, plus the cost of running the program.",
+"items": {
+"AMP000": [
+"Running the program",
+"Staff and services that manage injured workers' claims."
+],
+"AMP030": [
+"Program administration",
+"Staff and other costs of administering the compensation program."
+],
+"GO0033": [
+"Injured worker compensation",
+"Payments and services for city employees with verified work injuries."
+],
+"O03301": [
+"Payments for injured workers",
+"Covers lost wages, medical care and vocational rehabilitation."
+]
+}
+},
+"AA0": {
+"short": "Mayor's office",
+"desc": "The mayor's own staff, community outreach offices, volunteer programs, and teams that work with the Council, Congress and the region.",
+"ask": "How will residents know whether bringing the separate community offices into the mayor's office improved their services?",
+"items": {
+"O0101": [
+"Mayor's core offices",
+"The mayor's immediate staff, including communications, legal advice, scheduling and appointments."
+],
+"50001": [
+"Mayor's immediate office",
+"Staff who directly support the mayor in governing."
+],
+"50003": [
+"Communications",
+"Keeps residents and the media informed about the mayor's work."
+],
+"50004": [
+"Support services",
+"Administrative support for the mayor's offices."
+],
+"50006": [
+"Mayor's lawyers",
+"Advises the mayor's offices on legal matters and handles public records requests."
+],
+"50008": [
+"Talent and appointments",
+""
+],
+"O0201": [
+"Community affairs offices",
+"Offices that connect residents and particular communities with city government."
+],
+"50009": [
+"Community affairs leadership",
+""
+],
+"50010": [
+"Neighborhood services",
+"Resolves neighborhood complaints, attends community meetings and shares information."
+],
+"50012": [
+"African affairs",
+"Connects DC's African communities with city services and the mayor."
+],
+"O0301": [
+"Volunteer and service programs",
+"Serve DC, the office that promotes volunteering and national service."
+],
+"50020": [
+"AmeriCorps",
+"National service program run locally through Serve DC."
+],
+"O0311": [
+"Serve DC administration",
+"Staff support for the city's volunteer and national service office."
+],
+"O1521": [
+"Policy and Council relations",
+"Develops policy for the mayor and works with the Council on legislation."
+],
+"50385": [
+"Policy and Council relations",
+"Develops policy for the mayor and works with the Council on legislation."
+],
+"O1531": [
+"Federal and regional relations",
+"Represents the city's interests with Congress, federal agencies and neighboring governments."
+],
+"50386": [
+"Federal and regional relations",
+"Represents the city's interests with Congress, federal agencies and neighboring governments."
+]
+}
+},
+"SB0": {
+"short": "Presidential inauguration costs",
+"desc": "The city's costs for the 2025 presidential inauguration, such as public safety, crowd control and parade support, paid with federal money.",
+"ask": "Did the federal payment cover every cost the city faced for the inauguration, or did other agencies absorb some?",
+"items": {
+"P7601": [
+"Federal money for the inauguration",
+"Federal payment covering the city's public safety and support costs."
+],
+"80257": [
+"Inauguration costs",
+"Overtime, services, supplies and equipment used for the event, tracked in one place."
+]
+}
+},
+"AH0": {
+"short": "Mayor's Office of Legal Counsel",
+"desc": "Lawyers who advise the mayor, deputy mayors and city agencies, and coordinate the work of agency attorneys.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP014": [
+"Legal advice",
+"Advises the mayor and agencies and settles legal questions between agencies."
+]
+}
+},
+"EA0": {
+"short": "Regional Council of Governments",
+"desc": "DC's payment to the council where area governments plan together on transportation, clean air and water, housing and public safety.",
+"items": {
+"CO0015": [
+"Regional council dues",
+"DC's payment to the group that coordinates planning with area governments."
+],
+"C01501": [
+"Regional council dues",
+"DC's payment to the group that coordinates planning with area governments."
+]
+}
+},
+"DX0": {
+"short": "Neighborhood commissions (ANCs)",
+"desc": "Supports elected neighborhood commissions that advise the city on zoning, streets, permits, licenses and other local matters.",
+"items": {
+"AMP000": [
+"Central ANC support office",
+"Staff who help the neighborhood commissions do their work."
+],
+"AMP006": [
+"Help for commissioners",
+"Support services for the commissions and the people they serve."
+],
+"GO0058": [
+"Neighborhood commissions",
+"Funds for the 46 commissions that advise the city on neighborhood concerns."
+],
+"O05801": [
+"Funds for commissions",
+"Money the commissions use to carry out their advisory work."
+]
+}
+},
+"CJ0": {
+"short": "Campaign finance office",
+"desc": "Tracks money in local campaigns, publishes candidates' financial reports, and runs DC's public matching funds for candidates.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency's staff."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"GO0055": [
+"Public money for candidates",
+"Matching and base payments to candidates who qualify for the Fair Elections Program."
+],
+"O05501": [
+"Fair Elections Program",
+"Pays qualified candidates and covers the staff who run the program."
+],
+"GO0056": [
+"Checking campaign reports",
+"Reviews campaign finance filings and enforces disclosure rules."
+],
+"O05602": [
+"Report reviews and audits",
+"Examines the financial reports of candidates and committees."
+]
+}
+},
+"PO0": {
+"short": "City purchasing office",
+"desc": "Buys goods and services for many city agencies, checks that buying rules are followed, and disposes of surplus city property.",
+"ask": "What share of city contracts is awarded through open competition, and how long does a typical contract take?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP006": [
+"Customer service",
+"Helps the people and agencies this office serves."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"AMP026": [
+"Staff training",
+"Training and professional development."
+],
+"AMP029": [
+"Day-to-day operations",
+"Manages the agency's daily internal operations."
+],
+"GO0060": [
+"Surplus property and support",
+"Manages surplus goods, purchase cards and other support for city buying."
+],
+"O06004": [
+"Surplus city property",
+"Reuses, moves or disposes of property that agencies no longer need."
+],
+"GO0061": [
+"Purchasing oversight",
+"Analyzes and audits how the city buys goods and services."
+],
+"O06102": [
+"Purchasing audits and compliance",
+"Checks that agencies follow purchasing rules and reports on problems."
+],
+"GO0062": [
+"Buying goods and services",
+"Contracting staff and systems used to buy what agencies need."
+],
+"O06201": [
+"Contracting staff",
+"Teams that buy for areas such as health, public safety, technology and public works."
+],
+"O06202": [
+"Purchasing systems and data",
+"Runs the online purchasing system and trains the people who use it."
+]
+}
+},
+"JR0": {
+"short": "Office of Disability Rights",
+"desc": "Works to make every city program and service accessible to people with disabilities, and helps resolve complaints about access.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP004": [
+"Compliance",
+"Checks that rules and legal requirements are being followed."
+],
+"HS0034": [
+"Disability access and compliance",
+"Checks that city programs are accessible, trains agencies and helps resolve complaints."
+],
+"H03401": [
+"Access reviews and assistance",
+"Reviews agencies' compliance with disability law and helps people facing barriers."
+]
+}
+},
+"CH0": {
+"short": "Office of Employee Appeals",
+"desc": "An independent office where city workers can challenge personnel decisions made by their agency.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and senior administration."
+],
+"GO0054": [
+"Deciding employee appeals",
+"Offers mediation, hearings and rulings when workers challenge personnel decisions."
+],
+"O05401": [
+"Hearings and rulings",
+"Provides impartial and timely decisions on employees' appeals."
+]
+}
+},
+"AS0": {
+"short": "Shared finance services",
+"desc": "Handles accounting, budgeting and other financial services for a group of city agencies, and pays some of their shared bills.",
+"ask": "Which bills does this office pay for other agencies, and how does it check that each service is still needed?",
+"items": {
+"AFO000": [
+"Finance services for agencies",
+"Accounting, budgeting and bill payment on behalf of other agencies."
+],
+"AFO002": [
+"Accounting",
+"Accounting services for the agencies this office supports."
+],
+"AFO007": [
+"Shared fixed bills",
+"Recurring bills, including telecommunications, paid on behalf of agencies."
+],
+"AMP000": [
+"Running the office",
+"Management and support staff."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"AMP023": [
+"Resource management",
+"Manages the agency's internal resources."
+]
+}
+},
+"AK0": {
+"short": "Labor relations office",
+"desc": "Represents city management in contract talks and disputes with the unions that represent city workers.",
+"items": {
+"GO0080": [
+"Labor relations and bargaining",
+"Negotiates union contracts, handles grievance arbitration and trains managers."
+],
+"O08001": [
+"Union contracts and disputes",
+"Negotiates union contracts, handles grievance arbitration and trains managers."
+]
+}
+},
+"AQ0": {
+"short": "LGBTQ affairs office",
+"desc": "Connects LGBTQ residents with city government and funds community groups through grants. It is now part of the mayor's office.",
+"items": {
+"GO0001": [
+"Community affairs",
+"Outreach, grants and support for LGBTQ residents."
+],
+"O00106": [
+"LGBTQ outreach and grants",
+"Grants to community groups, plus staff who link residents with city services."
+]
+}
+},
+"RK0": {
+"short": "Office of Risk Management",
+"desc": "Works to prevent accidents and losses in city government, manages insurance, and handles claims from people who say the city harmed them.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP011": [
+"Human resources",
+"Hiring, personnel and staff support for the agency."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"GO0065": [
+"Insurance advice",
+"Manages the city's insurance agency and checks insurance terms in contracts."
+],
+"GO0066": [
+"Preventing accidents and losses",
+"Inspects city buildings for safety and helps agencies plan for emergencies."
+],
+"GO0067": [
+"Injury and damage claims",
+"Handles claims from people who say the city caused them injury or loss."
+],
+"O06701": [
+"Investigating claims",
+"Looks into claims against the city, resolves them and pursues others who damage city property."
+]
+}
+},
+"CB0": {
+"short": "Attorney General",
+"desc": "DC's elected chief lawyer. Defends the city in court, enforces child support, protects consumers, workers and tenants, and prosecutes youth cases.",
+"ask": "With the office's spending on Cure the Streets ending, who will fund and run violence interruption in those neighborhoods?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who manage the agency's budget, accounting and payments."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP011": [
+"Human resources",
+"Hiring, personnel and staff support for the agency."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency's staff."
+],
+"AMP019": [
+"Office space and supplies",
+"The office's space, equipment and supplies."
+],
+"GO0041": [
+"Child support",
+"Sets up, collects and enforces child support for children in DC."
+],
+"O04103": [
+"Collecting and sending payments",
+"Makes sure support payments are collected, credited and sent to the right family."
+],
+"O04107": [
+"Child support court cases",
+"Files court cases to establish parentage and to set or enforce child support."
+],
+"O08118": [
+"Child support leadership",
+"Leads the program, sets policy and oversees its managers."
+],
+"O08119": [
+"Applications and family services",
+"Takes applications, helps parents and keeps case records."
+],
+"GO0042": [
+"Support for legal teams",
+"Investigators, customer service and office operations that support the lawyers."
+],
+"O04201": [
+"Investigators",
+"Gathers facts for the office's lawsuits and prosecutions."
+],
+"O04202": [
+"Office operations",
+"Mail, records, vehicles, building access and other logistics."
+],
+"O04203": [
+"Public contact and customer service",
+"First point of contact for the public, plus several internal programs."
+],
+"O04204": [
+"Support services leadership",
+"Handles the office's purchasing and supervises the support teams."
+],
+"GO0082": [
+"Defending the city in lawsuits",
+"Represents the city, its agencies and its employees in civil lawsuits."
+],
+"O04302": [
+"Enforcing permits and licenses",
+"Enforces permits and licenses and recovers money lost to fraud or damage."
+],
+"O04303": [
+"Civil lawsuits leadership",
+"Managers and staff who supervise and support this division."
+],
+"O04330": [
+"Class actions and complex cases",
+"Defends the city in class actions and cases seeking court orders."
+],
+"O08103": [
+"Civil lawsuits team 1",
+"Lawyers who defend the city, its agencies and employees in civil lawsuits."
+],
+"O08104": [
+"Civil lawsuits team 2",
+"Lawyers who defend the city, its agencies and employees in civil lawsuits."
+],
+"O08105": [
+"Civil lawsuits team 3",
+"Lawyers who defend the city, its agencies and employees in civil lawsuits."
+],
+"O08106": [
+"Civil lawsuits team 4",
+"Lawyers who defend the city, its agencies and employees in civil lawsuits."
+],
+"GO0083": [
+"Contracts, property and taxes",
+"Legal work on city contracts, real estate, borrowing and tax collection."
+],
+"O04305": [
+"Commercial law leadership",
+"Managers and staff who supervise and support this division."
+],
+"O04312": [
+"City contracts",
+"Reviews contracts and defends the city in contract disputes."
+],
+"O04314": [
+"Land and bankruptcy cases",
+"Acquires land for city projects and recovers money owed in bankruptcies."
+],
+"O04327": [
+"Tax and bond cases",
+"Defends tax collection and gives legal advice on city borrowing."
+],
+"GO0084": [
+"Protecting children in court",
+"Brings abuse and neglect cases in Family Court on behalf of the city."
+],
+"O04301": [
+"Family services leadership",
+"Managers and staff who supervise and support this division."
+],
+"O08107": [
+"Child protection team 1",
+"Lawyers who handle child abuse and neglect cases from start to finish."
+],
+"O08108": [
+"Child protection team 2",
+"Lawyers who handle child abuse and neglect cases from start to finish."
+],
+"GO0085": [
+"Legal advice to government",
+"Advises the mayor, Council and agencies, and reviews laws and regulations."
+],
+"O04316": [
+"Legal advice and bill review",
+"Gives legal guidance and reviews and drafts laws and regulations."
+],
+"GO0086": [
+"Employment and labor cases",
+"Represents city agencies in disputes over personnel decisions."
+],
+"O04320": [
+"Personnel and labor lawsuits",
+"Defends agencies when workers challenge personnel decisions."
+],
+"GO0087": [
+"Protecting residents' rights",
+"Brings civil cases on consumer, worker, tenant, civil rights and environmental issues."
+],
+"O04304": [
+"Civil rights",
+"Takes action against discrimination in housing, schools, jobs and public places."
+],
+"O04306": [
+"Consumer protection",
+"Takes businesses to court over unlawful practices and helps settle consumer complaints."
+],
+"O04309": [
+"Protecting older residents",
+"Pursues people who financially exploit older residents and vulnerable adults."
+],
+"O04321": [
+"Public advocacy leadership",
+"Managers and staff who supervise and support this division."
+],
+"O04325": [
+"Social justice cases",
+""
+],
+"O04329": [
+"Workers' rights and fraud",
+"Pursues employers over unpaid wages and sick leave, and companies that defraud the city."
+],
+"O04331": [
+"Antitrust and nonprofit oversight",
+"Enforces competition law and makes sure nonprofits follow the rules."
+],
+"GO0088": [
+"Prosecuting local offenses",
+"Handles youth cases and certain adult misdemeanors, and assists crime victims."
+],
+"O04307": [
+"Adult misdemeanor cases",
+"Prosecutes adults for certain offenses, including traffic and weapons cases."
+],
+"O04308": [
+"Domestic violence cases",
+"Helps survivors of domestic violence and sexual assault get protection through the courts."
+],
+"O04313": [
+"Youth cases",
+"Prosecutes offenses by people under 18 and offers alternatives such as truancy programs."
+],
+"O04319": [
+"Mental health cases",
+"Represents the city's behavioral health agency in civil commitment and guardianship hearings."
+],
+"O04323": [
+"Public safety leadership",
+"Managers and staff who supervise and support this division."
+],
+"O04324": [
+"Restorative justice",
+"Brings victims and offenders together as an alternative to prosecution in eligible cases."
+],
+"GO0089": [
+"Appeals",
+"Represents the city in appeals before local and federal courts."
+],
+"O04326": [
+"Appeals leadership",
+"Managers and staff who supervise and support this division."
+],
+"O04328": [
+"Appeals lawyers",
+"Argues appeals and advises trial lawyers on issues that may be appealed."
+],
+"GO0090": [
+"Attorney general's own office",
+"Leads the agency and runs communications, policy and violence prevention work."
+],
+"O08113": [
+"Communications",
+"Answers press questions and runs the office's website and social media."
+],
+"O08114": [
+"Cure the Streets",
+"Grants for neighborhood teams that work to interrupt gun violence before it happens."
+],
+"O08115": [
+"Policy",
+"Researches legal issues and develops legislation and policy positions."
+],
+"O08116": [
+"Legal affairs",
+"Advises the attorney general on major matters affecting the office."
+],
+"O08117": [
+"Attorney general's immediate office",
+"Supervises and guides all of the office's divisions."
+]
+}
+},
+"AT0": {
+"short": "Chief Financial Officer",
+"desc": "Collects DC's taxes, prepares and balances the budget, pays the bills, runs payroll, and publishes the city's financial reports.",
+"ask": "How quickly do residents get tax refunds and answers to their questions, and is that service improving?",
+"items": {
+"C0101": [
+"Budget office",
+"Prepares the city's budget, monitors it through the year and keeps it balanced."
+],
+"20002": [
+"Budget office leadership",
+"Management and support for the budget office."
+],
+"20003": [
+"Operating budget",
+"Builds the yearly budget for services and monitors agency spending."
+],
+"20004": [
+"Capital budget",
+"Builds the six-year budget for construction and other long-term projects."
+],
+"20005": [
+"Financial planning and reports",
+"Prepares the four-year financial plan and budget reports."
+],
+"C0201": [
+"Treasury",
+"Manages the city's cash, bank accounts, borrowing, payments and debt collection."
+],
+"20006": [
+"Treasury leadership",
+"Leadership and support for the treasury staff."
+],
+"20008": [
+"Borrowing and debt",
+"Issues bonds and notes to pay for long-term projects and seasonal cash needs."
+],
+"20011": [
+"Bank accounts and card fees",
+"Manages city bank accounts, benefit card banking and credit card processing."
+],
+"20012": [
+"Sending payments",
+"Sends checks, electronic payments and debit cards for city agencies."
+],
+"20013": [
+"Cashiers and collections",
+"Collects payments at cashier sites around the city."
+],
+"20014": [
+"Collecting overdue debts",
+"Pursues unpaid debts owed to city agencies."
+],
+"20015": [
+"Cash and investments",
+"Keeps enough cash on hand to pay bills and invests the rest."
+],
+"20016": [
+"Unclaimed property",
+"Runs the city's unclaimed property program."
+],
+"20017": [
+"Retirement plans",
+"Manages the pension and retirement plans run by the city."
+],
+"C0301": [
+"Accounting and payroll",
+"Keeps the city's books, publishes its yearly financial report and runs payroll."
+],
+"20020": [
+"Accounting office support",
+"Supplies, personnel paperwork and logistics for the accounting staff."
+],
+"20022": [
+"Citywide accounting",
+"Maintains the official record of the city's finances."
+],
+"20023": [
+"Financial reports",
+"Prepares the city's audited yearly financial report and other statements."
+],
+"20025": [
+"Payroll and retirement payments",
+"Pays city employees and sends pension payments to certain retired officers."
+],
+"C0401": [
+"Internal audits and investigations",
+"Audits the finance office and investigates possible misconduct by its staff."
+],
+"20026": [
+"Internal audits",
+"Reviews financial operations and coordinates responses to outside audits."
+],
+"20027": [
+"Internal investigations",
+"Investigates alleged employee misconduct, does background checks and works to prevent fraud."
+],
+"C0501": [
+"Revenue forecasts and research",
+"Forecasts how much money the city will take in and studies the cost of legislation."
+],
+"20028": [
+"Revenue forecasts",
+"Estimates future tax collections and tracks the local economy."
+],
+"20030": [
+"Economic and tax reports",
+"Publishes reports on the city's economy, revenue and taxes."
+],
+"C0601": [
+"Tax office",
+"Collects income, business and property taxes and helps taxpayers."
+],
+"20031": [
+"Tax office leadership",
+"Leadership and support for the tax office staff."
+],
+"20032": [
+"Taxpayer advocate",
+"Protects taxpayers' rights and works to see that they are treated fairly."
+],
+"20033": [
+"Tax accounting and refunds",
+"Accounts for tax collections and supports the issuing of refunds."
+],
+"20034": [
+"Processing tax returns",
+"Processes more than one million tax returns a year."
+],
+"20035": [
+"Property tax assessments and bills",
+"Assesses property values, sends bills and handles first-level appeals."
+],
+"20036": [
+"Recorder of Deeds",
+"Records property transfers and provides copies of title documents."
+],
+"20037": [
+"Tax audits and investigations",
+"Finds people and businesses that have not filed or paid, and investigates tax fraud."
+],
+"20038": [
+"Collecting unpaid taxes",
+"Deposits tax payments and pursues overdue taxes."
+],
+"20039": [
+"Taxpayer help",
+"Answers questions by phone, by mail and in person, and supports online filing."
+],
+"C0701": [
+"CFO's executive office",
+"Leads the finance agency and handles its communications."
+],
+"20040": [
+"CFO's immediate office",
+"Guides the finance agency and monitors financial risks across it."
+],
+"C0702": [
+"Human resources",
+"Hiring, personnel services and training for the finance agency."
+],
+"20042": [
+"Hiring and personnel",
+"Recruits staff and handles employee and labor relations."
+],
+"C0703": [
+"Office administration",
+"Contracts, finances and logistics for the finance agency."
+],
+"20045": [
+"Contracts",
+"Buys goods and services for the finance agency."
+],
+"20046": [
+"Logistics and support",
+"Manages space, vehicles, mail and building maintenance."
+],
+"20047": [
+"Internal finances",
+"Handles the finance agency's own budget and accounts."
+],
+"C0704": [
+"CFO's lawyers",
+"Legal office for the chief financial officer."
+],
+"20044": [
+"Legal counsel",
+"Advises on budget, contract and financial law and represents the CFO in legal matters."
+],
+"C0801": [
+"Tax and financial computer systems",
+"Builds, improves and maintains the computer systems behind the city's finances."
+],
+"20048": [
+"Running the computer systems",
+"Operates and maintains the finance agency's systems and tools."
+]
+}
+},
+"TO0": {
+"short": "City technology office",
+"desc": "Runs the technology city government relies on, including its fiber network, email, websites, software, data and cybersecurity.",
+"ask": "What did residents and agencies get from the growth in network spending in 2025, and what will it cost to maintain?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who manage the agency's budget, accounting and payments."
+],
+"AFO002": [
+"Accounting",
+"Keeps the agency's books and processes its payments."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP011": [
+"Human resources",
+"Hiring, personnel and staff support for the agency."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"AMP019": [
+"Property and supplies",
+"The agency's space, equipment and supplies."
+],
+"AMP023": [
+"Resource management",
+"Manages the agency's internal resources."
+],
+"O04702": [
+"Agency performance",
+"Tracks how well the technology office is performing."
+],
+"GO0068": [
+"Software and applications",
+"Builds, tests and runs software used across city government."
+],
+"O06801": [
+"Software testing",
+"Tests new systems and upgrades before agencies use them."
+],
+"O06802": [
+"Technology project management",
+"Reviews and manages technology projects and citywide technology contracts."
+],
+"O06804": [
+"Digital documents and forms",
+"Systems for storing records, sharing files and building online forms."
+],
+"O06805": [
+"Personnel and payroll software",
+"Runs the system that holds personnel records for all city employees."
+],
+"O06806": [
+"Purchasing software",
+"Runs the system agencies use to buy goods and services."
+],
+"O06807": [
+"Data policy",
+"Sets citywide rules and plans for how data is managed."
+],
+"O06808": [
+"Helping agencies use digital tools",
+"Trains city employees to use common technology."
+],
+"GO0069": [
+"Help desk, phones and websites",
+"Technology support, phone services and city websites."
+],
+"O06903": [
+"Technology help desk",
+"Provides 24-hour technical support for city employees at several agencies."
+],
+"O06904": [
+"Phone and data line contracts",
+"Manages vendors and monitors the cost of phones and data lines."
+],
+"O06905": [
+"City websites",
+"Runs DC.gov and supports more than 140 agency websites."
+],
+"GO0070": [
+"City data and maps",
+"Helps agencies use and share data, and makes much of it public."
+],
+"O07001": [
+"Data analysis and dashboards",
+"Stores city data and builds tools for reports and public dashboards."
+],
+"O07002": [
+"Connecting data systems",
+"Lets agencies' computer systems exchange data safely."
+],
+"O07003": [
+"Digital maps",
+"Keeps the city's maps, address records and mapping tools."
+],
+"GO0071": [
+"City internet and phone network",
+"DC-Net, which links agencies, schools, libraries and other sites."
+],
+"O07102": [
+"Running the network",
+"Operates the fiber network, internet phones and public Wi-Fi."
+],
+"GO0072": [
+"Email, cloud and computer systems",
+"Core systems that agencies share, such as email, servers and monitoring."
+],
+"O07201": [
+"Citywide email and accounts",
+"Email, sign-in and collaboration tools for city employees."
+],
+"O07202": [
+"Round-the-clock system monitoring",
+"Watches networks and websites and coordinates the response to outages."
+],
+"O07203": [
+"Cloud servers and storage",
+"Hosts servers, databases and backups for more than 80 agencies."
+],
+"O07204": [
+"Mainframe computers",
+"Runs the large central computers that some agencies' key systems depend on."
+],
+"GO0073": [
+"Cybersecurity",
+"Protects city systems and data from attacks."
+],
+"O07301": [
+"DC One Card",
+"Services related to the DC One Card."
+],
+"O07303": [
+"Security monitoring and response",
+"Watches for cyber threats and investigates and responds to attacks."
+],
+"O07304": [
+"Securing and updating devices",
+"Keeps city computers and servers safely set up and up to date."
+]
+}
+},
+"AE0": {
+"short": "City Administrator",
+"desc": "The office that manages city agencies day to day for the mayor, coordinates the budget, and tracks how agencies perform.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"GO0007": [
+"Budget and performance management",
+"Helps the city administrator and agencies with budgets, management and policy."
+],
+"O00701": [
+"Budget and management staff",
+"Staff who work on agency budgets, policy and performance reviews."
+],
+"GO0008": [
+"Agency oversight and initiatives",
+"Oversees internal service agencies and leads citywide efforts such as racial equity."
+],
+"O00801": [
+"Internal services oversight",
+"Oversees agencies such as buildings, personnel, purchasing, technology and the DMV."
+],
+"O00805": [
+"Racial equity office",
+"Coordinates the city's work to reduce racial inequities, including training and data."
+]
+}
+},
+"AC0": {
+"short": "DC Auditor",
+"desc": "Independent auditors who examine how well city programs work and report their findings to the Council and the public.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP019": [
+"Property and supplies",
+"The agency's space, equipment and supplies."
+],
+"GO0005": [
+"Audits and program reviews",
+"Audits and evaluates city programs and publishes the results."
+],
+"O00502": [
+"Audit teams",
+"Teams that carry out audits, evaluations and reviews of law enforcement."
+],
+"GO0095": [
+"Juvenile justice facilities office",
+""
+]
+}
+},
+"AD0": {
+"short": "Inspector General",
+"desc": "Investigates fraud, waste and misconduct in city government, audits programs, and pursues Medicaid fraud.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP005": [
+"Buying and contracts",
+"Handles the agency's own purchases and contracts."
+],
+"AMP006": [
+"Customer service",
+"Helps the people and agencies this office serves."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency's staff."
+],
+"AMP014": [
+"Legal staff",
+"Lawyers who advise the agency."
+],
+"AMP020": [
+"Quality checks",
+"Reviews the agency's own work for quality."
+],
+"AMP024": [
+"Risk management",
+"Identifies and reduces risks to the agency."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and senior administration."
+],
+"GO0006": [
+"Audits and investigations",
+"The office's work examining city agencies and programs."
+],
+"O00601": [
+"Audits",
+"Audits agencies and oversees the yearly audit of the city's finances."
+],
+"O00602": [
+"Inspections and evaluations",
+"Reviews how agencies operate and recommends corrections."
+],
+"O00603": [
+"Misconduct investigations",
+"Looks into possible crimes and violations of employee conduct rules."
+],
+"O00604": [
+"Medicaid fraud",
+"Investigates Medicaid fraud and the abuse or neglect of patients."
+],
+"O00607": [
+"Support for audits and cases",
+"Supports the office's audit and investigation teams."
+]
+}
+},
+"BA0": {
+"short": "Secretary of the District",
+"desc": "Keeps official records, publishes legal notices, commissions notaries, issues ceremonial documents and handles relations with embassies.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP016": [
+"Performance and strategy",
+"Sets the agency's goals and tracks how well it meets them."
+],
+"GO0022": [
+"Ceremonial documents",
+"Prepares proclamations, greeting letters and condolence letters from the mayor."
+],
+"GO0023": [
+"Legal notices and mayor's orders",
+"Issues official documents and publishes notice of new and proposed rules."
+],
+"O02301": [
+"Mayor's orders and appointments",
+"Helps the mayor and agencies issue orders and make appointments."
+],
+"GO0024": [
+"International relations",
+"Works with embassies, foreign visitors and sister cities."
+],
+"GO0025": [
+"Notaries and document certification",
+"Commissions DC notaries and authenticates notarized documents."
+],
+"O02501": [
+"Notary services",
+"Handles notary commissions and certifies documents for use here and abroad."
+],
+"GO0026": [
+"Public records and archives",
+"Stores government records and helps the public get access to them."
+],
+"O02602": [
+"Records center",
+"Stores agencies' temporary records and makes them available."
+],
+"GO0027": [
+"Special projects and commissions",
+"Supports several commissions, special projects and DC statehood work."
+]
+}
+},
+"AI0": {
+"short": "Office of the Senior Advisor",
+"desc": "Advises the mayor on the RFK campus redevelopment and DC250 planning, and includes the city's statehood office.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"AMP016": [
+"Strategy and coordination",
+"Coordinates major projects across city agencies."
+],
+"AMP032": [
+"Federal and regional affairs",
+"Works with the federal government and the region on DC's interests."
+]
+}
+},
+"VA0": {
+"short": "Office of Veterans' Affairs",
+"desc": "Helps veterans and their families apply for benefits and find services. The office has since moved into the mayor's office.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"GO0076": [
+"Services for veterans and families",
+"Outreach, recognition and help for veterans and their families."
+],
+"O07603": [
+"Honoring veterans",
+"Activities that recognize veterans' service."
+]
+}
+},
+"AP0": {
+"short": "Asian and Pacific Islander affairs",
+"desc": "Helps Asian and Pacific Islander residents and merchants use city services and overcome language barriers. Now part of the mayor's office.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"GO0020": [
+"Community programs",
+"Outreach, advocacy and work with other agencies on behalf of the community."
+],
+"O02003": [
+"Community outreach",
+"Connects residents and merchants with city programs and services."
+]
+}
+},
+"BZ0": {
+"short": "Latino affairs office",
+"desc": "Connects Latino residents with city services and funds community organizations through grants. It is now part of the mayor's office.",
+"items": {
+"AMP000": [
+"Grants and administration",
+"Management of the office, including most of its grant money."
+],
+"AMP023": [
+"Grants and resources",
+"The budget line that holds most of the office's grants and resources."
+],
+"GO0038": [
+"Language access and advocacy",
+"Helps Latino residents get city services in their language."
+]
+}
+},
+"CG0": {
+"short": "Public Employee Relations Board",
+"desc": "A neutral board that settles disputes between city government and the unions representing its workers.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, administration and support services that keep the agency operating."
+],
+"GO0053": [
+"Settling labor disputes",
+"Mediates, holds hearings and rules on disputes between unions and the city."
+]
+}
+},
+"AR0": {
+"short": "Statehood campaign",
+"desc": "Supports DC's statehood delegation and educates people in DC and across the country about statehood and voting rights.",
+"items": {
+"GO0021": [
+"Statehood advocacy",
+"Supports the statehood delegation and public education about statehood."
+]
+}
+},
+"PM0": {
+"short": "Tax Revision Commission",
+"desc": "A temporary commission that reviews DC's tax system about every ten years. It finished its latest round and closed at the end of fiscal 2025.",
+"items": {
+"AMP000": [
+"Commission expenses",
+"Costs of running the commission as it finished its work."
+]
+}
+},
+"AL0": {
+"short": "Uniform Law Commission",
+"desc": "Pays yearly dues and meeting travel for DC's part in a national group that drafts model state laws.",
+"items": {
+"GO0011": [
+"Dues and meeting costs",
+"Annual dues, registration fees and travel for the national conference."
+]
+}
+},
+"ZH0": {
+"short": "Lawsuit settlements and judgments",
+"desc": "Money the city pays to settle lawsuits and claims against it, or when a court rules against it.",
+"ask": "Which agencies' actions led to the largest payouts in 2025, and what has changed to prevent similar cases?",
+"items": {
+"GO0077": [
+"Settlements and court judgments",
+"Payments that resolve civil claims and lawsuits against the city."
+],
+"O07701": [
+"Payments on claims and lawsuits",
+"Money paid to people and organizations with claims against the city."
+],
+"PRG000": [
+"Not assigned to a program",
+"Settlement fund spending recorded without a program label."
+],
+"PRG001": [
+"Not assigned to an activity",
+"Settlement fund spending recorded without an activity label."
+]
+}
+},
+"ZZ0": {
+"short": "Wilson Building upkeep",
+"desc": "Utilities, occupancy and security costs for the John A. Wilson Building, the city hall that houses the mayor and the Council.",
+"items": {
+"GO0078": [
+"Building costs",
+"Recurring costs of operating the Wilson Building."
+],
+"O07801": [
+"Utilities and security",
+"Energy, occupancy and guard costs for the Wilson Building."
+]
+}
+},
+"EZ0": {
+"short": "Convention center funding",
+"desc": "Sends certain sales tax revenue to the authority that runs the Walter E. Washington Convention Center, along with some smaller grants.",
+"ask": "How does the convention center authority use this dedicated tax money, and what do residents get in return?",
+"items": {
+"CO0016": [
+"Transfers to the convention center",
+"Records money passed from the city to the convention and sports authority."
+],
+"C01601": [
+"Dedicated tax transfer",
+"Mostly sales tax revenue set aside by law for the convention center."
+]
+}
+},
+"EP0": {
+"short": "Security for national events",
+"desc": "Covers police and other city costs for protests, federal events, dignitary protection and similar duties that come with being the capital.",
+"ask": "How often do federal payments fall short of the cost of securing national events, and how does the city cover the gap?",
+"items": {
+"PS0004": [
+"Event and emergency security",
+"City public safety costs tied to the federal government's presence in DC."
+],
+"P00401": [
+"Capital security costs",
+"Mostly police work at demonstrations and special events, plus dignitary protection."
+]
+}
+},
+"UP0": {
+"short": "Set-aside for worker pay raises",
+"desc": "A holding account for city employee pay raises that are expected but not final. It is a budget placeholder, so it shows no actual spending.",
+"items": {
+"CO0032": [
+"Expected pay raises",
+"Money budgeted for raises that are not final yet, such as pending union contracts."
+]
+}
+},
+"DO0": {
+"short": "Costs not assigned to an agency",
+"desc": "A holding account for expected costs that have not been assigned to an agency. It shows no spending in fiscal 2025.",
+"items": {
+"CO0011": [
+"Unassigned costs",
+"Budget for anticipated costs that do not belong to a single agency."
+]
+}
+},
+"RL0": {
+"short": "Child and Family Services",
+"desc": "Investigates reports of child abuse and neglect, pays for foster care and adoption, and helps families stay safely together.",
+"ask": "How often do children placed with relatives stay out of foster care, compared with children placed with other caregivers?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AFO002": [
+"Accounting",
+"Records the agency's spending and pays its bills."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, computers, lawyers and staff that keep the child welfare agency going."
+],
+"AMP003": [
+"Communications",
+"Keeps the public informed about the agency's work."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Buys goods and services for the agency."
+],
+"AMP009": [
+"Vehicles",
+"Cars and vans the agency's staff use."
+],
+"AMP011": [
+"Human resources",
+"Hiring, pay and support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computer systems, equipment and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Sets the agency's goals and tracks results."
+],
+"AMP019": [
+"Buildings and property",
+"Rent, utilities, supplies and upkeep for the agency's space."
+],
+"AMP026": [
+"Staff training",
+"Training for the agency's employees."
+],
+"HS0036": [
+"Foster care and adoption",
+"Cares for children who cannot stay safely at home and works to return them, or find them a permanent family."
+],
+"H03601": [
+"Adoption support payments",
+"Financial help for families who adopt, so children can stay in permanent homes."
+],
+"H03603": [
+"Guardianship support payments",
+"Financial help for relatives and other caregivers who become a child's legal guardian."
+],
+"H03704": [
+"Help for relatives raising children",
+"Finds relatives who can take a child in, speeds up their licensing and supports them."
+],
+"H03705": [
+"Foster homes and group homes",
+"Finds places for children entering foster care, including foster families, group homes and independent living."
+],
+"H03706": [
+"Social workers for foster care",
+"Social work teams for children in foster care and their families."
+],
+"HS0037": [
+"Checking contractors",
+"Oversees the outside organizations the agency pays for services."
+],
+"H03701": [
+"Contract monitoring",
+"Checks that contractors deliver what they agreed to."
+],
+"HS0038": [
+"Helping families stay together",
+"Support meant to keep families stable and children out of foster care."
+],
+"H03602": [
+"Payments to grandparents",
+"Financial help for eligible grandparents raising their grandchildren."
+],
+"H03604": [
+"Payments to other close relatives",
+"Financial help for eligible close relatives raising a child."
+],
+"H03801": [
+"Community prevention programs",
+"Staff support and oversight for neighborhood programs that help families before problems grow."
+],
+"H03802": [
+"Direct help for at-risk families",
+"Neighborhood-based support for families and children at risk, including follow-up care."
+],
+"H03803": [
+"Housing help for families and youth",
+"Housing and related support for families, at-risk children and older youth."
+],
+"HS0039": [
+"Child abuse hotline, investigations",
+"Takes reports of suspected abuse or neglect at any hour and investigates them."
+],
+"H03901": [
+"Abuse and neglect investigations",
+"Licensed social workers look into reports that a child is being abused or neglected."
+],
+"HS0040": [
+"Licensing, policy and quality checks",
+"Licenses foster homes, writes child welfare policy and reviews how well the system works."
+],
+"H03703": [
+"Recruiting foster parents",
+"Recruits and supports foster, kinship and adoptive parents."
+],
+"H04001": [
+"Licensing foster homes",
+"Licenses the foster homes the agency uses."
+],
+"H04002": [
+"Data and planning",
+"Reports, research and data analysis used to plan child welfare services."
+],
+"H04003": [
+"Child welfare policy",
+"Writes and interprets the rules agency staff must follow."
+],
+"H04004": [
+"Quality reviews",
+"Reviews cases, including child deaths, to find what should improve."
+],
+"HS0041": [
+"Health and well-being of children",
+"Health care, schooling help and life skills for children and youth in the agency's care."
+],
+"H03707": [
+"Preparing older youth for adulthood",
+"Life skills, job and school help for youth ages 15 to 21."
+],
+"H04101": [
+"Health screenings",
+"Medical and mental health screenings before placement, with expert advice on call at all hours."
+],
+"H04103": [
+"Nurses for children in care",
+"Nurses who look after the medical needs of children in care."
+],
+"H04104": [
+"School and family support services",
+"Education help and links to substance use and domestic violence services for children in care."
+]
+}
+},
+"BY0": {
+"short": "Aging and Community Living",
+"desc": "Helps residents 60 and older live at home longer, with meals, home care, rides, wellness centers and case managers. Also serves adults with disabilities and caregivers.",
+"ask": "How many older residents are waiting for home care or home-delivered meals, and how long do they wait?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, communications and support staff for the aging agency."
+],
+"AMP003": [
+"Communications",
+"Keeps the public informed about the agency's work."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and general administration."
+],
+"GO0035": [
+"Information and advice",
+"Helps older adults, people with disabilities and caregivers learn about and get services."
+],
+"O03501": [
+"Legal help and elder rights",
+"Legal help and advocacy for residents 60 and older, including complaints about nursing homes."
+],
+"O03502": [
+"Help finding services",
+"Connects people to home care, long-term care options and public benefits."
+],
+"GO0036": [
+"Help living at home",
+"Services that let residents 60 and older live as independently as possible."
+],
+"O03601": [
+"Help for family caregivers",
+"Training, breaks, stipends and rides for people caring for someone else."
+],
+"O03603": [
+"Adult day programs",
+"Adult day care and senior centers where older residents can socialize and get services."
+],
+"O03604": [
+"Home care aides",
+"Home health and homemaker help with daily tasks for residents 60 and older."
+],
+"O03605": [
+"Senior service groups, case managers",
+"Core services, counseling and case managers for older adults, adults with disabilities and caregivers."
+],
+"O03606": [
+"Senior Villages",
+"Support for volunteer groups in which neighbors help neighbors grow older at home."
+],
+"O03607": [
+"Senior wellness and fitness",
+"Exercise, healthy living and social programs for residents 60 and older."
+],
+"O03608": [
+"Supportive senior housing",
+"Housing that comes with support, and programs that help people age in place."
+],
+"O03609": [
+"Rides for seniors",
+"Rides to essential medical appointments and to group outings."
+],
+"GO0037": [
+"Meals and nutrition",
+"Meals, groceries and nutrition help for residents 60 and older."
+],
+"O03702": [
+"Group meals",
+"Meals served together at senior wellness centers, senior housing and recreation centers."
+],
+"O03703": [
+"Home-delivered meals",
+"Meals brought to older residents who are frail, homebound or isolated."
+],
+"O03704": [
+"Nutrition supplements",
+"Monthly supplements for older residents who cannot get enough nutrition from food alone."
+]
+}
+},
+"RM0": {
+"short": "Behavioral Health",
+"desc": "Pays for mental health and addiction treatment, runs the city's public psychiatric hospital, and answers mental health crises at all hours.",
+"ask": "How long does a resident who asks for mental health or addiction treatment wait for a first appointment?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AMP000": [
+"Running the agency",
+"Offices, computers, hiring and other support for the behavioral health agency."
+],
+"AMP011": [
+"Human resources",
+"Hiring, pay and support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computer systems, equipment and technical support."
+],
+"AMP019": [
+"Buildings and property",
+"Rent, utilities, supplies and upkeep for the agency's space."
+],
+"AMP023": [
+"Resource management",
+""
+],
+"HS0042": [
+"Provider licensing and quality",
+"Certifies and audits treatment providers, investigates serious incidents and trains staff."
+],
+"H04702": [
+"Data and performance reports",
+"Produces the data and reports used to judge and improve services."
+],
+"HS0044": [
+"Leading the public care system",
+"Leadership, legal, public outreach and consumer rights staff for the behavioral health system."
+],
+"H04403": [
+"Director's office",
+"Directs the city's public mental health and addiction services."
+],
+"HS0045": [
+"Children, youth and families",
+"Prevention, early help and treatment for children, youth and their families."
+],
+"H04505": [
+"Early childhood mental health",
+"Helps families and child care staff support young children's emotional health."
+],
+"H04508": [
+"Mental health care in schools",
+"Prevention, counseling and treatment for students, and support for parents and school staff."
+],
+"HS0046": [
+"Outpatient psychiatric care",
+"City-run psychiatric care, medication for uninsured patients and help for people in the justice system."
+],
+"H04605": [
+"Care for people in the justice system",
+"Mental health and other services for people from before arrest through return from jail or prison."
+],
+"HS0047": [
+"Planning and federal grants",
+"Plans services and manages federal behavioral health grants."
+],
+"H04701": [
+"Federal grant oversight",
+"Manages and reports on federal grants for mental health and substance use services."
+],
+"HS0048": [
+"Saint Elizabeths Hospital",
+"The city's public psychiatric hospital, which treats adults who need inpatient care."
+],
+"H04801": [
+"Treatment teams and social work",
+"Clinical leadership, social workers and rehabilitation programs for patients."
+],
+"H04802": [
+"Doctors and medical care",
+"Medical and psychiatric care for hospital patients."
+],
+"H04803": [
+"Building repairs",
+"Keeps the hospital building working, safe and secure."
+],
+"H04806": [
+"Housekeeping",
+"Keeps the hospital clean and sanitary."
+],
+"H04808": [
+"Nursing",
+"Round-the-clock nursing care for hospital patients, plus staff training."
+],
+"H04809": [
+"Patient meals and nutrition",
+"Food service and nutrition care for patients."
+],
+"H04811": [
+"Hospital security",
+"Protects patients, visitors and staff."
+],
+"HS0052": [
+"Opioid settlement programs",
+"Uses money from opioid lawsuits for prevention, treatment, recovery and harm reduction."
+],
+"H05201": [
+"Opioid grants and commission",
+"Manages grants paid from opioid settlements and supports the commission that advises on them."
+],
+"HS0053": [
+"Mental health crisis response",
+"Crisis phone lines, mobile teams and emergency psychiatric care, open at all hours."
+],
+"H04302": [
+"Crisis hotline",
+"A line open at all hours that takes calls from 988 and 911, offers counseling and sends mobile teams."
+],
+"H04306": [
+"Mobile crisis teams",
+"Teams that go to people having a mental health or substance use emergency, at any hour."
+],
+"H04603": [
+"Psychiatric emergency center",
+"Round-the-clock emergency care for adults in a mental health crisis."
+],
+"HS0054": [
+"Adult mental health and addiction care",
+"Community treatment, housing support and opioid programs for adults."
+],
+"H04301": [
+"35 K Street clinic",
+"Assessment, treatment and same-day urgent visits for adults with mental health concerns."
+],
+"H04308": [
+"Housing for people in treatment",
+"Housing vouchers, placement and support for residents with behavioral health diagnoses."
+],
+"H04310": [
+"Care for people without Medicaid",
+"Pays providers for mental health services to residents who do not qualify for Medicaid."
+],
+"H04311": [
+"Community treatment and prevention",
+"Mental health and substance use programs for adults, including help with gambling addiction."
+],
+"H04314": [
+"Specialized treatment programs",
+"Specialized, research-backed programs for adults and their families."
+],
+"H04316": [
+"Opioid response",
+"Medication treatment, prevention and recovery help aimed at reducing opioid deaths."
+],
+"H04317": [
+"City's share of Medicaid treatment",
+"The city's part of the bill for mental health and addiction care for residents on Medicaid."
+]
+}
+},
+"HC0": {
+"short": "DC Health",
+"desc": "The city's public health department. It works to prevent disease, supports mothers and children, inspects restaurants, licenses health workers and keeps birth and death records.",
+"ask": "How much of this work depends on federal grants, and what happens to it if a grant ends?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AFO002": [
+"Accounting",
+"Records the agency's spending and pays its bills."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, offices, computers, lawyers and hiring for the health department."
+],
+"AMP003": [
+"Communications",
+"Keeps the public informed about the agency's work."
+],
+"AMP011": [
+"Human resources",
+"Hiring, pay and support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computer systems, equipment and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP019": [
+"Buildings and property",
+"Rent, utilities, supplies and upkeep for the agency's space."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and general administration."
+],
+"HS0004": [
+"Community health",
+"Programs for healthy families, nutrition, disease prevention and access to basic care."
+],
+"H00401": [
+"Cancer and chronic disease prevention",
+"Works to prevent and catch cancer, heart disease, diabetes and tobacco use."
+],
+"H00403": [
+"Community health program support",
+"Leadership, grant tracking and evaluation for the community health programs."
+],
+"H00405": [
+"Mothers, children and school health",
+"Health programs for pregnancy, infants, children and teens, including care based in schools."
+],
+"H00406": [
+"Access to doctors and dentists",
+"Helps residents get basic medical and dental care and vaccines, and recruits health workers."
+],
+"H00407": [
+"Food and fitness programs",
+"Healthy food programs such as WIC and Produce Plus, plus nutrition and exercise education."
+],
+"HS0006": [
+"Food safety, animals and pest control",
+"Inspections and services covering food, drugs, radiation and community hygiene."
+],
+"H00601": [
+"Inspections and hygiene",
+"Inspections and services covering food, drugs, radiation and community hygiene."
+],
+"HS0007": [
+"Health equity",
+"Works on the causes of health gaps between groups and neighborhoods, beyond medical care."
+],
+"HS0008": [
+"HIV, hepatitis, STDs and TB",
+"Prevention, testing, treatment and support for people with or at risk of these diseases."
+],
+"H00801": [
+"Tuberculosis clinic care",
+"Testing, treatment and contact tracing for tuberculosis."
+],
+"H00802": [
+"Help paying for HIV drugs",
+"Helps people with HIV pay for medicine, copays and insurance premiums."
+],
+"H00804": [
+"HIV medical care and support",
+"Medical care and support services for people living with HIV."
+],
+"H00805": [
+"HIV data and research",
+"Collects and studies HIV data to guide prevention and care."
+],
+"H00806": [
+"Housing for people with HIV",
+"Housing help, emergency shelter and related services for people with HIV and their families."
+],
+"H00807": [
+"HIV outreach and community training",
+"Trains community groups, runs health campaigns and gives out free condoms."
+],
+"H00808": [
+"HIV testing and prevention",
+"Testing, counseling and prevention programs run through community organizations."
+],
+"H00809": [
+"STD clinics and tracking",
+"Clinic care, partner notification and tracking of sexually transmitted diseases."
+],
+"HS0009": [
+"Health emergency readiness",
+"Prepares for and responds to outbreaks, disasters and other health emergencies."
+],
+"H00902": [
+"Emergency response operations",
+"Coordinates agencies, supplies and communications in a public health emergency."
+],
+"H00903": [
+"Emergency planning",
+"Prepares the city for public health emergencies."
+],
+"HS0011": [
+"Hospital and clinic inspections",
+"Licenses and inspects health care facilities and looks into complaints."
+],
+"H01101": [
+"Facility licensing and inspections",
+"Licenses and inspects health care facilities and looks into complaints."
+],
+"HS0012": [
+"Licensing health workers",
+"Licenses health professionals and investigates complaints about them."
+],
+"H01201": [
+"Health professional licenses",
+"Licenses health professionals and supports the boards that oversee them."
+],
+"HS0014": [
+"Disease tracking and research",
+"Studies disease patterns and investigates outbreaks."
+],
+"H01401": [
+"Outbreak investigations",
+"Investigates outbreaks and tracks the health of residents."
+],
+"HS0015": [
+"Planning health facilities",
+"Plans the city's health care system and reviews proposals for new facilities and services."
+],
+"H01501": [
+"State health plan",
+"Writes the city's health plan and reviews providers' requests to add services or make large investments."
+],
+"HS0016": [
+"Health statistics and records",
+"Keeps the city's birth, death and other vital records and statistics."
+],
+"H01601": [
+"Birth and death records",
+"Registers births and deaths, issues certificates and handles domestic partnerships."
+]
+}
+},
+"HT0": {
+"short": "Medicaid and health coverage",
+"desc": "Pays doctors, hospitals, home care and health plans for residents covered by Medicaid, children's insurance and the DC-funded Alliance program.",
+"ask": "How does the city check that the health plans it pays are delivering the care members need?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, rate setting, fraud control, computers and the office that helps people with coverage problems."
+],
+"AMP066": [
+"Overseeing health plans and quality",
+"Oversees the health plans' contracts, children's services and the quality of care."
+],
+"AMP067": [
+"Overseeing long-term care",
+"Assesses who needs long-term care and oversees programs for older adults and people with disabilities."
+],
+"AMP068": [
+"Eligibility rules and policy",
+"Writes the rules on who qualifies for coverage and what it includes."
+],
+"AMP069": [
+"Benefits application system",
+"The shared online system used to apply for and manage health, food and cash benefits."
+],
+"AMP059": [
+"Benefits system technology",
+"Runs and maintains the technology behind the shared benefits system."
+],
+"AMP070": [
+"Processing medical claims",
+"Runs the systems and contracts that enroll providers and pay their medical bills."
+],
+"AMP060": [
+"Claims payment system",
+"Runs the Medicaid claims system and services for members."
+],
+"AMP071": [
+"New ways to deliver care",
+"Tests new ways to pay for and organize care, and helps providers share health records."
+],
+"HS0027": [
+"Paying for residents' health care",
+"Payments to health plans, hospitals, doctors and other providers for covered residents."
+],
+"H02703": [
+"Home care and special programs",
+"Care at home or in the community, plus trial programs, that go beyond standard Medicaid under federal waivers."
+],
+"H02706": [
+"Medicaid paid per service",
+"The city pays providers directly for each service, rather than through a health plan, for general Medicaid patients."
+],
+"H02707": [
+"Alliance health plans",
+"Pays health plans to cover Alliance members: DC residents who do not qualify for Medicaid."
+],
+"H02708": [
+"Medicaid plans: childless adults",
+"Pays health plans to cover Medicaid members ages 21 to 64 who have no dependents."
+],
+"H02709": [
+"Children's insurance (CHIP) plans",
+"Pays health plans to cover children whose families earn too much for Medicaid but too little for private insurance."
+],
+"H02710": [
+"Immigrant children's health plans",
+"Pays health plans to cover children in the city's Immigrant Children's Program."
+],
+"H02711": [
+"Medicaid plans: general members",
+"Pays health plans, which then arrange and pay for care, to cover general Medicaid members."
+],
+"H02712": [
+"Plans for Medicare plus Medicaid",
+"Pays special Medicare Advantage plans that cover people who have both Medicare and Medicaid."
+],
+"H02713": [
+"Home care: pandemic relief",
+"Home and community care work under the American Rescue Plan Act, the 2021 federal pandemic relief law."
+]
+}
+},
+"JA0": {
+"short": "Homeless services and benefits",
+"desc": "Runs homeless shelters and housing aid, pays cash assistance to families, and decides who qualifies for SNAP, Medicaid and cash benefits.",
+"ask": "Of the families whose rapid rehousing aid ended last year, how many still had stable housing a year later?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, computers, planning and oversight for the human services agency."
+],
+"AMP012": [
+"Computers and IT",
+"Computer systems, equipment and technical support."
+],
+"AMP016": [
+"Planning and performance",
+"Sets the agency's goals and tracks results."
+],
+"AMP024": [
+"Oversight and risk management",
+"Staff who manage risk for the agency."
+],
+"HS0029": [
+"Cash, food and medical benefits",
+"Cash aid and job help for families, and staff who decide who qualifies for benefits."
+],
+"H02902": [
+"Case managers and SNAP job help",
+"Case managers who help people overcome barriers to work, including SNAP job training."
+],
+"H02903": [
+"Cash aid for families",
+"Cash payments to eligible families with children, through the federal program known as TANF."
+],
+"H02904": [
+"Child care for families on cash aid",
+"Money passed to the city's education office for child care for families eligible for cash aid."
+],
+"H02905": [
+"Deciding who qualifies for benefits",
+"Staff who process applications for cash aid, SNAP and medical coverage."
+],
+"H02907": [
+"Job training for families on cash aid",
+"Job readiness, training and placement for parents receiving cash aid."
+],
+"H02908": [
+"Accuracy and fraud checks",
+"Checks that benefits are decided correctly and on time, and investigates fraud."
+],
+"H02909": [
+"Support services tied to cash aid",
+"Financial help and supportive services for the whole family in the cash aid program."
+],
+"HS0030": [
+"Homeless and family services",
+"Shelter, housing aid and crisis help for families, individuals and youth."
+],
+"H03001": [
+"Neighborhood anti-poverty grants",
+"Grants to community groups that help low-income residents become self-reliant."
+],
+"H03002": [
+"Shelter and help for families",
+"Intake, crisis help and shelter for families who are homeless or close to it."
+],
+"H03003": [
+"Shelter operating costs",
+"Security, food, building costs and supplies shared across the homeless services system."
+],
+"H03004": [
+"Shelter and outreach for individuals",
+"Street outreach, day centers and shelters for single adults who are homeless."
+],
+"H03007": [
+"Domestic violence services",
+"Emergency shelter, protection and crisis help for victims of domestic violence."
+],
+"H03008": [
+"Emergency rent help",
+"Helps low-income residents facing eviction or homelessness."
+],
+"H03010": [
+"Long-term housing for families",
+"Permanent housing with intensive case management for chronically homeless families."
+],
+"H03011": [
+"Federal long-term rent vouchers",
+"Federally funded long-term rent help for chronically homeless people and families."
+],
+"H03012": [
+"Long-term housing for individuals",
+"Permanent housing with intensive case management for chronically homeless individuals."
+],
+"H03013": [
+"Long-term housing for youth",
+"Longer-term housing and intensive support for young people with high needs."
+],
+"H03014": [
+"Prevention services for families",
+"Short-term help for families in trouble, including counseling at home."
+],
+"H03015": [
+"Prevention services for individuals",
+""
+],
+"H03017": [
+"Rapid rehousing for families",
+"Time-limited rent help and case management to move families out of homelessness."
+],
+"H03018": [
+"Rapid rehousing for individuals",
+"Temporary rent help and case management for individuals, for up to 12 months."
+],
+"H03023": [
+"Transitional housing for youth",
+"Housing and case management for up to 24 months for homeless or at-risk youth ages 18 to 24."
+],
+"H03024": [
+"Alternatives to arrest for youth",
+"Services for youth up to age 17 in place of arrest and prosecution."
+],
+"H03026": [
+"Truancy and at-risk youth help",
+"Assessment and case management for youth up to age 17, mainly those missing school."
+],
+"H03028": [
+"Services for migrants",
+""
+]
+}
+},
+"JM0": {
+"short": "Disability Services",
+"desc": "Supports residents with intellectual and developmental disabilities, and helps people with disabilities find work and live independently.",
+"ask": "How many people are waiting for disability services, and how does the city check on their safety once they are placed?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Staff who handle the agency's budget, accounting and payments."
+],
+"AFO003": [
+"Budgeting",
+"Plans and tracks the agency's budget."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, hiring, computers and lawyers for the disability agency."
+],
+"AMP011": [
+"Human resources",
+"Hiring, pay and support for the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computer systems, equipment and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Sets the agency's goals and tracks results."
+],
+"HS0031": [
+"Developmental disability support",
+"Service coordination, health oversight and safety investigations for people with developmental disabilities."
+],
+"H03101": [
+"Health and wellness oversight",
+"Reviews the health care people receive from disability service providers."
+],
+"H03102": [
+"Abuse and safety investigations",
+"Investigates reports of abuse, neglect and other harm to people receiving services."
+],
+"H03103": [
+"Service coordinators",
+"Staff who help each person plan services and check that they are delivered."
+],
+"HS0032": [
+"Disability provider network",
+"Manages the outside providers who serve people with developmental disabilities, including home and community care."
+],
+"H03201": [
+"Provider and home care programs",
+"Manages providers, homes, service approvals, billing and clients' benefits."
+],
+"HS0033": [
+"Job and independent living help",
+"Helps people with disabilities find and keep work and live on their own."
+],
+"H03302": [
+"Independent living help",
+"Services that help people with disabilities live as independently as possible."
+],
+"H03303": [
+"Shops run by blind vendors",
+"Helps people who are blind run snack bars, shops and vending sites on public property."
+],
+"H03305": [
+"Job training and placement",
+"Prepares people with disabilities for jobs and helps employers hire and keep them."
+],
+"HS0058": [
+"Social Security disability decisions",
+"Decides eligibility for federal Social Security disability benefits, with the federal government."
+],
+"H03301": [
+"Reviewing disability claims",
+"Decides eligibility for federal Social Security disability benefits, with the federal government."
+]
+}
+},
+"HX0": {
+"short": "Public hospital subsidy",
+"desc": "City support for the nonprofit public hospital corporation. The subsidy was abolished at the end of fiscal year 2025.",
+"ask": "What has replaced the services this subsidy supported now that it has ended?",
+"items": {
+"CO0021": [
+"Public hospital subsidy",
+"Payments to the public hospital corporation. The budget chapter says this subsidy ended after fiscal 2025."
+],
+"C02101": [
+"Payments to the hospital corporation",
+"Payments to the public hospital corporation. The budget chapter says this subsidy ended after fiscal 2025."
+]
+}
+},
+"HG0": {
+"short": "Deputy Mayor, Health and Services",
+"desc": "The office that coordinates the city's health and human services agencies, including its work on homelessness.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Staff who coordinate the health and human services agencies."
+],
+"AMP030": [
+"Agency leadership",
+"The director's office and general administration."
+],
+"HS0017": [
+"Agency oversight and support",
+"Supports and oversees health and human services policies and projects that cross agencies."
+]
+}
+},
+"RO0": {
+"short": "Children's Ombudsperson",
+"desc": "Takes complaints about the city's child welfare agency, looks into wider problems and recommends fixes.",
+"items": {
+"HS0051": [
+"Children's ombudsperson",
+"Takes complaints about child welfare services, looks into them and recommends fixes."
+],
+"H05101": [
+"Handling child welfare complaints",
+"Takes complaints about child welfare services, looks into them and recommends fixes."
+]
+}
+},
+"JS0": {
+"short": "Deaf and Hard of Hearing Office",
+"desc": "Served residents who are deaf, deafblind or hard of hearing. It became part of the Office of Disability Rights in fiscal year 2026.",
+"items": {
+"AMP000": [
+"Running the office",
+"All of this small office's spending is recorded here."
+],
+"AMP030": [
+"Office staff and services",
+""
+]
+}
+},
+"RH0": {
+"short": "City retiree health insurance",
+"desc": "The city's yearly payment into a trust fund for the health and life insurance of retired city workers first hired after September 1987.",
+"ask": "How much of the promised cost of retiree health insurance is covered by the money already set aside?",
+"items": {
+"CO0027": [
+"Retiree health contribution",
+"The city's yearly payment into the fund that helps pay retirees' health and life insurance."
+],
+"C02701": [
+"Payment into the retiree health fund",
+"The city's yearly payment into the fund that helps pay retirees' health and life insurance."
+]
+}
+},
+"LQ0": {
+"short": "Alcohol and Cannabis Regulator",
+"desc": "Licenses and inspects the bars, restaurants and stores that sell alcohol, and DC's medical cannabis businesses. Also registers medical cannabis patients.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the agency meets them."
+],
+"EC0041": [
+"Alcohol and cannabis licenses",
+"Issuing and renewing licenses for alcohol sellers and medical cannabis businesses."
+],
+"R04101": [
+"Alcohol licenses",
+"Licenses for liquor stores, groceries, restaurants, hotels and nightclubs."
+],
+"R04102": [
+"Medical cannabis licenses",
+"Licensing cannabis businesses and registering the patients who buy from them."
+],
+"EC0042": [
+"Inspections and rulings",
+"Checking that businesses follow the law, processing fines and supporting the board that decides cases."
+],
+"R04202": [
+"Inspecting licensed sellers",
+"Compliance visits, underage sale checks and joint investigations with police and other agencies."
+]
+}
+},
+"CU0": {
+"short": "Department of Buildings",
+"desc": "Issues building permits, inspects construction and rental housing, enforces the housing and zoning codes, and tracks vacant and blighted properties.",
+"ask": "How quickly are rental housing violations fixed after an inspector cites them, and how often does the city step in to make the repair?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP006": [
+"Customer service",
+"Helping people who contact the agency."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the agency meets them."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"EC0056": [
+"Building permits",
+"Reviewing plans and approving construction, plus land surveys and green building rules."
+],
+"R05601": [
+"Reviewing and issuing permits",
+"Taking applications, checking building plans, and issuing permits and certificates of occupancy."
+],
+"R05605": [
+"Land surveys and property records",
+"Keeping the legal records of property lines, subdivisions and condominiums."
+],
+"R05607": [
+"Green building rules",
+"Checking that new construction meets the city's energy and environmental codes."
+],
+"EC0057": [
+"Inspections",
+"Inspecting rental homes, construction sites, and vacant or blighted buildings."
+],
+"R05701": [
+"Vacant and blighted buildings",
+"Registering and inspecting vacant buildings, and reporting their status to the city tax office."
+],
+"R05702": [
+"Rental housing inspections",
+"Inspecting homes and citing housing code violations."
+],
+"R05703": [
+"Fixing unsafe housing conditions",
+"Correcting property code violations and billing owners for the unpaid cost."
+],
+"R05704": [
+"Updating the construction code",
+"Revising the city's building rules and supporting the board that oversees them."
+],
+"R05706": [
+"Construction inspections",
+"Inspecting permitted projects, checking for illegal construction and assessing buildings after emergencies."
+],
+"R05707": [
+"Private inspectors and elevators",
+"Approving and overseeing private inspection companies, and inspecting elevators and boilers."
+],
+"EC0058": [
+"Code enforcement",
+"Following up on violations, collecting fines and settling cases."
+],
+"R05802": [
+"Building violations and fines",
+"Processing violations, collecting fines and placing liens on property when fines go unpaid."
+],
+"EC0059": [
+"Zoning",
+"Making sure buildings and their uses follow the city's zoning rules."
+],
+"R05901": [
+"Zoning reviews",
+"Checking projects and properties against the zoning rules."
+]
+}
+},
+"CR0": {
+"short": "Licensing and Consumer Protection",
+"desc": "Licenses businesses and more than 125 kinds of occupations, registers companies, and looks into consumer complaints about unfair or illegal business practices.",
+"ask": "How long does it take to get a business or professional license, and how often is a consumer complaint resolved?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO002": [
+"Accounting",
+"Keeping the agency's books and paying its bills."
+],
+"AFO003": [
+"Budget staff",
+"Planning the agency's budget and tracking its spending."
+],
+"AFO016": [
+"Shared finance services",
+"Finance work shared with other city agencies."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP006": [
+"Customer service",
+"Helping people who contact the agency."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the agency meets them."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"EC0013": [
+"Enforcing license rules",
+"Issuing violation notices, collecting fines and taking other action."
+],
+"R01301": [
+"Violation notices",
+"Serving notices on people and businesses that break licensing or related laws."
+],
+"EC0014": [
+"Consumer protection and inspections",
+"Investigating complaints and checking street vendors and commercial scales and meters."
+],
+"R01403": [
+"Consumer complaints",
+"Investigating unfair or illegal business practices and offering mediation."
+],
+"R01407": [
+"Street vendor checks",
+"Making sure street vendors and special events follow the rules."
+],
+"R01410": [
+"Checking scales and meters",
+"Inspecting the weighing and measuring devices businesses use to charge customers."
+],
+"EC0015": [
+"Business and professional licenses",
+"Licensing businesses and workers, registering companies and helping small business owners."
+],
+"R01501": [
+"Business licenses",
+"New and renewed licenses, including short-term rentals, special events and food trucks."
+],
+"R01502": [
+"Registering companies",
+"Registering corporations, partnerships and trade names that operate in DC."
+],
+"R01503": [
+"Professional licenses",
+"Licensing non-health occupations and supporting the boards that oversee them."
+],
+"R01504": [
+"Small business help center",
+"Training and advice for people starting, registering or licensing a business."
+]
+}
+},
+"KG0": {
+"short": "Energy and Environment",
+"desc": "Protects air, water and land, helps residents with lower incomes pay utility bills, and runs programs that cut energy use and prevent lead poisoning.",
+"ask": "The largest line includes the Sustainable Energy Utility contract. How much energy, and how much on their bills, are residents saving as a result?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Planning the agency's budget and tracking its spending."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the agency meets them."
+],
+"GS0006": [
+"Energy programs",
+"Cutting energy use, expanding clean energy and helping residents with utility bills."
+],
+"G00601": [
+"Sustainable Energy Utility and data",
+"The contract for the city's Sustainable Energy Utility, plus tracking and studying energy use."
+],
+"G00602": [
+"Energy conservation",
+"Programs to reduce the amount of energy used in the city."
+],
+"G00603": [
+"Energy efficiency upgrades",
+"Programs that help buildings and homes use less energy."
+],
+"G00604": [
+"Help paying utility bills",
+"Bill assistance and discounts for residents with low incomes."
+],
+"G00605": [
+"Renewable energy",
+"Programs that support renewable energy."
+],
+"G00606": [
+"Building energy standards",
+"Tracking energy use in buildings and enforcing standards to reduce it."
+],
+"GS0007": [
+"Environmental enforcement",
+"Environmental inspections and reviews of regulated projects."
+],
+"G00701": [
+"Environmental inspections",
+"Checking that people and businesses follow environmental rules."
+],
+"G00702": [
+"Reviewing construction projects",
+"Checking that building plans protect rivers and streams and manage flood risk."
+],
+"GS0008": [
+"Air, water, land and wildlife",
+"Protecting residents and nature from pollution and other environmental hazards."
+],
+"G00801": [
+"Clean air",
+"Enforcing local and national air quality rules."
+],
+"G00802": [
+"Fish and wildlife",
+"Conserving and protecting the city's fish, wildlife and habitat."
+],
+"G00803": [
+"Contaminated land and toxic materials",
+"Managing hazards on land, such as hazardous waste and underground fuel tanks."
+],
+"G00804": [
+"Preventing lead poisoning",
+"Checking homes for lead and raising awareness of household hazards."
+],
+"G00805": [
+"Clean rivers and streams",
+"Setting water quality standards, reducing pollution and restoring waterways."
+],
+"GS0009": [
+"Sustainability and green jobs",
+"Citywide sustainability work, plus environmental job training for young people."
+],
+"G00904": [
+"Sustainability planning",
+"Work on climate change, green building and food systems, including the Sustainable DC plan."
+]
+}
+},
+"TC0": {
+"short": "Taxi and Ride-Hailing Regulator",
+"desc": "Regulates taxis, limousines, ride-hailing and delivery companies in DC. Licenses drivers, inspects vehicles and handles passenger complaints.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP010": [
+"Managing grants",
+"Awarding and overseeing the agency's grants."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Setting goals and tracking how well the agency meets them."
+],
+"EC0050": [
+"Help for drivers and passengers",
+"Serving drivers, companies and passengers, including licenses and complaints."
+],
+"R05002": [
+"Driver licenses and registration",
+"Processing for-hire driver licenses, renewals and vehicle registrations."
+],
+"EC0051": [
+"Inspections and enforcement",
+"Checking that drivers and companies follow the rules, and hearing disputes and appeals."
+],
+"R05103": [
+"Vehicle inspections and street checks",
+"Inspecting for-hire vehicles and enforcing the rules, including at special events."
+]
+}
+},
+"SR0": {
+"short": "Insurance and Banking Regulator",
+"desc": "Oversees insurance companies, banks, lenders and investment firms in DC, looks into consumer complaints, and offers free financial coaching to residents.",
+"ask": "When insurers ask to raise rates in DC, how often does the agency approve, reduce or reject the request?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO002": [
+"Accounting",
+"Keeping the agency's books and paying its bills."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP028": [
+"Public affairs",
+"Outreach and communication with the public and the press."
+],
+"AMP030": [
+"Director's office",
+"Senior leadership and overall management of the agency."
+],
+"EC0043": [
+"Banks, lenders and business capital",
+"Licensing banks and lenders, and helping small businesses get financing."
+],
+"R04301": [
+"Bank and lender licenses",
+"Reviewing licenses for banks, mortgage lenders, check cashers and student loan servicers."
+],
+"R04303": [
+"Running the banking bureau",
+"Administrative support for the staff who regulate banks and lenders."
+],
+"R04305": [
+"Small business capital (DC BizCap)",
+"Helps small businesses that struggle to get regular bank loans raise money to start or grow."
+],
+"EC0044": [
+"Consumer complaints and research",
+"Reviewing complaints about financial companies and tracking industry practices."
+],
+"R04401": [
+"Handling consumer complaints",
+"Reviewing complaints to see whether financial companies broke DC rules."
+],
+"R04403": [
+"Industry research",
+"Studying financial industries to set standards and best practices."
+],
+"EC0045": [
+"Fraud and enforcement",
+"Finding financial fraud and acting against the people and companies involved."
+],
+"R04502": [
+"Fraud investigations",
+"Looking into consumer complaints and gathering the facts."
+],
+"EC0046": [
+"Financial coaching and savings",
+"Free money coaching, tax help and savings programs for residents."
+],
+"R04603": [
+"Free financial coaching",
+"One-on-one help with saving, debt and credit scores."
+],
+"R04606": [
+"Matched savings accounts",
+"Adds money to residents' savings for goals such as school, a first home or a business."
+],
+"EC0047": [
+"Insurance oversight",
+"Checking that insurers can pay claims, and reviewing their rates and policies."
+],
+"R04702": [
+"Reviewing health insurance rates",
+"Analyzing requests to raise rates and checking that policies follow DC law."
+],
+"R04703": [
+"Checking insurers' finances",
+"Making sure insurance companies stay financially sound and follow the rules."
+],
+"EC0048": [
+"Oversight of captive insurers",
+"Licensing and monitoring insurers that companies set up to cover their own risks."
+],
+"EC0049": [
+"Investments and brokers",
+"Overseeing brokers and investment firms to protect residents from fraud."
+],
+"R04901": [
+"Reviewing investment offerings",
+"Checking that investments sold to the public disclose what the law requires."
+],
+"R04902": [
+"Broker and adviser licenses",
+"Licensing investment advisers, brokers and their agents."
+],
+"EC0060": [
+"New financial technology",
+"Working with financial technology companies on new products while protecting consumers."
+],
+"EC0061": [
+"Examining financial companies",
+"On-site checks of insurers, banks, lenders and investment firms."
+],
+"R04302": [
+"Examining banks and lenders",
+"Chartering and examining DC banks and licensed lenders."
+],
+"R04804": [
+"Examining captive insurers",
+"Checking the finances of insurers that companies set up to cover their own risks."
+],
+"R04903": [
+"Examining investment firms",
+"Checking the finances and rule-following of investment firms and their staff."
+]
+}
+},
+"KV0": {
+"short": "DMV",
+"desc": "Issues driver licenses and IDs, registers and inspects vehicles, and processes parking, camera and moving violation tickets, including hearings.",
+"ask": "How long do people wait for a license or registration, and how long does it take to get a decision on a contested ticket?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Buying goods and services and managing contracts."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"GS0016": [
+"DMV services",
+"Tickets, driver licenses, vehicle registration and inspections."
+],
+"G01601": [
+"Tickets and hearings",
+"Processing parking, camera and moving violations, collecting payments and holding hearings."
+],
+"G01602": [
+"Driver licenses and IDs",
+"Issuing licenses and identification cards to residents."
+],
+"G01603": [
+"Vehicle registration and inspection",
+"Titles, tags, and emissions and safety inspections."
+]
+}
+},
+"KT0": {
+"short": "Public Works",
+"desc": "Collects trash and recycling, cleans streets and alleys, enforces parking rules, clears snow, and buys, fuels and repairs most city vehicles.",
+"ask": "How often are trash and recycling pickups missed, and how does street and alley cleaning compare from ward to ward?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Planning the agency's budget and tracking its spending."
+],
+"AFO005": [
+"Finance leadership",
+"Senior finance staff who oversee the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP006": [
+"Customer service",
+"Helping people who contact the agency."
+],
+"AMP009": [
+"Agency vehicles",
+"Vehicles used by the agency's own staff."
+],
+"AMP011": [
+"Human resources",
+"Hiring and supporting the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP014": [
+"Lawyers and legal advice",
+"Legal advice and support for the agency."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"AMP026": [
+"Staff training",
+"Training and professional development for employees."
+],
+"AMP030": [
+"Director's office",
+"Senior leadership and overall management of the agency."
+],
+"GS0011": [
+"City vehicle fleet",
+"Buying, fueling and repairing vehicles for most city agencies."
+],
+"G01101": [
+"Running the fleet operation",
+"Staff, software and supplies that support citywide vehicle services."
+],
+"G01102": [
+"Fuel",
+"Fuel, oil and fueling stations for city vehicles, including school buses and fire trucks."
+],
+"G01103": [
+"Vehicle repairs",
+"Routine maintenance, towing and repairs for city vehicles."
+],
+"G01105": [
+"Buying and selling vehicles",
+"Purchasing vehicles for city agencies and removing ones no longer needed."
+],
+"GS0012": [
+"Parking enforcement",
+"Ticketing, booting and towing vehicles, and removing abandoned ones."
+],
+"G01201": [
+"Abandoned vehicles",
+"Removing abandoned and dangerous vehicles from streets and nuisance properties."
+],
+"G01202": [
+"Parking tickets",
+"Enforcing parking rules at meters and on residential streets."
+],
+"G01203": [
+"Booting and towing",
+"Moving or impounding illegally parked vehicles."
+],
+"GS0013": [
+"Snow removal",
+"Keeping streets passable during and after winter storms."
+],
+"G01301": [
+"Snow equipment",
+"Renting trucks and maintaining the city's own snow equipment."
+],
+"G01302": [
+"Salt and road treatment",
+"Salt and beet juice spread on roads before, during and after storms."
+],
+"G01303": [
+"Hired snow plows",
+"Private companies that help plow city streets."
+],
+"G01304": [
+"Snow crews and overtime",
+"Staffing, overtime and tools for the city's snow program."
+],
+"GS0014": [
+"Trash, recycling and street cleaning",
+"Collecting household waste, cleaning public spaces and enforcing sanitation rules."
+],
+"G01401": [
+"Sanitation inspections",
+"Enforcing trash and recycling rules, and collecting electronics and household hazardous waste."
+],
+"G01402": [
+"Street and alley cleaning",
+"Street sweeping, public litter cans, mowing, graffiti removal and leaf collection."
+],
+"G01403": [
+"Household trash and recycling pickup",
+"Trash, recycling and bulk pickup for homes in buildings with up to three units."
+],
+"G01404": [
+"Trash transfer and disposal",
+"Hauling away and disposing of waste from city agencies, private haulers and residents."
+]
+}
+},
+"KA0": {
+"short": "Transportation (DDOT)",
+"desc": "Runs day-to-day services on DC streets: traffic safety, parking, street trees, public space permits, the streetcar and bus programs. Major construction is in the separate capital budget.",
+"ask": "Traffic safety is the largest share of this budget. Which efforts have done the most to reduce deaths and serious injuries on DC streets?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Planning the agency's budget and tracking its spending."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP006": [
+"Customer service",
+"Helping people who contact the agency."
+],
+"AMP011": [
+"Human resources",
+"Hiring and supporting the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"AMP023": [
+"Managing agency resources",
+""
+],
+"AMP024": [
+"Risk management",
+"Spotting and reducing risks to staff, the public and the agency."
+],
+"GS0001": [
+"Public outreach",
+"Informing residents about transportation projects and working with communities and the Council."
+],
+"G00103": [
+"Public information",
+"Sharing news about transportation projects and services."
+],
+"GS0002": [
+"Streets, parking and trees",
+"Day-to-day upkeep of streets, parking, street trees and public space."
+],
+"G00201": [
+"Street and sidewalk upkeep",
+"Maintenance of streets and related property."
+],
+"G00202": [
+"Parking and curb management",
+"Managing metered and other parking on city streets."
+],
+"G00203": [
+"Public space permits",
+"Permits and rules for using streets, sidewalks and other public space."
+],
+"G00204": [
+"Traffic operations",
+"Managing traffic on city streets."
+],
+"G00205": [
+"Street trees",
+"Caring for trees along city streets."
+],
+"GS0003": [
+"Planning and building projects",
+"Designing, engineering and overseeing transportation projects."
+],
+"G00301": [
+"Design and construction",
+"Staff and services that design and oversee roads, bridges and other projects."
+],
+"G00303": [
+"Project planning",
+"Early planning for transportation projects."
+],
+"GS0004": [
+"Buses, streetcar, walking and biking",
+"The DC Circulator bus, the DC Streetcar, and walking and biking programs."
+],
+"G00401": [
+"DC Circulator bus",
+"The DC Circulator, a city bus service that has since ended."
+],
+"G00403": [
+"Walking and biking programs",
+"Spending recorded under pedestrian and bicycle programs."
+],
+"G00404": [
+"DC Streetcar",
+"Operating the city's streetcar line."
+],
+"G00405": [
+"Transit program management",
+""
+],
+"GS0034": [
+"Transportation planning",
+"Planning how people will get around the city."
+],
+"G03401": [
+"Long-range planning",
+"Planning for the city's future streets, transit, walking and biking."
+],
+"GS0035": [
+"Traffic safety",
+"Managing traffic and working to prevent deaths and injuries on city streets."
+],
+"G03502": [
+"Rules for using public space",
+"Overseeing how streets, sidewalks and other public space are used."
+],
+"G03503": [
+"Traffic operations and safety",
+"Monitoring traffic, responding to incidents and making street crossings safer."
+],
+"G03504": [
+"Vision Zero safety program",
+"The city's effort to end traffic deaths and serious injuries."
+]
+}
+},
+"KO0": {
+"short": "Deputy Mayor for Operations",
+"desc": "The office that coordinated the city's operations and infrastructure agencies. It no longer exists on its own; its work moved to the City Administrator's office.",
+"items": {
+"AMP000": [
+"Running the office",
+"Leadership and staff of the deputy mayor's office."
+],
+"AMP030": [
+"Deputy mayor's office",
+"Senior staff who oversaw the city's operations and infrastructure agencies."
+]
+}
+},
+"DJ0": {
+"short": "Utility Customers' Advocate",
+"desc": "The Office of the People's Counsel represents residents in electric, gas, phone and water matters, argues for fair rates and helps customers resolve disputes.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Planning the agency's budget and tracking its spending."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP011": [
+"Human resources",
+"Hiring and supporting the agency's employees."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software and technical support for the agency."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"EC0025": [
+"Representing utility customers",
+"Speaking up for customers on rates and service, and helping with disputes."
+],
+"R02502": [
+"Help with energy and phone bills",
+"Helping customers resolve disputes over rates, billing and service, and explaining utility issues."
+],
+"R02504": [
+"Legal work for customers",
+"Arguing for customers in utility cases and advising on legislation."
+],
+"R02505": [
+"Help with water bills",
+"Helping DC Water customers with billing, rate and service disputes."
+]
+}
+},
+"DH0": {
+"short": "Utility Regulator",
+"desc": "The Public Service Commission regulates electric, natural gas and local phone companies in DC so that service is safe, reliable and reasonably priced.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership, legal, technology and other support behind the agency's public services."
+],
+"AMP003": [
+"Communications",
+"Keeping the public informed about the agency's work."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Buying goods and services and managing contracts."
+],
+"AMP019": [
+"Offices, property and supplies",
+"Managing the agency's buildings, equipment and supplies."
+],
+"EC0023": [
+"Gas pipeline safety",
+"Inspecting natural gas work and making sure Washington Gas meets safety standards."
+],
+"R02301": [
+"Gas pipeline inspections",
+"Inspecting gas construction, investigating incidents and auditing records."
+],
+"EC0024": [
+"Regulating utilities",
+"Overseeing utility companies and informing the public about utility issues."
+],
+"R02403": [
+"Electric, gas and phone oversight",
+"Reviewing rates and service quality for electric, gas and local phone companies."
+]
+}
+},
+"KC0": {
+"short": "Tour Bus and Shuttle Regulator",
+"desc": "DC's share of a regional commission that oversees private airport shuttles, tour buses and charters, and sets taxi rates for trips across state lines. It is not Metro.",
+"items": {
+"CO0022": [
+"DC's share of the regional commission",
+"Payment toward licensing private passenger carriers and setting interstate taxi rates."
+]
+}
+},
+"KE0": {
+"short": "Metro (WMATA)",
+"desc": "DC's yearly payment to help run Metrorail, Metrobus and MetroAccess, the service for riders with disabilities. It also helps repay Metro bonds and pays for student rides.",
+"ask": "What level of train and bus service does DC's payment to Metro guarantee, and how is the city's share decided?",
+"items": {
+"GS0005": [
+"DC's payment to Metro",
+"The city's share of the cost of running regional trains and buses."
+],
+"G00504": [
+"Paying off Metro bonds",
+"DC's share of payments on bonds that built and renewed the Metro system."
+],
+"G00510": [
+"Kids Ride Free",
+"Paying for DC students to ride Metro free."
+],
+"G00512": [
+"Overnight bus service",
+"Metrobus service that runs overnight."
+],
+"G00513": [
+"Running trains, buses and MetroAccess",
+"DC's share of the day-to-day cost of Metro service."
+]
+}
+},
+"DQ0": {
+"short": "Judge conduct commission",
+"desc": "Reviews complaints about judges' conduct, evaluates judges seeking reappointment and checks whether retiring and senior judges are fit to serve.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Commission staff",
+"Staff who carry out the commission's work."
+]
+}
+},
+"FI0": {
+"short": "Prison inspection council",
+"desc": "Inspects the prisons and jails where DC residents are held and recommends ways to improve conditions there.",
+"items": {
+"PS0010": [
+"Watching over prison conditions",
+"Checks on the well-being of DC residents who are behind bars."
+],
+"P01001": [
+"Prison and jail inspections",
+"Inspects federal prisons, the DC jail and contract facilities that hold DC residents."
+]
+}
+},
+"MA0": {
+"short": "Criminal code reform office",
+"desc": "Researched and recommended changes to make DC's criminal laws clearer and more proportionate. The office closed when fiscal year 2025 ended.",
+"items": {
+"PS0033": [
+"Criminal law reform",
+"Recommended changes to DC's criminal laws."
+],
+"P03301": [
+"Research and recommendations",
+"Studied other places' laws and drafted recommended changes for DC."
+]
+}
+},
+"FJ0": {
+"short": "Criminal justice coordination",
+"desc": "Brings local and federal justice agencies together to share information, study crime trends and solve problems jointly.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP029": [
+"Day-to-day operations",
+"Keeps the agency's daily operations running."
+],
+"PS0046": [
+"Sharing information",
+"Lets local and federal justice agencies exchange information electronically."
+],
+"P04601": [
+"Shared justice database (JUSTIS)",
+"A round-the-clock system where approved agencies share criminal justice records."
+],
+"PS0047": [
+"Research on crime and justice",
+"Studies crime, arrests and the justice system to help guide decisions."
+],
+"PS0048": [
+"Working groups across agencies",
+"Committees where justice, education, health and human services agencies work on shared problems."
+],
+"PS0049": [
+"Training and public meetings",
+"Information sessions for justice agencies and the public."
+]
+}
+},
+"FL0": {
+"short": "DC Jail and corrections",
+"desc": "Runs the DC Jail, its companion treatment facility and the central cellblock, and provides health care and programs for people held there.",
+"ask": "Jail overtime spending in 2024 and 2025 was well above the amount budgeted for 2026. What drives it, and what would bring it down?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO002": [
+"Accounting",
+"Keeps the agency's books and handles its payments."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Buys goods and services and manages contracts."
+],
+"AMP011": [
+"Human resources",
+"Handles hiring, benefits and other staff matters."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP019": [
+"Buildings, property and supplies",
+"Looks after buildings, equipment and supplies."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0014": [
+"Jail and cellblock security",
+"Security at the DC Jail, the Correctional Treatment Facility and the central cellblock."
+],
+"P01401": [
+"Guarding and transport",
+"Supervises people in custody, moves them safely and guards them during hospital stays."
+],
+"PS0015": [
+"Care for people in jail",
+"Health care, food, programs and other services for people in custody."
+],
+"P01501": [
+"Case management and programs",
+"Helps people adjust to custody and offers chances for personal development."
+],
+"P01502": [
+"Health care",
+"Medical and mental health care that the Constitution requires for people in custody."
+],
+"P01503": [
+"Food, laundry and daily needs",
+"Meets the daily personal needs of people in custody."
+],
+"PS0016": [
+"Investigations",
+"Investigates matters that affect the security of the jail."
+],
+"P01601": [
+"Investigators",
+"Staff who investigate matters inside corrections facilities."
+],
+"PS0017": [
+"Support after release",
+"Programs meant to help people avoid returning to jail."
+],
+"P01701": [
+"Community corrections",
+"Community programs for people serving short sentences or awaiting trial."
+]
+}
+},
+"FR0": {
+"short": "Crime lab and public health lab",
+"desc": "Collects and tests evidence from crime scenes, and runs the public health lab that tests for diseases and hazardous substances.",
+"ask": "How long do police and prosecutors wait for evidence results, and how many tests are sent to outside labs?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Staff who share information with the public and the press."
+],
+"AMP011": [
+"Human resources",
+"Handles hiring, benefits and other staff matters."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Sets goals and tracks how well the agency is doing."
+],
+"AMP026": [
+"Staff training",
+"Trains the agency's workforce."
+],
+"PS0025": [
+"Laboratories and crime scenes",
+"Scientific testing for criminal cases and public health."
+],
+"P02502": [
+"Crime scene teams",
+"Collect, process and preserve evidence from crime scenes."
+],
+"P02504": [
+"Crime lab",
+"Analyzes fingerprints, firearms, ammunition, blood and other samples for criminal investigations."
+],
+"P02506": [
+"Public health lab",
+"Tests samples for infectious diseases, hazardous chemicals and contamination."
+]
+}
+},
+"JZ0": {
+"short": "Youth rehabilitation",
+"desc": "Supervises, houses and supports young people whom the courts have placed in the city's custody or care, in secure facilities and in the community.",
+"ask": "How many young people are in secure custody on a typical day, and how many are back in court within a year of leaving?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Plans the agency's budget and tracks its spending."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP005": [
+"Contracts and purchasing",
+"Buys goods and services and manages contracts."
+],
+"AMP008": [
+"Equal opportunity and diversity",
+"Works on equal opportunity and diversity for staff."
+],
+"AMP009": [
+"Vehicles",
+"Buys, repairs and fuels the agency's vehicles."
+],
+"AMP011": [
+"Human resources",
+"Handles hiring, benefits and other staff matters."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP016": [
+"Planning and performance",
+"Sets goals and tracks how well the agency is doing."
+],
+"AMP019": [
+"Buildings, property and supplies",
+"Looks after buildings, equipment and supplies."
+],
+"AMP023": [
+"Managing resources",
+"Oversees how the agency's staff and other resources are used."
+],
+"AMP026": [
+"Staff training",
+"Trains the agency's workforce."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"HS0035": [
+"Youth and family programs",
+"Custody, care and services for court-involved young people and their families."
+],
+"H03501": [
+"Case management",
+"Creates and tracks an individual plan for each young person and family."
+],
+"H03503": [
+"Education",
+"Schooling for young people in the department's care or custody."
+],
+"H03505": [
+"Youth engagement",
+"Violence prevention and support programs for young people and families."
+],
+"H03506": [
+"Community outreach",
+"Community services, positive activities, parent support groups and family events."
+],
+"H03507": [
+"Health care and meals",
+"Medical care, behavioral health care and food for young people in secure care."
+],
+"H03508": [
+"Housing and custody",
+"Secure custody, shelter care, group living and foster care for court-ordered youth."
+],
+"H03510": [
+"Secure facility operations",
+"Oversees secure facilities, including short-term detention, and referrals to contracted homes."
+]
+}
+},
+"FK0": {
+"short": "DC National Guard",
+"desc": "The city's share of support for the DC National Guard, including facilities, support staff and programs for young people.",
+"ask": "How much of the Guard's cost does the federal government cover, and what does the city get for its own share?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP019": [
+"Buildings and equipment",
+"Looks after the Guard's buildings, property and supplies."
+],
+"AMP026": [
+"Staff training",
+"Trains the agency's workforce."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0012": [
+"Supporting Guard operations",
+"Security, environmental and office support for the Guard."
+],
+"P01202": [
+"Armory office support",
+"Administrative services at the DC Armory."
+],
+"P01204": [
+"Environmental management",
+"Manages environmental matters for the Guard."
+],
+"PS0013": [
+"Youth programs",
+"Mentoring and leadership programs for young people."
+],
+"P01301": [
+"Youth ChalleNGe program",
+"A voluntary program that leads, trains and mentors at-risk youth."
+]
+}
+},
+"FZ0": {
+"short": "Sentencing Commission",
+"desc": "Maintains the guidelines judges use when sentencing people for crimes in DC, and studies how they are followed.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"PS0032": [
+"Sentencing data and guidelines",
+"Tracks sentences, updates the guidelines and trains justice professionals to use them."
+],
+"P03201": [
+"Sentencing data system",
+"Checks how closely sentences follow the guidelines."
+]
+}
+},
+"FB0": {
+"short": "Fire and ambulances",
+"desc": "Firefighters, paramedics, ambulances and rescue teams, plus fire inspections and safety education.",
+"ask": "How quickly do ambulances arrive at the most serious calls, and how much does that vary by neighborhood?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP009": [
+"Vehicles",
+"Buys, repairs and fuels the agency's vehicles."
+],
+"AMP011": [
+"Human resources",
+"Handles hiring, benefits and other staff matters."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP019": [
+"Buildings, property and supplies",
+"Looks after buildings, equipment and supplies."
+],
+"AMP024": [
+"Risk management",
+"Works to reduce injuries, claims and other risks."
+],
+"AMP026": [
+"Staff training",
+"Trains the agency's workforce."
+],
+"PS0006": [
+"Fire, rescue and medical response",
+"Responds to fires and medical emergencies and works to prevent them."
+],
+"P00601": [
+"Emergency radio coordination",
+"Coordinates fire and ambulance radio and data with the 911 center."
+],
+"P00603": [
+"Fire prevention",
+"Inspections, permits, fire investigations, smoke alarms and safety education."
+],
+"P00604": [
+"Fire and ambulance crews",
+"Crews who respond to fires and medical calls and take patients to hospitals."
+],
+"P00608": [
+"Special rescue teams",
+"Technical rescue, hazardous materials and marine response, plus the operations center."
+],
+"P00609": [
+"Technical support",
+"Technical help for investigations, internal affairs, computer systems and radios."
+]
+}
+},
+"BN0": {
+"short": "Homeland security and emergencies",
+"desc": "Prepares for and coordinates the city's response to disasters and major events, and manages homeland security grants, mostly federal.",
+"ask": "If federal homeland security grants shrink, which emergency services would the city keep paying for itself?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO003": [
+"Budget staff",
+"Plans the agency's budget and tracks its spending."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP010": [
+"Homeland security grants",
+"Grants the agency administers, mostly federal homeland security money."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP019": [
+"Buildings, property and supplies",
+"Looks after buildings, equipment and supplies."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PRG000": [
+"Not assigned to a program",
+"Money the city recorded without linking it to a program."
+],
+"PRG001": [
+"No program listed",
+"The city's records do not say which program this money served."
+],
+"PS0001": [
+"Emergency operations",
+"Plans for and coordinates emergencies, major events and threat information."
+],
+"P00101": [
+"Emergency supplies and facilities",
+"Manages the agency's warehouse, vehicles, buildings and emergency supply plans."
+],
+"P00103": [
+"Emergency operations center",
+"The main control center during emergencies, disasters and major events."
+],
+"P00104": [
+"On-scene help and exercises",
+"Trains and advises other agencies and sends coordinators to incidents."
+],
+"P00105": [
+"Threat intelligence",
+"Gathers, analyzes and shares information about threats."
+],
+"P00110": [
+"Special events",
+"Coordinates city agencies for special events."
+],
+"P00113": [
+"Citywide preparedness",
+"Builds the city's ability to prevent, handle and recover from emergencies."
+],
+"P00116": [
+"Workplace safety and security",
+"Keeps the agency's staff, information and buildings safe."
+],
+"PS0002": [
+"Preparing for emergencies",
+"Planning, training and outreach to help the city withstand disasters."
+],
+"P00201": [
+"Public outreach",
+"Tells residents, businesses and visitors how to prepare for emergencies."
+],
+"P00209": [
+"Partnerships",
+"Works with local, state and other partners on emergency planning."
+]
+}
+},
+"DV0": {
+"short": "Judge nominating commission",
+"desc": "Screens applicants for DC's local courts and recommends candidates to the President, who makes the nominations.",
+"items": {
+"PS0003": [
+"Screening judge candidates",
+"Recruits applicants, checks backgrounds and gathers public comments."
+]
+}
+},
+"FA0": {
+"short": "Police (MPD)",
+"desc": "The Metropolitan Police Department: officers on patrol in seven districts, detectives, special units and the staff who support them.",
+"ask": "Why was the approved police overtime budget for 2026 less than half of what the department spent on overtime in 2025?",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AFO002": [
+"Accounting",
+"Keeps the agency's books and handles its payments."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Staff who share information with the public and the press."
+],
+"AMP009": [
+"Vehicles",
+"Buys, repairs and fuels the agency's vehicles."
+],
+"AMP011": [
+"Human resources",
+"Handles hiring, benefits and other staff matters."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP014": [
+"Lawyers",
+"Legal advice and representation for the agency."
+],
+"AMP019": [
+"Buildings, property and supplies",
+"Looks after buildings, equipment and supplies."
+],
+"AMP022": [
+"Records",
+"Keeps and manages the agency's records."
+],
+"AMP026": [
+"Staff training",
+"Trains the agency's workforce."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0005": [
+"Policing",
+"Patrol, investigations, special units and internal affairs."
+],
+"P00501": [
+"Internal affairs",
+"Investigates alleged officer misconduct and uses of force."
+],
+"P00502": [
+"Detectives and investigations",
+"Investigates crimes, supports victims and protects witnesses."
+],
+"P00503": [
+"Patrol in the seven districts",
+"Officers who patrol neighborhoods and respond to calls."
+],
+"P00504": [
+"Special operations",
+"Specialized patrol, tactical, rescue and security units."
+]
+}
+},
+"FS0": {
+"short": "Administrative hearings court",
+"desc": "An independent office whose judges settle disputes between residents, businesses and more than 40 city agencies.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0026": [
+"Handling cases",
+"Takes in cases and helps the people involved."
+],
+"P02601": [
+"Case intake and customer service",
+"Receives cases, keeps the files and answers questions."
+],
+"PS0027": [
+"Hearings and decisions",
+"Judges and legal staff who hear and decide cases."
+],
+"P02701": [
+"Pretrial work and mediation",
+"Pretrial management, hearings, appeals and mediation."
+],
+"P02702": [
+"Trials, appeals and legal support",
+"Helps judges with research, legal analysis and written orders."
+]
+}
+},
+"HM0": {
+"short": "Human Rights Office",
+"desc": "Investigates and resolves complaints of discrimination in jobs, housing, schools and public places.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP016": [
+"Planning and performance",
+"Sets goals and tracks how well the agency is doing."
+],
+"HS0021": [
+"Discrimination complaints",
+"Takes in, investigates and resolves discrimination complaints."
+],
+"H02103": [
+"Taking complaints",
+"Helps people file a complaint and assesses it."
+],
+"H02104": [
+"Investigations",
+"Investigates complaints about jobs, schools, public places and language access."
+],
+"H02105": [
+"Mediation",
+"Helps both sides try to settle without a long case."
+],
+"H02106": [
+"Public education",
+"Teaches people about their rights and responsibilities under the law."
+],
+"HS0022": [
+"Bullying and language access",
+"Coordinates bullying prevention and enforces the right to language help from city agencies."
+]
+}
+},
+"NS0": {
+"short": "Violence prevention office",
+"desc": "Works to prevent violence without relying on police alone, by reaching people at highest risk and supporting families affected by it.",
+"items": {
+"AFO000": [
+"Finance staff",
+"Accountants and budget staff who manage the agency's money."
+],
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0034": [
+"Violence prevention programs",
+"Outreach, job training and family support in communities affected by violence."
+],
+"P03401": [
+"Help for families and survivors",
+"Immediate support for people affected by homicide and other violent crime."
+],
+"P03403": [
+"Pathways job and support program",
+"Job training, mental health support and education to reduce criminal justice involvement."
+],
+"P03405": [
+"Violence interrupters and outreach",
+"Builds relationships in high-violence communities with the people most at risk."
+]
+}
+},
+"FH0": {
+"short": "Police complaints office",
+"desc": "Independently investigates and resolves complaints about officers in the city police and Housing Authority police.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0007": [
+"Resolving complaints",
+"Investigates, mediates and decides complaints about police."
+],
+"P00702": [
+"Investigations",
+"Investigates complaints of officer misconduct."
+],
+"PS0008": [
+"Policy recommendations",
+"Suggests improvements to police training, supervision and practices."
+],
+"PS0009": [
+"Public outreach",
+"Tells residents about their rights and how to file a complaint."
+]
+}
+},
+"RC0": {
+"short": "Returning citizens office",
+"desc": "Helped residents coming home from jail or prison. Its work moved into the Executive Office of the Mayor after fiscal year 2025.",
+"items": {
+"PRG000": [
+"Not assigned to a program",
+"Money the city recorded without linking it to a program."
+],
+"PS0035": [
+"Help for returning citizens",
+"Support for residents coming home from jail or prison."
+],
+"P03501": [
+"Services and grants",
+"The office's staff, services and grants for returning residents."
+]
+}
+},
+"FX0": {
+"short": "Medical examiner",
+"desc": "Determines how and why people died in violent, sudden or unexplained cases, and supports grieving families.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP022": [
+"Records",
+"Keeps and manages the agency's records."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0028": [
+"Death investigations",
+"Determines the cause and manner of death."
+],
+"P02801": [
+"Identifying the dead",
+"Confirms identities and manages cases of unidentified people."
+],
+"P02802": [
+"Investigators",
+"Gather evidence and medical information about a death."
+],
+"P02803": [
+"Autopsies",
+"Doctors examine bodies to determine the cause and manner of death."
+],
+"P02806": [
+"Mortuary services",
+"Transports bodies and assists with autopsies."
+],
+"PS0029": [
+"Learning from deaths",
+"Reviews deaths within certain groups to find problems the city could fix."
+],
+"P02903": [
+"Fatality review panels",
+"Review the circumstances of deaths and recommend improvements."
+],
+"PS0030": [
+"Drug and alcohol testing",
+"Tests samples for alcohol, drugs and other toxins."
+],
+"P03001": [
+"Toxicology lab",
+"The laboratory that runs the tests."
+]
+}
+},
+"FQ0": {
+"short": "Deputy Mayor for Public Safety",
+"desc": "Supports citywide public safety initiatives and a program that works with young adults to curb violence.",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0036": [
+"Public safety initiatives",
+"Projects that support public safety across the city."
+],
+"P03621": [
+"Citywide safety projects",
+"Initiatives run through the deputy mayor's office."
+],
+"PS0050": [
+"Leadership Academy",
+"Mentoring and support for young adults in communities most affected by violence."
+],
+"P05001": [
+"Work with young adults",
+"Builds lasting relationships and offers positive alternatives to violence."
+]
+}
+},
+"UC0": {
+"short": "911 and 311 call center",
+"desc": "Answers 911 emergency calls and 311 city service requests, dispatches first responders and runs the public safety radio network.",
+"ask": "How often are 911 calls answered within the city's target time, and how are dispatch errors tracked and reported?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP003": [
+"Communications",
+"Staff who share information with the public and the press."
+],
+"AMP012": [
+"Computers and IT",
+"Computers, software, networks and technical support."
+],
+"AMP016": [
+"Planning and performance",
+"Sets goals and tracks how well the agency is doing."
+],
+"AMP020": [
+"Quality checks",
+"Reviews the quality of the agency's work."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0037": [
+"Phone, radio and data systems",
+"The technology behind 911, 311 and first responder communications."
+],
+"P03701": [
+"911 and 311 phone systems",
+"Phone, data and dispatch systems at two locations."
+],
+"P03702": [
+"Mobile computers for responders",
+"Equipment that sends information to first responders, plus technical support."
+],
+"P03703": [
+"Public safety radios",
+"Runs the radio network used by police, fire and other agencies."
+],
+"PS0038": [
+"Answering calls",
+"Call takers, dispatchers and customer service staff."
+],
+"P03801": [
+"Call recordings and transcripts",
+"Transcribes emergency and service calls for public safety and other agencies."
+],
+"P03802": [
+"311 city services",
+"Handles requests such as trash pickup, pothole repair and recycling."
+],
+"P03803": [
+"911 emergency calls",
+"Answers emergency calls and sends police, fire and ambulance crews."
+]
+}
+},
+"FO0": {
+"short": "Victim services and justice grants",
+"desc": "Funds community groups that help crime victims, people coming home from prison, and low-income residents who need a lawyer.",
+"ask": "How does the city check that grant-funded groups are reaching the crime victims who most need help?",
+"items": {
+"AMP000": [
+"Running the agency",
+"Leadership and back-office support that keeps the agency working."
+],
+"AMP030": [
+"Leadership office",
+"The director's office and senior managers."
+],
+"PS0018": [
+"Civil legal aid",
+"Free legal help for low-income and underserved residents."
+],
+"P01801": [
+"Grants for civil legal help",
+"Funds legal aid groups and helps repay loans for lawyers who serve low-income residents."
+],
+"PS0019": [
+"Help returning from prison",
+"Support for people in prison and those coming home."
+],
+"P01903": [
+"Reentry grants",
+"Funds groups that connect people leaving prison or jail to support."
+],
+"PS0023": [
+"Help for crime victims",
+"Services for victims of all types of crime."
+],
+"P02303": [
+"Victim services grants",
+"Funds agencies and community groups that support crime victims."
+],
+"PS0044": [
+"Building up community groups",
+"Helps small and grassroots community groups grow."
+],
+"P04402": [
+"Small grants and training",
+"Small grants, training and technical help for grassroots groups."
+]
+}
+},
+"FD0": {
+"short": "Police and firefighter pensions",
+"desc": "The city's required yearly payment into the pension fund for police officers and firefighters.",
+"ask": "What changed in the pension study to make the required payment rise so sharply in one year, and could it happen again?",
+"items": {
+"CO0017": [
+"Pension fund for police and fire",
+"The city's payment as an employer, set by a yearly actuarial study."
+],
+"C01701": [
+"Yearly pension contribution",
+"Covers benefits earned since mid-1997. The federal government pays for earlier years."
+]
+}
+}
+}

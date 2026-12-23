@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <title>Follow the Chocolate</title>
-<meta name="claude:search" content="An interactive look at 30 years of Washington, DC's city budget, 1995 to 2025. Two chocolate bars of 100 squares show where each $100 of spending went in any two years you pick, with trend charts by category, tax sources, a tax bill splitter, debt, police and school figures, and questions to ask. Also: DC budget explorer, municipal spending dashboard, where do my taxes go.">
+<meta name="claude:search" content="An interactive look at Washington, DC's city budget. A zoomable treemap drawn as a chocolate bar breaks 2025 spending into categories, agencies, programs and activities, with search. Below it: 30 years of trends from 1995 to 2025, tax sources, a tax bill splitter, debt, police and school figures, and questions to ask. Also: DC budget explorer, municipal spending dashboard, where do my taxes go.">
 <meta name="description" content="30 years of Washington, DC's budget in plain English, from the city's own audited reports.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d08);--ink:light-dark(#2a140d,#f8ece6);--soft:light-dark(#6d5148,#c9aea3);--rule:light-dark(#e5d9d4,#46291f);--hot:light-dark(#c2164f,#ff6f9c);--cocoa:#2a140d;
---human:#338ced;--schools:#e76624;--safety:#00a888;--admin:#d28e05;--debt:#e24d8b;--works:#0aac23;--econ:#9887ef}
+--human:#338ced;--schools:#e76624;--safety:#00a888;--admin:#d28e05;--debt:#e24d8b;--works:#0aac23;--econ:#9887ef;--edu:var(--schools);--gov:var(--admin);--ops:var(--works);--transfer:#b98a78}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:16px}
@@ -57,6 +57,40 @@ ol{padding-left:22px;margin:0}li{margin-bottom:16px;max-width:66ch}
 details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:10px}
 .scroll{overflow-x:auto}.scroll table{min-width:820px;font-size:14px}
 #tip{position:fixed;pointer-events:none;background:#2a140d;color:#fff;border:1px solid #7a5546;border-radius:8px;padding:6px 10px;font-size:14px;z-index:9;opacity:0;white-space:pre-line}
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:8px clamp(24px,4vw,56px);align-items:end;margin-bottom:22px}.lead p{margin:0 0 6px}
+.lead h1{margin:0;font-size:clamp(32px,4.2vw,46px)}header.cocoa{padding-top:clamp(22px,2.6vw,34px)}header .brand{margin-bottom:16px}
+.nav{display:flex;gap:10px;align-items:center;margin-bottom:10px}.nav nav{flex:1}
+button:disabled{opacity:.4;cursor:default}
+#crumbs{display:flex;list-style:none;padding:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none}#crumbs li{margin:0;flex:none;display:flex;align-items:center}
+#crumbs button{border:0;padding:0 4px;text-decoration:underline;text-underline-offset:3px;font-weight:400}#crumbs span{font-weight:700;padding:0 4px}
+#crumbs li+li::before{content:"›";padding:0 6px;color:var(--soft)}
+.search{position:relative;flex:0 1 300px}.search input::placeholder{color:var(--soft);font-weight:400;opacity:1}
+#hits{position:absolute;right:0;top:50px;z-index:5;list-style:none;margin:0;padding:6px;width:min(420px,calc(100vw - 32px));background:#3a1e14;border:1px solid #7a5546;border-radius:10px}
+#hits li{margin:0}#hits button{width:100%;border:0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;text-align:left;padding:8px 10px;align-items:center}#hits button:hover,#hits button:focus{background:#5a392d}
+#hits small{grid-column:1;font-weight:400;font-size:13px;color:var(--soft)}#hits b{grid-column:2;grid-row:1/3;white-space:nowrap}#hits .none{padding:10px}
+.dig{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px}
+#map{position:relative;height:clamp(440px,66vh,660px);background:#170a06;border-radius:12px;overflow:hidden;isolation:isolate}
+.layer{position:absolute;inset:0;transform-origin:0 0}
+.piece{position:absolute;min-height:0;padding:0;border:0;border-radius:6px;background:var(--c);color:#1b0a04;overflow:hidden;text-align:left;cursor:pointer;box-shadow:inset 0 3px 0 #ffffff50,inset 0 -4px 0 #00000038,inset 3px 0 0 #ffffff22,inset -3px 0 0 #0000001c}
+.piece i{position:absolute;box-shadow:inset 1.5px 1.5px 0 #ffffff3d,inset -1.5px -1.5px 0 #0000002e}
+.piece span{position:absolute;inset:9px 11px auto;line-height:1.12;pointer-events:none}.piece b{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;font-weight:700}
+.piece small{display:block;overflow:hidden;font-size:max(13px,.78em);font-weight:600;margin-top:3px;white-space:nowrap}
+.piece .side{writing-mode:vertical-rl;inset:11px auto auto 50%;transform:translateX(-50%);white-space:nowrap}.piece .side b{display:block}
+.piece:hover{filter:brightness(1.1)}.piece:focus-visible{outline:3px solid #fff;outline-offset:-4px;z-index:2}.piece.on{outline:4px solid #fff;outline-offset:-4px}
+.moving .piece{pointer-events:none}
+#about{align-self:start}#about h3{font:400 26px/1.1 "Lilita One","Arial Black",sans-serif;margin-bottom:8px}#about .big{font-size:36px;margin:6px 0 2px}#about p{margin-bottom:10px}
+.strip{border-top:1px solid var(--rule);padding:10px 0 4px}.strip h4{margin:0 0 8px;font-size:15px}
+.stack{display:flex;gap:2px;height:14px}.stack i,.strip li i{background:var(--c)}.stack i{min-width:2px;border-radius:2px}
+.strip ul{list-style:none;margin:8px 0 6px;padding:0;font-size:14px}.strip li{margin:0 0 2px}.strip li i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px}
+.years{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;align-items:end;margin-bottom:6px;text-align:center;font-size:13px}.years i{display:block;background:var(--c);border-radius:4px 4px 0 0;margin:2px 0}.years i.plan{background:none;border:2px solid var(--c);border-bottom:0}.years small{font-size:13px;color:var(--soft)}
+#about h4{margin:14px 0 4px;font-size:15px}.facts{list-style:none;padding:0;margin:0}.facts li{margin:0}.facts button{width:100%;text-align:left;font-weight:400;border:0;border-top:1px solid var(--rule);border-radius:0;padding:9px 0 9px 20px;position:relative;line-height:1.4}.facts button::before{content:'';position:absolute;left:0;top:14px;width:11px;height:11px;border-radius:3px;background:var(--c)}.facts button:hover{text-decoration:underline;text-underline-offset:3px}
+#about .ask{border-top:1px solid var(--rule);padding-top:10px}
+.list{margin:26px 0 18px}.list h3{margin-bottom:8px}
+#inside{list-style:none;padding:0;columns:300px 3;column-gap:28px}#inside li{margin:0;break-inside:avoid;max-width:none}
+#inside button{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;border:0;border-radius:0;padding:8px 0 6px;text-align:left;font-weight:400;align-items:end}#inside button b{white-space:nowrap}#inside button i{grid-column:1/-1;height:5px;background:var(--c);border-radius:0 3px 3px 0}#inside button:hover span,#inside button[aria-current] span{text-decoration:underline;text-underline-offset:3px}#inside .note{padding-top:10px}
+.then{border-top:1px solid var(--rule)}
+@media(max-width:960px){.lead,.dig{grid-template-columns:minmax(0,1fr)}.nav{flex-wrap:wrap}.nav nav{order:3;flex:1 0 100%}.search{flex:1}}
+@media(max-width:560px){#map{height:min(68vh,520px)}}
 @media(max-width:860px){.hero,.split{grid-template-columns:minmax(0,1fr)}.pace .row{grid-template-columns:minmax(0,1fr) auto}.pace .track{grid-column:1/-1;order:3}}
 @media(max-width:560px){th,td{padding:9px 4px;font-size:14px}}
 </style>
@@ -64,9 +98,29 @@ details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;p
 <body>
 <header class="cocoa"><div>
   <p class="brand">Follow the Chocolate</p>
+  <div class="lead">
+    <h1>One of every four dollars DC spends goes through a single health agency</h1>
+    <p>This is the city’s $17.7 billion for fiscal year 2025, drawn as a bar of chocolate. Bigger pieces cost more. Click one to break it open and keep going, from a department down to a single activity.</p>
+  </div>
+  <div id="explore">
+    <div class="nav">
+      <button type="button" id="back" disabled>Back</button>
+      <nav aria-label="Where you are"><ol id="crumbs"></ol></nav>
+      <div class="search"><input id="find" type="search" placeholder="Search police, Medicaid, trash…" aria-label="Search agencies and programs" autocomplete="off"><ul id="hits" hidden></ul></div>
+    </div>
+    <div class="dig">
+      <div id="map" role="group" aria-label="Spending as pieces of chocolate"></div>
+      <div id="about" aria-live="polite"></div>
+    </div>
+    <div class="list"><h3 id="insideh"></h3><ol id="inside"></ol></div>
+    <p class="small soft">Source: the city’s 2025 audited report and each agency’s budget chapter. This chart counts spending the way the city’s yearly budget does, so its $17.7 billion total is lower than the $19.6 billion used in the 30-year comparisons below. <a href="#notes">Why the totals differ</a></p>
+  </div>
+</div></header>
+
+<section class="cocoa then"><div>
   <div class="hero">
     <div>
-      <h1>DC spends $28,180 a year per resident. In 1995 it was $15,511.</h1>
+      <h2>DC spends $28,180 a year per resident. In 1995 it was $15,511.</h2>
       <p>Both figures are in 2025 dollars, so that is after inflation. Older reports covered fewer funds, so part of the rise is bookkeeping. On today’s accounting, which starts in 2002, it went from $17,307 to $28,180, up 63%.</p>
       <p>Each square in these bars is $1 of every $100 the city spent running itself. Pick any two years and compare.</p>
       <p class="small soft">Source: the city’s audited annual reports, fiscal years 1995 to 2025. DC does the work of a city, a county and a state, so its totals look large next to an ordinary city’s.</p>
@@ -80,7 +134,8 @@ details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;p
   </div>
   <table style="margin-top:20px"><thead><tr><th>Where it went</th><th id="hA"></th><th id="hB"></th><th>Change per resident, after inflation</th></tr></thead><tbody id="cmp"></tbody></table>
   <p class="small soft" style="margin-top:14px" id="cmpnote"></p>
-</div></header>
+</div></section>
+
 
 <section><div>
   <h2>Every category, every year</h2>
@@ -142,7 +197,7 @@ details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;p
 </div></section>
 
 <section><div>
-  <h2>How this was made</h2>
+  <h2 id="notes">How this was made</h2>
   <div class="split">
     <div>
       <p><b>What counts as spending.</b> Day-to-day spending plus debt payments, for all governmental funds. Construction and other capital outlay ($2.1 billion in 2025) is left out of the bars because the older tables don’t report it the same way.</p>
@@ -151,6 +206,8 @@ details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;p
       <p><b>2022.</b> Governmental direction spikes in 2022, the year the city first recorded long-term leases as debt under new accounting rules ($1.2 billion). Read that year with care.</p>
     </div>
     <div>
+      <p><b>The zoomable chart.</b> Categories and agencies come from Exhibit D-1 of the 2025 audited report. Programs and activities come from the 2025 actuals in each agency’s FY 2027 budget chapter. The pieces add up to the audited $17,652,203,000. Names and descriptions are our plain-English rewording. DC Public Schools doesn’t publish an activity breakdown in its chapter, so it is split by type of cost.</p>
+      <p><b>Why the totals differ.</b> The chart uses the city’s budget accounting, which covers its yearly budget. The 30-year comparisons use standard government accounting for all governmental funds, which counts some spending, including part of debt service, that sits outside that schedule. The chart also has one extra category, cash set aside for construction. Use the chart to see what is inside a category and the comparisons to see change over time.</p>
       <p><b>Checks.</b> Every year’s categories were added up and matched to the total printed in the city’s own report. The 1995 to 2006 tables were read from scanned pages, so the check matters most there.</p>
       <p><b>Inflation and population.</b> Consumer Price Index averaged over each fiscal year (October to September), and Census population estimates. The estimate falls by 37,000 between 2019 and 2020, partly because the 2020 count reset it, which nudges per-resident figures up from 2020 on.</p>
       <p><b>Sources.</b> DC Office of the Chief Financial Officer: <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/ocfo4.pdf">2001</a>, <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/ocfo_cafr_2010.pdf">2010</a>, <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/FY%202016%20DC%20CAFR.pdf">2016</a> and <a href="https://cfo.dc.gov/page/annual-comprehensive-financial-report-2025">2025</a> reports. Schools: <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_236.65.asp">NCES Digest, table 236.65</a>. Population and prices: Census Bureau and BLS.</p>
@@ -162,6 +219,9 @@ details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;p
 <div id="tip" role="status"></div>
 
 <script src="data.js"></script>
+<script src="tree.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3-hierarchy@3.1.2/dist/d3-hierarchy.min.js"></script>
+<script src="explore.js"></script>
 <script>
 {
 const $=i=>document.getElementById(i),D=DATA,Y=D.years,N=Y.length,last=N-1;
@@ -230,8 +290,9 @@ add('Debt per resident','2025 dollars. From 2022 this also counts leases, about 
 
 $('all').innerHTML='<thead><tr><th>Year</th>'+CATS.map(c=>`<th>${c[1]}</th>`).join('')+'<th>Total</th><th>Population</th></tr></thead><tbody>'+Y.map((y,i)=>`<tr><td>${y}</td>`+CATS.map(([k])=>`<td>${num(D.spend[k][i]/1e3)}</td>`).join('')+`<td><b>${num(total[i]/1e3)}</b></td><td>${num(D.pop[i])}</td></tr>`).reverse().join('')+'</tbody>';
 
+const S0=location.hash,show=explorer({pop:D.pop[last],onmove:id=>{S.at=id;save();const h='#'+id.toLowerCase();if(location.hash!==h&&(id!=='everything'||location.hash))location.hash=h}});
 function save(){window.claude?.hot?.snapshot?.(()=>S)}
-function start(d){Object.assign(S,d||{});$('from').value=S.from;$('to').value=S.to;$('bill').value=S.bill;compare();cats();bill()}
+function start(d){Object.assign(S,d||{});if(d&&d.at&&S0.length<2)show(d.at);$('from').value=S.from;$('to').value=S.to;$('bill').value=S.bill;compare();cats();bill()}
 start();window.claude?.hot?.ready?.(d=>{if(d&&'from' in d)start(d)});
 }
 </script>

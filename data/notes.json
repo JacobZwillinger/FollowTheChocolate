@@ -1,0 +1,190 @@
+{
+ "facts": {
+  "everything": [
+   [
+    "HT0",
+    "The city’s Medicaid agency spent $4.41 billion. Federal money covered 71% of it."
+   ],
+   [
+    "KE0",
+    "DC’s payment to Metro rose from $507 million in 2024 to $721 million in 2025."
+   ],
+   [
+    "FA0",
+    "Police overtime cost $96 million. The approved 2026 budget has $39 million for it, and 2027 has $81 million."
+   ],
+   [
+    "GO0",
+    "Busing students with disabilities cost $137 million, more than the $101 million the city gave its own university."
+   ],
+   [
+    "UZ0",
+    "The affordable housing fund spent $240 million. Its approved 2027 budget is $63 million."
+   ]
+  ],
+  "human": [
+   [
+    "HT0-HS0027",
+    "Managed care health plans received $2.28 billion, more than half of what the Medicaid agency spent."
+   ],
+   [
+    "JA0-H03017",
+    "Rapid rehousing for families cost $112 million. The approved 2026 budget is $36 million."
+   ],
+   [
+    "JA0-H03008",
+    "Emergency rent help fell from $60 million in 2024 to $26 million in 2025."
+   ]
+  ],
+  "edu": [
+   [
+    "GC0",
+    "Charter schools and DC Public Schools had nearly equal operating costs: $1.39 billion and $1.40 billion."
+   ],
+   [
+    "GA0-PAY",
+    "84¢ of every dollar DC Public Schools spent went to pay and benefits."
+   ],
+   [
+    "GX0",
+    "The required payment into teachers’ pensions rose from $50 million in 2024 to $81 million in 2025."
+   ]
+  ],
+  "safety": [
+   [
+    "FL0-P01502",
+    "Health care for people in jail rose from $35 million in 2024 to $52 million in 2025."
+   ],
+   [
+    "FD0",
+    "The required payment into police and firefighter pensions rose from $80 million to $143 million in a year."
+   ],
+   [
+    "BN0",
+    "About 90% of what the homeland security agency spent was federal grant money."
+   ]
+  ],
+  "gov": [
+   [
+    "AM0-GO0019",
+    "The city spent $157 million renting space in buildings it doesn’t own."
+   ],
+   [
+    "SB0",
+    "The 2025 presidential inauguration cost the city $47 million, all covered by federal payments."
+   ],
+   [
+    "ZH0",
+    "Settlements and court judgments cost $40 million, up from $21 million in 2024."
+   ]
+  ],
+  "ops": [
+   [
+    "KE0",
+    "Metro took 48¢ of every dollar in this group."
+   ],
+   [
+    "KV0",
+    "The DMV spent more on tickets and hearings ($25 million) than on driver licenses and vehicle services together ($22 million)."
+   ],
+   [
+    "KT0-G01402",
+    "Cleaning streets and public spaces cost $39 million, more than household trash and recycling pickup at $29 million."
+   ]
+  ],
+  "econ": [
+   [
+    "HY0-R03905",
+    "Local rent vouchers took 88¢ of every dollar the city paid the Housing Authority."
+   ],
+   [
+    "EB0",
+    "The deputy mayor’s economic development office spent $66 million, down from $121 million in 2024."
+   ]
+  ]
+ },
+ "cautions": {
+  "GC0": "The city appears to have changed how it codes this agency’s spending. The 2025 split probably shows too much under general education and too little under special education, at-risk students and facilities. The total is solid.",
+  "KA0": "This covers day-to-day spending only. The department spent another $472 million on construction and other capital projects in 2025. Its programs have since been reorganized, so 2025 names may not match newer budgets.",
+  "KG0": "This agency’s programs have since been reorganized, so 2025 names may not match newer budgets.",
+  "KE0": "In 2025 the city recorded most of this as an operating subsidy. In 2024 it was recorded mostly as capital projects.",
+  "HT0": "A $14.6 million credit the city didn’t assign to any program is included in this total. The city’s budget chapter doesn’t explain it.",
+  "GA0": "DC Public Schools’ chapter doesn’t break spending down by program, so this shows types of cost instead. School construction is separate.",
+  "GD0": "This agency’s programs have since been reorganized, so 2025 names may not match newer budgets."
+ },
+ "plain_names": {
+  "INFORMATION TECHNOLOGY SERVICES": "Computers and IT",
+  "AGENCY ACCOUNTING SERVICES": "Accounting",
+  "AGENCY BUDGETING AND FINANCIAL MANAGEMENT SERVICES": "Budgeting",
+  "HUMAN RESOURCE SERVICES": "Human resources",
+  "AGENCY FINANCIAL OPERATIONS": "Finance staff",
+  "AGENCY MANAGEMENT PROGRAM": "Running the agency",
+  "FFS - CHILDLESS ADULTS (GROUP 8)": "Direct Medicaid bills, childless adults",
+  "FFS - CHIP": "Direct bills, children’s health insurance",
+  "DCAS ORGANIZATIONAL CHANGE MANAGEMENT": "DC Access System training and rollout",
+  "DCAS PROJECT MANAGEMENT": "DC Access System project management",
+  "DCAS PROGRAM MANAGEMENT": "DC Access System program management",
+  "DCAS HHS FUNCTIONAL": "DC Access System health and benefits",
+  "E&E SUPPORT - PMO/SME - DCAS": "DC Access System support",
+  "E & E SYSTEMS": "Eligibility and enrollment systems",
+  "MANAGED CARE MGT": "Managed care oversight",
+  "CLINICIANS, RX AND ACUTE CARE": "Doctors, prescriptions and acute care",
+  "HIE: HEALTH INFORMATION EXCHANGE": "Health information exchange",
+  "AGENCY /CLUSTER FINANCIAL EXECUTIVE ADMINISTRATION": "Finance leadership",
+  "AGENCY/CLUSTER SHARED SERVICES": "Shared finance services",
+  "EXTENDED SCHOOL YEAR (ESY)": "Extended school year",
+  "MYSCHOOLDC": "My School DC lottery",
+  "HEALTH CARE DELIVERY MGT SUPPORT SVCS": "Health care delivery support",
+  "PSYCHIATRIC RESIDENTIAL TREATMENT FACILITY (PRTF)": "Psychiatric residential treatment",
+  "ORA OFFICE OF RESEARCH AND DATA ANALYSIS": "Research and data analysis",
+  "PARENT EARLY CHILDHOOD ENHANCEMENT PROGRAM (PIECE)": "Parent and early childhood program",
+  "P-CARD CLEARING": "Purchase card adjustments",
+  "PURCHASE CARD": "Purchase cards",
+  "YOUTH SERVICES: DIVERSION PROGRAM (STEP)": "Youth diversion program",
+  "OFFICE OF THE DIVISION DEPUTY - PERSONNEL LABOR AN": "Division office, personnel and labor",
+  "OFFICE OF THE DIVISION DEPUTY - LEGAL COUNSEL": "Division office, legal counsel",
+  "OFOS ACCOUNTING POLICIES AND PROCEDURES DIVISION": "Accounting policies and procedures",
+  "OFOS OFFICE OF THE DEPUTY CFO": "Office of the deputy CFO",
+  "OFT ECONOMIC DEVELOPMENT FINANCE DIVISION": "Economic development finance",
+  "OFT GRANTS MANAGEMENT DIVISION": "Grants management",
+  "OCFO OFFICE OF LEARNING AND DEVELOPMENT": "Staff learning and development",
+  "OCFO OFFICE OF COMMUNICATIONS": "Communications",
+  "TRANSPORATION AND GROUNDS SERVICES": "Transportation and grounds",
+  "HCOA SUPPORT SERVICES": "Health care operations support",
+  "GED": "GED programs",
+  "IT GOVERNANCE, RISK, & COMPLIANCE (GRC)": "IT governance and risk",
+  "HC REFORM AND INNOVATIVE SUPPORT SVS": "Health reform support",
+  "STATEGIC PLANNING SERVICES": "Strategic planning",
+  "CAPITAL CITY FELLOWS ADMINSTRATION": "Capital City Fellows",
+  "ITS, SIGNAL/STREETLIGHT OPS, EDUCATION, SAFE ROUTE": "Signals, streetlights and safe routes",
+  "PFL ENFORCEMENT": "Paid family leave enforcement",
+  "PFL COMPLIANCE": "Paid family leave compliance",
+  "RISK INSPECTIONS AND COORDIN. OF ARMRS": "Risk inspections",
+  "ELLECTRONIC SECURITY SYSTEMS": "Electronic security systems",
+  "JSAT": "JSAT",
+  "EEO AND DIVERSITY": "Equal opportunity and diversity",
+  "SENTENCING GUIDELINES - POLICY REPORTS, PROPOSALS,": "Sentencing guidelines, policy reports",
+  "STUDENTS D.C. COORDINATING COMMITTEE": "Students DC coordinating committee",
+  "D.C. REGISTER": "DC Register",
+  "ADDRESS CONFIDENTIALLY": "Address confidentiality",
+  "ECONOMIC OPPORTUNTIES DEVELOPMENT": "Economic opportunities development",
+  "STATE ENERGY BIL": "State energy, infrastructure law funds",
+  "MMIS SYSTEM AND INFRASTRUCTURE": "Medicaid claims system",
+  "BANK ON DC": "Bank on DC",
+  "SUSTAINABLE DC": "Sustainable DC",
+  "DC CAREER CONNECTIONS": "DC Career Connections",
+  "SERVE DC ADMINISTRATION OFFICE": "Serve DC administration",
+  "EASTERN MARKET SERVICES": "Eastern Market",
+  "MAYOR'S OFFICE OF AFRICAN AMERICAN AFFAIRS": "Office of African American Affairs",
+  "MAYOR'S OFFICE OF CARIBBEAN AFFAIRS": "Office of Caribbean Affairs",
+  "CHILD PROTECTION SECTION III": "Child protection section III",
+  "CHILD PROTECTION SECTION IV": "Child protection section IV",
+  "COMMUNITY BASED PARTNERSHIP, RESEARCH AND POLICY E": "Community partnerships and research",
+  "FINANCE AND GRANTS - POLICY, PLANNING, AND EVALUAT": "Finance and grants",
+  "RESIDENTIAL SERVICES - WEATHERIZATION AND EMERGENC": "Weatherization and emergency repairs",
+  "PUBLIC HEALTH EMERGENCY OPERATIONS AND PROGRAM SUP": "Public health emergency operations",
+  "CURE THE STREETS": "Cure the Streets",
+  "PUBLIC INTEGRITY - LR": "Public integrity",
+  "CLIENT SERVICE- COMPANIES": "Services for companies"
+ }
+}

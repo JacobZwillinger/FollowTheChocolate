@@ -7,14 +7,20 @@ function explorer({pop, onmove}){
   const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
   const NOUN=['kinds of spending','agencies','programs','activities'];
   /* index every piece; fold pieces under 1% of their parent into one that can itself be opened */
-  (function index(n,up,cat,depth){n.up=up;n.cat=cat;n.depth=depth;all.set(n.i.toLowerCase(),n);
-    if(!n.k)return;n.k.forEach(k=>index(k,n,cat||k.i,depth+1));
-    fold(n)})(TREE,null,'',0);
+  const costs=n=>n.c.map(([k,...y])=>({i:n.i+'~'+k,n:COSTS[k][0],d:COSTS[k][1],v:y[1],cost:true}));
+  /* the same money can be split by program (does), team (who) or type of cost (buy). A piece without programs opens into the next best split. */
+  function index(n,up,cat,depth,kind){n.up=up;n.cat=cat;n.depth=depth;n.kind=kind;all.set(n.i.toLowerCase(),n);if(!n.z&&kind==='who'&&up)n.z=up.z;
+    if(n.o||n.c){const alt=(tag,kind,k,z)=>{if(!n.k){n.k=k;n.kind=kind;n.z=z;return n}const a={i:n.i+tag,n:n.n,v:n.v,k,z,base:n};index(a,up,cat,depth,kind);return a};
+      if(n.o)n.kind=n.i==='GA0'?'buy':'does';n.cut={};if(n.k)n.cut[n.kind]=n;
+      if(n.t)n.cut.who=alt('~t','who',n.t,n.i==='GC0'?'schools':'teams');if(n.c)n.cut.buy=alt('~c','buy',costs(n),'types of cost')}
+    if(!n.k)return;n.k.forEach(k=>index(k,n,cat||k.i,depth+1,n.kind));
+    fold(n)}
+  index(TREE,null,'',0);
   function fold(n){const pos=n.k.filter(k=>k.v>0),sum=pos.reduce((s,k)=>s+k.v,0),small=pos.filter(k=>k.v<sum*.01);
-    n.show=pos;if(small.length<3||small.length===pos.length)return;
-    const v=small.reduce((s,k)=>s+k.v,0),m={i:n.i+'-more',n:small.length+' smaller '+(NOUN[n.depth]||'items'),d:`Each one is under 1% of “${n.n}”. They are grouped here so you can open them.`,v,k:small,up:n,cat:n.cat||'',depth:n.depth,more:true};
+    n.show=pos.length?pos:undefined;if(small.length<3||small.length===pos.length)return;
+    const v=small.reduce((s,k)=>s+k.v,0),m={i:n.i+'-more',n:small.length+' smaller '+(n.z||NOUN[n.depth]||'items'),d:`Each one is under 1% of “${n.n}”. They are grouped here so you can open them.`,v,k:small,up:n,cat:n.cat||'',depth:n.depth,kind:n.kind,z:n.z,more:true};
     all.set(m.i.toLowerCase(),m);n.show=pos.filter(k=>!small.includes(k)).concat(m);small.forEach(k=>k.via=m);fold(m)}
-  const parent=n=>n.via||n.up,path=n=>{const p=[];for(;n;n=parent(n))p.unshift(n);return p};
+  const parent=n=>n.via||(n.base||n).via||n.up,path=n=>{const p=[];for(;n;n=parent(n))p.unshift(n);return p};
   const color=n=>n.cat?`var(--${n.cat})`:'var(--works)';
   let at=TREE,pick=null,layer=null;
 
@@ -45,15 +51,15 @@ function explorer({pop, onmove}){
     return L}
 
   function go(n,anim=true){
-    if(!n)return;let leaf=null;if(!n.show){leaf=n;n=parent(n)}
+    if(!n)return;let leaf=null;if(!n.show){leaf=n;while(!n.show)n=parent(n)}
     const from=at,old=layer;at=n;pick=leaf;
     if(window.d3&&box.clientWidth){const fresh=tiles(n);box.append(fresh);layer=fresh;
       if(old&&anim&&from!==n&&!still.matches&&fresh.animate){zoom(old,fresh,from,n)}else old&&old.remove()}
-    crumbs();panel(leaf||n);onmove&&onmove((leaf||n).i)}
+    crumbs();cuts();panel(leaf||n);onmove&&onmove((leaf||n).i)}
   /* going in: the clicked piece grows to fill the bar. Coming out: the bar shrinks back into its piece. */
   function zoom(old,fresh,from,n){const W=box.clientWidth,H=box.clientHeight,opt={duration:520,easing:'cubic-bezier(.6,0,.2,1)',fill:'both'};
     const step=(a,b)=>{const p=path(b);const i=p.indexOf(a);return i>=0?p[i+1]:null};
-    const inn=step(from,n),out=step(n,from),L=inn?old:fresh,hit=inn||out,t=hit&&[...L.children].find(b=>b.n===hit);
+    const inn=step(from,n),out=step(n,from),L=inn?old:fresh,hit=inn||out,t=hit&&[...L.children].find(b=>b.n===(hit.base||hit));
     box.classList.add('moving');const done=()=>{old.remove();if(layer===fresh)box.classList.remove('moving')};
     if(!t){fresh.animate([{opacity:0},{opacity:1}],{duration:220});old.remove();box.classList.remove('moving');return}
     const {x0,y0,x1,y1}=t.c,sx=W/(x1-x0),sy=H/(y1-y0);
@@ -64,28 +70,41 @@ function explorer({pop, onmove}){
   function crumbs(){const c=$('crumbs');c.textContent='';const p=path(pick||at);
     p.forEach((n,i)=>{const li=el('li');if(i===p.length-1){const s=el('span','',n.n);s.setAttribute('aria-current','page');li.append(s)}else{const b=el('button','',n.n);b.type='button';b.onclick=()=>go(n);li.append(b)}c.append(li)});
     $('back').disabled=p.length<2;c.scrollLeft=c.scrollWidth}
-  function strip(title,parts,sum){const d=el('div','strip');d.append(el('h4','',title));
+  function cuts(){const C=$('cuts');C.textContent='';let n=at;while(n.more)n=n.up;const here=n.base||n;let A=here;while(A&&!A.o)A=A.base||A.up;
+    const has=A&&A.cut?{...A.cut}:{};if(here.cut&&here!==A)for(const k of ['does','buy'])if(here.cut[k])has[k]=here.cut[k];
+    if(n.kind==='does'&&here!==A)has.does=n;const ks=['does','who','buy'].filter(k=>has[k]);
+    if(ks.length<2)return C.append(el('span','soft',at.up?'Click a piece to go deeper.':'Click a piece to break it open.'));
+    C.append(el('span','','Split it by'));const sc={GA0:'School',GC0:'School'}[A.i];
+    ks.forEach(k=>{const b=el('button','',{does:'What it does',who:sc||'Team',buy:'What it bought'}[k]);b.type='button';b.setAttribute('aria-pressed',k===n.kind);b.onclick=()=>{go(has[k]);[...C.querySelectorAll('button')].find(x=>x.getAttribute('aria-pressed')==='true')?.focus({preventScroll:true})};C.append(b)})}
+  /* 100 squares of chocolate: how much of the bigger piece this is */
+  function squares(n,up){const p=100*n.v/up.v,d=el('div','squares');d.setAttribute('role','img');d.setAttribute('aria-label',`${share(n.v,up.v)} of ${up.n}`);
+    for(let i=0;i<100;i++){const s=el('i'),f=Math.min(1,p-i);if(f>=.995)s.className='full';else if(f>0){s.className='part';s.style.setProperty('--f',Math.max(12,f*100)+'%')}d.append(s)}return d}
+  function strip(title,parts,sum){if(parts.length>5){const rest=parts.slice(4);parts=parts.slice(0,4).concat([['Everything else',rest.reduce((s,x)=>s+x[1],0)]])}const d=el('div','strip');d.append(el('h4','',title));
     const bar=el('div','stack');parts.forEach(([,v],i)=>{const s=el('i');s.style.width=100*v/sum+'%';s.style.opacity=[1,.62,.36,.2,.12][i];bar.append(s)});d.append(bar);
     const ul=el('ul');parts.forEach(([n,v],i)=>{const li=el('li');const k=el('i');k.style.opacity=[1,.62,.36,.2,.12][i];li.append(k,`${n} ${share(v,sum)}`);ul.append(li)});d.append(ul);return d}
-  function panel(n){const P=$('about');P.textContent='';P.style.setProperty('--c',color(n));const up=parent(n);
+  function panel(x){const P=$('about'),n=x.base||x;P.textContent='';P.style.setProperty('--c',color(n));const up=parent(n);
     P.append(el('h3','',n.n));if(n.d)P.append(el('p','',n.d));
     P.append(el('p','big',money(n.v)));
-    const per=100*n.v/TOTAL;
-    P.append(el('p','soft small',up?`${per>=1?'$'+per.toFixed(per>=10?0:2):per>=.01?Math.round(per*100)+'¢':'Less than 1¢'} of every $100, or ${n.v*1e3/pop>=1?usd(n.v*1e3/pop):'under $1'} per resident`+(up!==TREE?`. ${share(n.v,up.v)} of ${up.n}.`:'.'):`${usd(n.v*1e3/pop)} per resident`));
+    if(up&&n.v>0){P.append(squares(n,up.base||up));const c=el('p','small cap');c.append(el('b','',share(n.v,up.v)),` of ${up===TREE?'everything the city spent':up.n}`);P.append(c)}
+    const per=100*n.v/TOTAL,T=el('dl','tiles'),tile=(v,t)=>{const d=el('div');d.append(el('dt','',t),el('dd','',v));T.append(d)};
+    if(n.v>0){tile(n.v*1e3/pop>=1?usd(n.v*1e3/pop):'under $1','per resident');
+      if(up)tile(per>=1?'$'+per.toFixed(per>=10?0:2):per>=.01?Math.round(per*100)+'¢':'under 1¢','of every $100 the city spent')}
+    if(n.e)tile(n.e.toLocaleString('en-US'),'full-time jobs');if(T.children.length)P.append(T);
     if(n.y){const d=el('div','strip');d.append(el('h4','','Year by year'));const m=Math.max(...n.y,1),t=el('div','years');
-      n.y.forEach((v,i)=>{const c=el('div'),b=el('i');b.style.height=Math.max(2,64*v/m)+'px';if(i>1)b.className='plan';c.append(el('span','',v>=1e6?(v/1e6).toFixed(2)+'B':v>=1e4?Math.round(v/1e3)+'M':(v/1e3).toFixed(1)+'M'),b,el('small','',[2024,2025,2026,2027][i]));t.append(c)});
-      d.append(t,el('p','soft small','2026 and 2027 are approved budgets, not actual spending.'));P.append(d)}
+      n.y.forEach((v,i)=>{const c=el('div'),b=el('i');b.style.height=Math.max(2,64*v/m)+'px';if(i>1)b.className='plan';c.append(el('span','',v>=1e6?(v/1e6).toFixed(2)+'B':v>=1e4?Math.round(v/1e3)+'M':v>=100?(v/1e3).toFixed(1)+'M':v+'K'),b,el('small','',[2024,2025,2026,2027][i]));t.append(c)});
+      d.append(t,el('p','soft small','2026 and 2027 are approved budgets, not actual spending.'+(n.o?'':' The city sometimes moves costs between lines, so a jump can be bookkeeping.')));P.append(d)}
     const F=(names,v)=>names.map((x,i)=>[x,v[i]]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
     if(n.f){const p=F(['City taxes and fees','Federal money','Private grants'],n.f);if(p.length)P.append(strip('Who paid',p,p.reduce((s,x)=>s+x[1],0)))}
-    if(n.s){const p=F(['Pay and benefits','Goods, rent and contracts','Grants, benefits and provider payments','Debt','Other'],n.s);if(p.length>1)P.append(strip('What it was spent on',p,p.reduce((s,x)=>s+x[1],0)))}
+    if(n.c){const p=n.c.filter(c=>c[2]>0).map(c=>[COSTS[c[0]][0],c[2]]);if(p.length>1&&x.kind!=='buy')P.append(strip('What it bought',p,p.reduce((s,x)=>s+x[1],0)))}
+    else if(n.s){const p=F(['Pay and benefits','Goods, rent and contracts','Grants, benefits and provider payments','Debt','Other'],n.s);if(p.length>1)P.append(strip('What it was spent on',p,p.reduce((s,x)=>s+x[1],0)))}
     if(n.q){const q=el('p','ask');q.append(el('b','','Worth asking: '),n.q);P.append(q)}
     if(n.w)P.append(el('p','soft small',n.w));
-    if(n.h){P.append(el('h4','',up?'Worth a look':'Good places to start'));const u=el('ul','facts');n.h.forEach(([id,t])=>{const li=el('li'),b=el('button','',t),k=all.get(id.toLowerCase());b.type='button';b.style.setProperty('--c',color(k));b.onclick=()=>go(k);li.append(b);u.append(li)});P.append(u)}
+    let A=n;while(A&&!A.o)A=A.base||A.up;const tips=n.h||(A&&A.h);if(tips){P.append(el('h4','',up?'Worth a look':'Good places to start'));const u=el('ul','facts');tips.forEach(([id,t])=>{const li=el('li'),b=el('button','',t),k=all.get(id.toLowerCase());b.type='button';b.style.setProperty('--c',color(k));b.onclick=()=>go(k);li.append(b);u.append(li)});P.append(u)}
     if(n.g)P.append(el('p','soft small',`The budget chapter lists ${money(n.g)} for this agency, slightly more than the audited total. The pieces inside use the chapter’s figures.`));
-    let a=n;while(a&&!a.u)a=a.up;if(a){const p=el('p','small'),l=el('a','',a===n?'Read the city’s budget chapter (PDF)':`Read the budget chapter for ${a.n} (PDF)`);l.href=a.u;p.append(l);P.append(p)}
+    let a=n;while(a&&!a.u)a=a.base||a.up;if(a){const p=el('p','small'),l=el('a','',a===n?'Read the city’s budget chapter (PDF)':`Read the budget chapter for ${a.n} (PDF)`);l.href=a.u;p.append(l);P.append(p)}
     /* ranked list: the same pieces, readable without the chart */
-    const O=$('inside');O.textContent='';const src=n.show?n:parent(n),k=src.more?src.k:(src.k||[]);$('insideh').textContent=src===TREE?'All eight kinds of spending':`Everything in “${src.n}”`;
-    const mx=Math.max(...k.map(x=>x.v),1);[...k].sort((a,b)=>b.v-a.v).forEach(x=>{const li=el('li'),b=el('button');b.type='button';b.style.setProperty('--c',color(x));if(x===n)b.setAttribute('aria-current','true');
+    const O=$('inside');O.textContent='';const src=x.show?x:at,k=src.more?src.k:(src.k||[]);$('insideh').textContent=src===TREE?'All eight kinds of spending':`Everything in “${src.n}”`;
+    const mx=Math.max(...k.map(x=>x.v),1);[...k].sort((a,b)=>b.v-a.v).forEach(x=>{const li=el('li'),b=el('button');b.type='button';b.style.setProperty('--c',color(x));if(x===pick)b.setAttribute('aria-current','true');
       const bar=el('i');bar.style.width=Math.max(0,100*x.v/mx)+'%';b.append(el('span','',x.n),el('b','',money(x.v)),bar);b.onclick=()=>{go(x);if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:'start',behavior:still.matches?'auto':'smooth'})};li.append(b);O.append(li)});
     if(k.some(x=>x.v<0))O.append(el('li','soft small note','Negative amounts are corrections or refunds. They can’t be drawn as pieces.'))}
 
@@ -96,7 +115,7 @@ function explorer({pop, onmove}){
   addEventListener('keydown',e=>{if(e.key==='Escape'&&(pick||at!==TREE)&&$('explore').contains(document.activeElement)&&document.activeElement!==$('find'))go(parent(pick||at))});
 
   /* search across every level */
-  const pool=[...all.values()].filter(n=>n!==TREE&&!n.more&&n.v>0),hits=$('hits'),find=$('find');
+  const pool=[...all.values()].filter(n=>n!==TREE&&!n.more&&!n.base&&!n.cost&&n.v>0),hits=$('hits'),find=$('find');
   find.oninput=()=>{const q=find.value.trim().toLowerCase().split(/\s+/).filter(Boolean);hits.textContent='';if(!q.length||q.join('').length<2)return hits.hidden=true;
     const r=pool.map(n=>{const s=(n.n+' '+(n.o||'')).toLowerCase(),d=(n.d||'').toLowerCase();return q.every(w=>s.includes(w))?[2,n]:q.every(w=>s.includes(w)||d.includes(w))?[1,n]:null}).filter(Boolean).sort((a,b)=>b[0]-a[0]||b[1].v-a[1].v).slice(0,8);
     r.forEach(([,n])=>{const li=el('li'),b=el('button');b.type='button';b.append(el('span','',n.n),el('small','',path(n).slice(1,-1).filter(x=>!x.more).map(x=>x.n).join(' › ')||'Kind of spending'),el('b','',money(n.v)));b.onclick=()=>{hits.hidden=true;find.value='';go(n)};li.append(b);hits.append(li)});

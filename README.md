@@ -16,6 +16,7 @@ It is a static site with no build tools. The only library is `d3-hierarchy`, loa
 ## The zoomable chart
 
 - `scripts/extract_chapters.py` downloads the city's budget chapters and audited report, reads their tables, and writes `data/agencies_2025.csv` and `data/activities.csv`. Needs `curl` and `pdftotext`. You only need it for a new year.
+- `scripts/extract_tables.py` reads the “Tables” PDF beside each chapter and writes `data/teams.csv` (spending and staff by office) and `data/costs.csv` (spending by type of cost). These feed the “Split it by” buttons. Agencies whose tables don't add up are left out and printed.
 - `data/words.json` holds the plain-English names, descriptions and questions. `data/notes.json` holds the facts shown beside the chart, cautions about agencies whose codes changed, and name fixes. Edit these by hand.
 - `python3 scripts/build_tree.py` checks that activities add up to programs, programs to agencies, and agencies to the audited $17,652,203 thousand. It stops if they don't. Then it writes `tree.js`.
 - `explore.js` draws the chart. Every piece has a link, such as `#ht0` or `#human`.
@@ -24,7 +25,9 @@ It is a static site with no build tools. The only library is `d3-hierarchy`, loa
 
 - The chart uses the city's budget accounting ($17.7 billion). The 30-year comparisons use governmental-fund accounting ($19.6 billion). Don't mix the two.
 - The Department of Housing and Community Development's chapter is $3.4 million above its audited figure. The chart keeps the audited total and says so.
-- DC Public Schools has no activity table in its chapter, so it is split by type of cost.
+- DC Public Schools has no activity table in its chapter, so it is split by type of cost or by school.
+- Teams and programs are two separate cuts of the same total. The city doesn't publish how they overlap, so the chart never combines them.
+- The Office of the Chief Financial Officer's tables PDF is a scan, and the Public Employee Relations Board's page links another agency's file, so neither has team or cost splits.
 - Programs get recoded often. Compare years at the agency level only.
 
 - Fiscal years 1995 to 2001 cover the General Fund. From 2002 (GASB Statement 34) the figures cover all governmental funds. Comparisons across that line are partly bookkeeping.

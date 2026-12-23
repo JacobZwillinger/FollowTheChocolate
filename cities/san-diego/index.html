@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow the Chocolate: San Diego</title>
+<meta name="description" content="Where San Diego, CA puts its money, drawn as a chocolate bar you can break open.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="cocoa"><div>
+  <p class="brand"><a href="../" style="text-decoration:none">Follow the Chocolate</a></p>
+  <div class="lead"><h1>San Diego spent $7.04 billion in 2024. Break it open and see where it went.</h1><p>Every piece of this chocolate bar is something the city pays for, and bigger pieces cost more. Click one to break it open and keep going.</p></div>
+  <div id="explore">
+    <div class="nav">
+      <button type="button" id="back" disabled>Back</button>
+      <nav aria-label="Where you are"><ol id="crumbs"></ol></nav>
+      <div class="search"><input id="find" type="search" placeholder="Search police, parks, trash…" aria-label="Search departments and programs" autocomplete="off"><ul id="hits" hidden></ul></div>
+    </div>
+    <div class="cuts" id="cuts" role="group" aria-label="Split it by"></div>
+    <div class="dig"><div id="map" role="group" aria-label="Spending as pieces of chocolate"></div><div id="about" aria-live="polite"></div></div>
+    <div class="list"><h3 id="insideh"></h3><ol id="inside"></ol></div>
+    <p class="small soft">Source: U.S. Census Bureau, 2024 Annual Survey of State and Local Government Finances. Pension benefits paid to retirees are not included.</p>
+  </div>
+</div></header>
+
+<section><div>
+  <h2>How San Diego compares</h2>
+  <p>Dollars per resident, from one Census Bureau survey that sorts every city the same way. A city with nothing listed usually leaves that service to a county, state or separate agency.</p>
+  <div style="max-width:340px;margin-bottom:22px"><label for="fn">Pick a service</label><select id="fn"></select></div>
+  <ul class="cmp" id="cmp"></ul>
+  <p class="small soft" style="margin-top:16px" id="cmpn"></p>
+</div></section>
+
+<section class="cocoa"><div class="split"><div></div><div></div></div></section>
+
+<section><div>
+  <h2>Notes and sources</h2>
+  <ul style="padding-left:20px"><li>These figures come from the Census Bureau, not the city’s own budget, so they are sorted by service and not by department.</li><li>The city comparison uses the Census Bureau’s survey of city finances. Its totals won’t match the chart above, because cities budget and count money in different ways.</li></ul>
+  <ul style="padding-left:20px"><li><a href="https://www.census.gov/programs-surveys/gov-finances.html">Census Bureau city finance files</a></li><li><a href="https://www.census.gov/programs-surveys/gov-finances.html">Census Bureau city finance survey</a></li></ul>
+  <p><a href="../">All 20 cities</a> · <a href="../../">Washington, DC</a></p>
+</div></section>
+<div id="tip" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3-hierarchy@3.1.2/dist/d3-hierarchy.min.js"></script>
+<script src="tree.js"></script><script src="../compare.js"></script><script src="../../explore.js"></script><script src="../compare-view.js"></script>
+<script>
+{const $=i=>document.getElementById(i),t=$('tip');
+explorer({pop:CITY.pop,onmove:id=>{const h='#'+id.toLowerCase();if(location.hash!==h&&(id!=='everything'||location.hash))location.hash=h}});
+compareView(CITY.slug,'../');
+if($('rev')){const s=CITY.revenue.reduce((a,x)=>a+x[1],0),m=Math.max(...CITY.revenue.map(x=>x[1]));CITY.revenue.sort((a,b)=>b[1]-a[1]).forEach(([n,v])=>{const li=document.createElement('li'),a=document.createElement('a'),q=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e},i=q('i','');i.style.width=100*v/m+'%';a.append(q('span',n),i,q('b',(100*v/s).toFixed(100*v/s<10?1:0)+'%'));li.append(a);$('rev').append(li)})}}
+</script>
+</body>
+</html>

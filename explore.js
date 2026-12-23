@@ -1,6 +1,6 @@
 /* The zoomable chocolate bar: click a piece to break it open. Data: tree.js (TREE). Layout: d3-hierarchy's treemap. */
 function explorer({pop, onmove}){
-  const $=i=>document.getElementById(i),box=$('map'),TOTAL=TREE.v,still=matchMedia('(prefers-reduced-motion: reduce)');
+  const $=i=>document.getElementById(i),box=$('map'),TOTAL=TREE.v,YR=TREE.years||[2024,2025,2026,2027],PLAN=TREE.plan||[2026,2027],still=matchMedia('(prefers-reduced-motion: reduce)');
   const all=new Map(),usd=v=>(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
   const money=v=>{const a=Math.abs(v),s=v<0?'−':'';return s+(a>=999950?'$'+(a/1e6).toFixed(a>=1e7?1:2)+' billion':a>=1e4?'$'+Math.round(a/1e3)+' million':a>=1e3?'$'+(a/1e3).toFixed(1)+' million':usd(a*1e3))};
   const share=(v,t)=>{const p=100*v/t;return p>=99.95?'100%':p>=10?p.toFixed(0)+'%':p>=.1?p.toFixed(1)+'%':'under 0.1%'};
@@ -85,14 +85,14 @@ function explorer({pop, onmove}){
   function panel(x){const P=$('about'),n=x.base||x;P.textContent='';P.style.setProperty('--c',color(n));const up=parent(n);
     P.append(el('h3','',n.n));if(n.d)P.append(el('p','',n.d));
     P.append(el('p','big',money(n.v)));
-    if(up&&n.v>0){P.append(squares(n,up.base||up));const c=el('p','small cap');c.append(el('b','',share(n.v,up.v)),` of ${up===TREE?'everything the city spent':up.n}`);P.append(c)}
+    if(up&&n.v>0){P.append(squares(n,up.base||up));const c=el('p','small cap');c.append(el('b','',share(n.v,up.v)),` of ${up===TREE?(TREE.what||'everything the city spent'):up.n}`);P.append(c)}
     const per=100*n.v/TOTAL,T=el('dl','tiles'),tile=(v,t)=>{const d=el('div');d.append(el('dt','',t),el('dd','',v));T.append(d)};
     if(n.v>0){tile(n.v*1e3/pop>=1?usd(n.v*1e3/pop):'under $1','per resident');
-      if(up)tile(per>=1?'$'+per.toFixed(per>=10?0:2):per>=.01?Math.round(per*100)+'¢':'under 1¢','of every $100 the city spent')}
+      if(up)tile(per>=1?'$'+per.toFixed(per>=10?0:2):per>=.01?Math.round(per*100)+'¢':'under 1¢','of every $100 '+(TREE.per||'the city spent'))}
     if(n.e)tile(n.e.toLocaleString('en-US'),'full-time jobs');if(T.children.length)P.append(T);
-    if(n.y){const d=el('div','strip');d.append(el('h4','','Year by year'));const m=Math.max(...n.y,1),t=el('div','years');
-      n.y.forEach((v,i)=>{const c=el('div'),b=el('i');b.style.height=Math.max(2,64*v/m)+'px';if(i>1)b.className='plan';c.append(el('span','',v>=1e6?(v/1e6).toFixed(2)+'B':v>=1e4?Math.round(v/1e3)+'M':v>=100?(v/1e3).toFixed(1)+'M':v+'K'),b,el('small','',[2024,2025,2026,2027][i]));t.append(c)});
-      d.append(t,el('p','soft small','2026 and 2027 are approved budgets, not actual spending.'+(n.o?'':' The city sometimes moves costs between lines, so a jump can be bookkeeping.')));P.append(d)}
+    if(n.y){const d=el('div','strip');d.append(el('h4','','Year by year'));const m=Math.max(...n.y,1),t=el('div','years');t.style.gridTemplateColumns=`repeat(${n.y.length},1fr)`;
+      n.y.forEach((v,i)=>{const c=el('div'),b=el('i');b.style.height=Math.max(2,64*v/m)+'px';if(PLAN.includes(YR[i]))b.className='plan';c.append(el('span','',v>=1e6?(v/1e6).toFixed(2)+'B':v>=1e4?Math.round(v/1e3)+'M':v>=100?(v/1e3).toFixed(1)+'M':v+'K'),b,el('small','',YR[i]));t.append(c)});
+      d.append(t,el('p','soft small',(TREE.yearnote||'2026 and 2027 are approved budgets, not actual spending.')+(n.o?'':' The city sometimes moves costs between lines, so a jump can be bookkeeping.')));P.append(d)}
     const F=(names,v)=>names.map((x,i)=>[x,v[i]]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
     if(n.f){const p=F(['City taxes and fees','Federal money','Private grants'],n.f);if(p.length)P.append(strip('Who paid',p,p.reduce((s,x)=>s+x[1],0)))}
     if(n.c){const p=n.c.filter(c=>c[2]>0).map(c=>[COSTS[c[0]][0],c[2]]);if(p.length>1&&x.kind!=='buy')P.append(strip('What it bought',p,p.reduce((s,x)=>s+x[1],0)))}
@@ -101,9 +101,9 @@ function explorer({pop, onmove}){
     if(n.w)P.append(el('p','soft small',n.w));
     let A=n;while(A&&!A.o)A=A.base||A.up;const tips=n.h||(A&&A.h);if(tips){P.append(el('h4','',up?'Worth a look':'Good places to start'));const u=el('ul','facts');tips.forEach(([id,t])=>{const li=el('li'),b=el('button','',t),k=all.get(id.toLowerCase());b.type='button';b.style.setProperty('--c',color(k));b.onclick=()=>go(k);li.append(b);u.append(li)});P.append(u)}
     if(n.g)P.append(el('p','soft small',`The budget chapter lists ${money(n.g)} for this agency, slightly more than the audited total. The pieces inside use the chapter’s figures.`));
-    let a=n;while(a&&!a.u)a=a.base||a.up;if(a){const p=el('p','small'),l=el('a','',a===n?'Read the city’s budget chapter (PDF)':`Read the budget chapter for ${a.n} (PDF)`);l.href=a.u;p.append(l);P.append(p)}
+    let a=n;while(a&&!a.u)a=a.base||a.up;if(a){const p=el('p','small'),l=el('a','',TREE.link||(a===n?'Read the city’s budget chapter (PDF)':`Read the budget chapter for ${a.n} (PDF)`));l.href=a.u;p.append(l);P.append(p)}
     /* ranked list: the same pieces, readable without the chart */
-    const O=$('inside');O.textContent='';const src=x.show?x:at,k=src.more?src.k:(src.k||[]);$('insideh').textContent=src===TREE?'All eight kinds of spending':`Everything in “${src.n}”`;
+    const O=$('inside');O.textContent='';const src=x.show?x:at,k=src.more?src.k:(src.k||[]);$('insideh').textContent=src===TREE?'Every kind of spending':`Everything in “${src.n}”`;
     const mx=Math.max(...k.map(x=>x.v),1);[...k].sort((a,b)=>b.v-a.v).forEach(x=>{const li=el('li'),b=el('button');b.type='button';b.style.setProperty('--c',color(x));if(x===pick)b.setAttribute('aria-current','true');
       const bar=el('i');bar.style.width=Math.max(0,100*x.v/mx)+'%';b.append(el('span','',x.n),el('b','',money(x.v)),bar);b.onclick=()=>{go(x);if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:'start',behavior:still.matches?'auto':'smooth'})};li.append(b);O.append(li)});
     if(k.some(x=>x.v<0))O.append(el('li','soft small note','Negative amounts are corrections or refunds. They can’t be drawn as pieces.'))}
@@ -119,7 +119,7 @@ function explorer({pop, onmove}){
   find.oninput=()=>{const q=find.value.trim().toLowerCase().split(/\s+/).filter(Boolean);hits.textContent='';if(!q.length||q.join('').length<2)return hits.hidden=true;
     const r=pool.map(n=>{const s=(n.n+' '+(n.o||'')).toLowerCase(),d=(n.d||'').toLowerCase();return q.every(w=>s.includes(w))?[2,n]:q.every(w=>s.includes(w)||d.includes(w))?[1,n]:null}).filter(Boolean).sort((a,b)=>b[0]-a[0]||b[1].v-a[1].v).slice(0,8);
     r.forEach(([,n])=>{const li=el('li'),b=el('button');b.type='button';b.append(el('span','',n.n),el('small','',path(n).slice(1,-1).filter(x=>!x.more).map(x=>x.n).join(' › ')||'Kind of spending'),el('b','',money(n.v)));b.onclick=()=>{hits.hidden=true;find.value='';go(n)};li.append(b);hits.append(li)});
-    if(!r.length)hits.append(el('li','none','Nothing by that name. Try “police”, “Medicaid” or “trash”.'));hits.hidden=false};
+    if(!r.length)hits.append(el('li','none','Nothing by that name. Try “police”, “parks” or “trash”.'));hits.hidden=false};
   find.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();hits.querySelector('button')?.click()}if(e.key==='Escape')hits.hidden=true;if(e.key==='ArrowDown'){e.preventDefault();hits.querySelector('button')?.focus()}};
   hits.onkeydown=e=>{const b=[...hits.querySelectorAll('button')],i=b.indexOf(document.activeElement);if(e.key==='ArrowDown'){e.preventDefault();b[i+1]?.focus()}if(e.key==='ArrowUp'){e.preventDefault();(b[i-1]||find).focus()}if(e.key==='Escape'){hits.hidden=true;find.focus()}};
   document.addEventListener('pointerdown',e=>{if(!e.target.closest('.search'))hits.hidden=true});

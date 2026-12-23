@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow the Chocolate: 20 biggest US cities</title>
+<meta name="description" content="The budgets of the 20 biggest US cities, drawn as chocolate bars you can break open.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="cocoa"><div>
+  <p class="brand">Follow the Chocolate</p>
+  <div class="lead"><h1>See where America’s 20 biggest cities put their money</h1><p>Each city’s budget is a bar of chocolate. Bigger pieces cost more. Pick a city, then click its pieces to break them open.</p></div>
+  <ul class="cards" id="cards"></ul>
+  <p class="soft" style="margin-top:28px">This started with <a href="../">Washington, DC</a>, which ranks 22nd by population and goes back 30 years.</p>
+</div></header>
+<section><div>
+  <h2>Same service, different price</h2>
+  <p>Dollars per resident, from one Census Bureau survey that sorts every city the same way. Pick a service to compare.</p>
+  <div style="max-width:340px;margin-bottom:22px"><label for="fn">Pick a service</label><select id="fn"></select></div>
+  <ul class="cmp" id="cmp"></ul>
+  <p class="small soft" style="margin-top:16px" id="cmpn"></p>
+</div></section>
+<section class="cocoa"><div>
+  <h2>Why the totals are so far apart</h2>
+  <p>City governments don’t all do the same jobs. Some run the schools, the electric company or a hospital. In others, a county, the state or a separate agency does that work, and it never appears in the city’s budget. A bigger number doesn’t mean a city wastes more.</p>
+  <p>Cities also draw up budgets differently. The charts use each city’s own numbers, so compare pieces within a city there. To compare one city with another, use the Census figures above.</p>
+  <p class="small soft">Cities are ranked by the Census Bureau’s July 2025 population estimates.</p>
+</div></section>
+<script src="https://cdn.jsdelivr.net/npm/d3-hierarchy@3.1.2/dist/d3-hierarchy.min.js"></script>
+<script src="hub.js"></script><script src="compare.js"></script><script src="compare-view.js"></script>
+<script>
+HUB.forEach((c,r)=>{const li=document.createElement('li'),a=document.createElement('a'),m=document.createElement('div'),b=document.createElement('b'),s=document.createElement('span');a.href=c.s+'/';m.className='mini';
+  b.textContent=c.n;const t=c.v>=999950?'$'+(c.v/1e6).toFixed(c.v>=1e7?1:2)+' billion':'$'+Math.round(c.v/1e3)+' million';s.textContent=`${t} ${c.b==='adopted'?'budget':'spent'}, ${c.y}`;a.append(m,b,s);li.append(a);document.getElementById('cards').append(li);c.m=m});
+const draw=()=>HUB.forEach(c=>{c.m.textContent='';if(!window.d3)return;const t=d3.hierarchy({k:c.k.map(([i,v])=>({i,v}))},d=>d.k).sum(d=>d.v||0).sort((a,b)=>b.value-a.value);d3.treemap().size([c.m.clientWidth,150]).padding(1.5).round(true)(t).leaves().forEach(l=>{const e=document.createElement('i');Object.assign(e.style,{left:l.x0+'px',top:l.y0+'px',width:l.x1-l.x0+'px',height:l.y1-l.y0+'px',background:PAL[l.data.i]});c.m.append(e)})});
+draw();addEventListener('resize',draw);compareView(null,'');
+</script>
+</body>
+</html>

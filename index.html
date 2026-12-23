@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Follow the Chocolate</title>
+<meta name="claude:search" content="An interactive look at 30 years of Washington, DC's city budget, 1995 to 2025. Two chocolate bars of 100 squares show where each $100 of spending went in any two years you pick, with trend charts by category, tax sources, a tax bill splitter, debt, police and school figures, and questions to ask. Also: DC budget explorer, municipal spending dashboard, where do my taxes go.">
+<meta name="description" content="30 years of Washington, DC's budget in plain English, from the city's own audited reports.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d08);--ink:light-dark(#2a140d,#f8ece6);--soft:light-dark(#6d5148,#c9aea3);--rule:light-dark(#e5d9d4,#46291f);--hot:light-dark(#c2164f,#ff6f9c);--cocoa:#2a140d;
+--human:#338ced;--schools:#e76624;--safety:#00a888;--admin:#d28e05;--debt:#e24d8b;--works:#0aac23;--econ:#9887ef}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big,.brand{font-family:"Lilita One","Arial Black",sans-serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,52px);margin:0 0 16px}
+h2{font-size:clamp(28px,3.6vw,40px);margin:0 0 12px}
+h3{font-size:17px;margin:0;line-height:1.3}
+p{margin:0 0 14px;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+section,header,footer{padding:clamp(36px,5vw,68px) max(5vw,16px)}
+section>div,header>div,footer>div{max-width:1240px;margin:auto}
+.cocoa{background:var(--cocoa);color:#fdf3ee;--soft:#d8bfb4;--rule:#5a392d;--ink:#fdf3ee;--hot:#ff8fb1;color-scheme:dark}
+.pink{background:#b51248;color:#fff}
+.soft{color:var(--soft)}.small{font-size:14px}
+.brand{font-size:24px;margin:0 0 28px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+.bars{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.5vw,32px)}
+.bars label{display:block;font-size:14px;margin-bottom:8px;color:var(--soft)}
+select,input{font:600 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:inherit;width:100%}
+option{color:#2a140d;background:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.bar{display:grid;grid-template-rows:repeat(10,1fr);grid-auto-flow:column;grid-auto-columns:1fr;aspect-ratio:1;gap:2px;padding:8px;background:#170a06;border-radius:10px}
+.bar i{border-radius:3px;box-shadow:inset 0 2px 0 #ffffff45,inset 0 -3px 0 #00000038}
+.bars .big{font-size:clamp(22px,3.2vw,34px);margin:10px 0 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--rule);text-align:right;vertical-align:top}
+th:first-child,td:first-child{text-align:left;padding-left:0}th{font-size:14px;color:var(--soft);font-weight:600}
+td small{display:block;color:var(--soft);font-size:13px;line-height:1.35}
+.dot{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+button{font:600 15px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--rule);background:transparent;color:inherit;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.multi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:32px 28px}
+.multi svg{display:block;width:100%;height:150px;margin-top:6px;touch-action:pan-y}
+.multi p{font-size:14px;color:var(--soft);margin:4px 0 0}
+svg text{font:600 13px Figtree,system-ui,sans-serif;fill:var(--ink)}svg .t{fill:var(--soft);font-weight:400}
+.pace{display:grid;gap:16px;margin:24px 0}
+.pace .row{display:grid;grid-template-columns:190px minmax(0,1fr) 110px;gap:14px;align-items:center}
+.track{position:relative;height:26px}.track b{position:absolute;inset:0 auto 0 0;background:var(--hot);border-radius:0 4px 4px 0}
+.track u{position:absolute;inset:0 auto 0 0;background:light-dark(#4a271b,#b98a78);border-radius:0;border-right:2px solid var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+.pink input{max-width:240px;border-color:#fff;font-size:22px}.pink table{--rule:#ffffff55}.pink td{font-weight:600}
+ol{padding-left:22px;margin:0}li{margin-bottom:16px;max-width:66ch}
+details{margin-top:20px}summary{cursor:pointer;font-weight:700;min-height:44px;padding-top:10px}
+.scroll{overflow-x:auto}.scroll table{min-width:820px;font-size:14px}
+#tip{position:fixed;pointer-events:none;background:#2a140d;color:#fff;border:1px solid #7a5546;border-radius:8px;padding:6px 10px;font-size:14px;z-index:9;opacity:0;white-space:pre-line}
+@media(max-width:860px){.hero,.split{grid-template-columns:minmax(0,1fr)}.pace .row{grid-template-columns:minmax(0,1fr) auto}.pace .track{grid-column:1/-1;order:3}}
+@media(max-width:560px){th,td{padding:9px 4px;font-size:14px}}
+</style>
+</head>
+<body>
+<header class="cocoa"><div>
+  <p class="brand">Follow the Chocolate</p>
+  <div class="hero">
+    <div>
+      <h1>DC spends $28,180 a year per resident. In 1995 it was $15,511.</h1>
+      <p>Both figures are in 2025 dollars, so that is after inflation. Older reports covered fewer funds, so part of the rise is bookkeeping. On today’s accounting, which starts in 2002, it went from $17,307 to $28,180, up 63%.</p>
+      <p>Each square in these bars is $1 of every $100 the city spent running itself. Pick any two years and compare.</p>
+      <p class="small soft">Source: the city’s audited annual reports, fiscal years 1995 to 2025. DC does the work of a city, a county and a state, so its totals look large next to an ordinary city’s.</p>
+    </div>
+    <div>
+      <div class="bars">
+        <div><label for="from">Then</label><select id="from"></select><div class="bar" id="barA" role="img" style="margin-top:12px"></div><p class="big" id="totA"></p><p class="small soft" id="popA"></p></div>
+        <div><label for="to">Now</label><select id="to"></select><div class="bar" id="barB" role="img" style="margin-top:12px"></div><p class="big" id="totB"></p><p class="small soft" id="popB"></p></div>
+      </div>
+    </div>
+  </div>
+  <table style="margin-top:20px"><thead><tr><th>Where it went</th><th id="hA"></th><th id="hB"></th><th>Change per resident, after inflation</th></tr></thead><tbody id="cmp"></tbody></table>
+  <p class="small soft" style="margin-top:14px" id="cmpnote"></p>
+</div></header>
+
+<section><div>
+  <h2>Every category, every year</h2>
+  <p>Accounting rules changed in 2002 (the dashed line) and brought more funds into the totals. Compare years on the same side of the line when you can.</p>
+  <div class="seg" id="metric" role="group" aria-label="Measure">
+    <button data-m="real" aria-pressed="true">Per resident, 2025 dollars</button><button data-m="share" aria-pressed="false">Share of spending</button><button data-m="total" aria-pressed="false">Total, as reported</button>
+  </div>
+  <div class="multi" id="cats"></div>
+</div></section>
+
+<section class="cocoa"><div>
+  <h2>Spending outran prices and population by $7.5 billion a year</h2>
+  <p>This starts in 2002, when today’s accounting began. The brown part of each bar is what 2025 spending would be if it had only kept up with inflation and new residents. The pink part is everything above that.</p>
+  <div class="key"><span><span class="dot" style="background:#b98a78"></span>2002 level, grown with prices and population</span><span><span class="dot" style="background:#ff8fb1"></span>Growth beyond that</span></div>
+  <div class="pace" id="pace"></div>
+  <p>That extra money is not proof of waste. Federal funds account for about $1.6 billion of growth beyond the same yardstick, and some of the rest is services residents asked for. It is the amount someone should be able to explain.</p>
+</div></section>
+
+<section><div>
+  <h2>Where the money comes from</h2>
+  <p>Share of all revenue. Taxes cover a bit more than half of it. In 2025, 31% came from the federal government.</p>
+  <div class="multi" id="revs"></div>
+</div></section>
+
+<section class="pink"><div class="split">
+  <div>
+    <h2>Split your own tax bill</h2>
+    <p>Enter what you paid DC last year in income and property tax. This divides it the way the city divided its spending in 2025.</p>
+    <label for="bill">Your DC taxes, in dollars</label><br>
+    <input id="bill" inputmode="numeric" value="10000" autocomplete="off">
+    <p class="small" style="margin-top:14px">Taxes, federal funds and fees are pooled here, so treat this as a guide. Federal money pays for much of human services, so your own taxes likely lean more toward the other lines.</p>
+  </div>
+  <table aria-label="Your tax bill by category"><tbody id="split"></tbody></table>
+</div></section>
+
+<section><div>
+  <h2>What did the money buy?</h2>
+  <p>Budgets show what went in. These are some of the few long-running counts the city and federal government publish of what came out.</p>
+  <div class="multi" id="outs"></div>
+</div></section>
+
+<section class="cocoa"><div class="split">
+  <div>
+    <h2>What this can’t show you</h2>
+    <p>Fraud. A DC tax office manager issued 226 fake property tax refunds worth more than $48.1 million before being caught in 2007. She was <a href="https://www.fbi.gov/washingtondc/press-releases/2009/wfo063009.htm">sentenced to 17½ years</a>.</p>
+    <p>That entire theft, over many years, equals about a quarter of one percent of what the city now spends in a single year. In a table like this one it would vanish into rounding.</p>
+    <p>Totals can show drift. Finding fraud takes individual payments, contracts and invoices.</p>
+  </div>
+  <div>
+    <h2>Questions worth asking</h2>
+    <ol>
+      <li>Governmental direction and support has more than doubled per resident since 2002, after inflation. Which offices grew, and what moved into this line?</li>
+      <li>Since 2007 public safety spending is up 18% after inflation, while the number of police officers is down 18%. Where did the difference go?</li>
+      <li>Debt payments take $8.31 of every $100, up from $5.91 in 2002. What did the borrowing build, and when does it get paid off?</li>
+      <li>DC spent about $10,800 more per pupil than the national average in 2020–21. What has that bought in results?</li>
+      <li>Regular revenue fell short of total spending, including construction, in every year since 2002. In 2025 the gap was $2.4 billion, covered mostly by borrowing. Is that the plan?</li>
+    </ol>
+  </div>
+</div></section>
+
+<section><div>
+  <h2>How this was made</h2>
+  <div class="split">
+    <div>
+      <p><b>What counts as spending.</b> Day-to-day spending plus debt payments, for all governmental funds. Construction and other capital outlay ($2.1 billion in 2025) is left out of the bars because the older tables don’t report it the same way.</p>
+      <p><b>1995 to 2001.</b> These years cover the General Fund, which then included federal grants. Agencies run by court-appointed receivers are counted under human services, and the transit subsidy under roads, trash and transit. A non-cash entry for future employee benefits is left out.</p>
+      <p><b>Public safety in the late 1990s.</b> A <a href="https://en.wikipedia.org/wiki/National_Capital_Revitalization_and_Self-Government_Improvement_Act_of_1997">1997 federal law</a> moved funding for DC’s courts, prisons and some pensions to the federal government. Much of the drop in public safety is that handoff.</p>
+      <p><b>2022.</b> Governmental direction spikes in 2022, the year the city first recorded long-term leases as debt under new accounting rules ($1.2 billion). Read that year with care.</p>
+    </div>
+    <div>
+      <p><b>Checks.</b> Every year’s categories were added up and matched to the total printed in the city’s own report. The 1995 to 2006 tables were read from scanned pages, so the check matters most there.</p>
+      <p><b>Inflation and population.</b> Consumer Price Index averaged over each fiscal year (October to September), and Census population estimates. The estimate falls by 37,000 between 2019 and 2020, partly because the 2020 count reset it, which nudges per-resident figures up from 2020 on.</p>
+      <p><b>Sources.</b> DC Office of the Chief Financial Officer: <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/ocfo4.pdf">2001</a>, <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/ocfo_cafr_2010.pdf">2010</a>, <a href="https://cfo.dc.gov/sites/default/files/dc/sites/ocfo/publication/attachments/FY%202016%20DC%20CAFR.pdf">2016</a> and <a href="https://cfo.dc.gov/page/annual-comprehensive-financial-report-2025">2025</a> reports. Schools: <a href="https://nces.ed.gov/programs/digest/d23/tables/dt23_236.65.asp">NCES Digest, table 236.65</a>. Population and prices: Census Bureau and BLS.</p>
+      <p><b>The name.</b> A nod to “follow the money” and to Chocolate City, the name Black Washingtonians gave their hometown. This is an independent project, not a DC government site. The idea came from a post by <a href="https://x.com/simonsarris">Simon Sarris</a>.</p>
+    </div>
+  </div>
+  <details><summary>All the numbers, year by year (millions of dollars, as reported)</summary><div class="scroll"><table id="all"></table></div></details>
+</div></section>
+<div id="tip" role="status"></div>
+
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),D=DATA,Y=D.years,N=Y.length,last=N-1;
+const CATS=[['human','Human services','Medicaid, welfare, child and mental health services'],['schools','Schools','Public and charter schools, the city university, libraries'],['safety','Public safety','Police, fire, ambulances, jail'],['admin','Running the government','Reported as “governmental direction and support”'],['debt','Debt payments','Principal and interest'],['works','Roads, trash and transit','Includes the Metro subsidy'],['econ','Economic development','Housing, business and regulation']];
+const REVS=[['income','Income taxes','People and businesses'],['property','Property taxes','Mostly real estate'],['sales','Sales taxes','Includes alcohol, cigarettes and hotels'],['othertax','Other taxes','Utilities, deeds, estates and more'],['federal','Federal money','Grants and direct payments'],['fees','Fees, fines and other','Includes interest and licenses']];
+const total=Y.map((_,i)=>CATS.reduce((s,[k])=>s+D.spend[k][i],0)),revT=Y.map((_,i)=>REVS.reduce((s,[k])=>s+D.revenue[k][i],0));
+const infl=i=>D.cpi[last]/D.cpi[i],real=(v,i)=>v*1000/D.pop[i]*infl(i);
+const usd=v=>'$'+Math.round(v).toLocaleString('en-US'),pct=v=>v.toFixed(1)+'%',bn=v=>'$'+(v/1e6).toFixed(1)+' billion',mb=v=>v>=1e6?'$'+(v/1e6).toFixed(1)+'B':'$'+Math.round(v/1e3)+'M',num=v=>Math.round(v).toLocaleString('en-US');
+const S={from:0,to:last,m:'real',bill:'10000'};
+
+/* chocolate bars: 100 squares, largest remainder rounding */
+function squares(i){const s=CATS.map(([k])=>100*D.spend[k][i]/total[i]),f=s.map(Math.floor);let left=100-f.reduce((a,b)=>a+b);
+  s.map((v,j)=>[v-f[j],j]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(([,j])=>f[j]++);return f}
+function bar(el,i){const f=squares(i);el.innerHTML=CATS.map(([k,n],j)=>`<i style="background:var(--${k})" data-t="${n}: ${pct(100*D.spend[k][i]/total[i])} in ${Y[i]}"></i>`.repeat(f[j])).join('');
+  el.setAttribute('aria-label',`Of every $100 in ${Y[i]}: `+CATS.map(([,n],j)=>`${n} $${f[j]}`).join(', '))}
+function compare(){const a=S.from,b=S.to;
+  for(const [x,i] of [['A',a],['B',b]]){bar($('bar'+x),i);$('tot'+x).textContent=bn(total[i]);$('pop'+x).textContent=`as reported that year, or ${usd(real(total[i],i))} per resident in 2025 dollars`;$('h'+x).textContent=Y[i]}
+  $('cmp').innerHTML=CATS.map(([k,n,d])=>{const v=D.spend[k],ra=real(v[a],a),rb=real(v[b],b),g=100*(rb/ra-1);
+    return `<tr><td><span class="dot" style="background:var(--${k})"></span><b>${n}</b><small>${d}</small></td><td>${pct(100*v[a]/total[a])}<small>${usd(ra)}</small></td><td>${pct(100*v[b]/total[b])}<small>${usd(rb)}</small></td><td><b>${g>=0?'+':'−'}${Math.abs(g).toFixed(0)}%</b></td></tr>`}).join('');
+  $('cmpnote').textContent='Percentages are shares of spending. Dollars are per resident, in 2025 dollars.'+((a<7)!==(b<7)?' These two years fall on either side of the 2002 accounting change, so part of the difference is bookkeeping.':'')}
+for(const id of ['from','to']){$(id).innerHTML=Y.map((y,i)=>`<option value="${i}">${y}</option>`).join('');$(id).value=S[id];$(id).onchange=e=>{S[id]=+e.target.value;save();compare()}}
+
+/* small line charts */
+const charts=[];
+function chart(box,title,note,years,lines,fmt,mark){const d=document.createElement('div');d.innerHTML=`<h3>${title}</h3><p>${note}</p><svg role="img" aria-label="${title}: ${fmt(lines[0].v[0])} in ${years[0]}, ${fmt(lines[0].v.at(-1))} in ${years.at(-1)}"></svg>`;box.append(d);
+  const c={svg:d.querySelector('svg'),years,lines,fmt,mark};charts.push(c);ro.observe(c.svg);
+  c.svg.onpointermove=e=>{const r=c.svg.getBoundingClientRect(),x=c.x0+(e.clientX-r.left-8)/(r.width-16)*(c.x1-c.x0);let j=0;years.forEach((y,i)=>{if(Math.abs(y-x)<Math.abs(years[j]-x))j=i});
+    c.svg.querySelectorAll('.h').forEach((h,q)=>{h.setAttribute('cx',c.X(years[j]));h.setAttribute('cy',c.Y(lines[q].v[j]));h.style.opacity=1});
+    tip(years[j]+'\n'+lines.map(l=>(l.n?l.n+' ':'')+fmt(l.v[j])).join('\n'),e)};
+  c.svg.onpointerleave=()=>{c.svg.querySelectorAll('.h').forEach(h=>h.style.opacity=0);$('tip').style.opacity=0}}
+function draw(c){const w=c.svg.clientWidth,h=150,{years,lines,fmt}=c;if(!w)return;c.x0=years[0];c.x1=years.at(-1);
+  const mx=Math.max(...lines.flatMap(l=>l.v))*1.06;c.X=y=>8+(y-c.x0)/(c.x1-c.x0)*(w-16);c.Y=v=>124-v/mx*96;
+  let o=`<path d="M8 124H${w-8}" stroke="var(--rule)"/>`;
+  if(c.mark)o+=`<path d="M${c.X(2001.5)} 26V124" stroke="var(--soft)" stroke-dasharray="3 4"/>`;
+  lines.forEach((l,q)=>{const p=years.map((y,i)=>(i&&y-years[i-1]>1&&!l.solid?'L':i?'L':'M')+c.X(y).toFixed(1)+' '+c.Y(l.v[i]).toFixed(1)).join(''),col=q?'var(--soft)':'var(--hot)';
+    o+=`<path d="${p}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${c.X(c.x1)}" cy="${c.Y(l.v.at(-1))}" r="4" fill="${col}"/>`;
+    const near=f=>l.v.filter((_,i)=>f(c.X(years[i]))).map(c.Y),ext=q?Math.max:Math.min,up=q?18:-10,a=ext(...near(x=>x<66)),b=ext(...near(x=>x>w-(l.n?90:66)));
+    o+=`<text x="8" y="${Math.max(13,a+up)}">${fmt(l.v[0])}</text><text x="${w-8}" y="${Math.max(13,b+up)}" text-anchor="end">${l.n?l.n+' ':''}${fmt(l.v.at(-1))}</text><circle class="h" r="5" fill="${col}" stroke="var(--bg)" stroke-width="2" style="opacity:0"/>`});
+  o+=`<text class="t" x="8" y="142">${c.x0}</text><text class="t" x="${w-8}" y="142" text-anchor="end">${c.x1}</text>`;c.svg.innerHTML=o}
+const ro=new ResizeObserver(es=>es.forEach(e=>{const c=charts.find(c=>c.svg===e.target);if(c)draw(c)}));
+function tip(t,e){const T=$('tip');T.textContent=t;T.style.opacity=1;const w=T.offsetWidth;T.style.left=Math.max(4,Math.min(innerWidth-w-4,e.clientX+14))+'px';T.style.top=Math.max(4,e.clientY-T.offsetHeight-12)+'px'}
+for(const b of ['barA','barB']){$(b).onpointermove=e=>e.target.dataset.t?tip(e.target.dataset.t,e):0;$(b).onpointerleave=()=>$('tip').style.opacity=0}
+
+function cats(){charts.filter(c=>$('cats').contains(c.svg)).forEach(c=>{ro.unobserve(c.svg);charts.splice(charts.indexOf(c),1)});$('cats').innerHTML='';
+  const f={real:[(v,i)=>real(v,i),usd],share:[(v,i)=>100*v/total[i],pct],total:[v=>v,mb]}[S.m];
+  CATS.forEach(([k,n,d])=>chart($('cats'),n,d,Y,[{v:D.spend[k].map(f[0])}],f[1],true));chart($('cats'),S.m==='share'?'All spending per resident':'All spending',S.m==='share'?'In 2025 dollars':'All seven categories together',Y,[{v:total.map(S.m==='share'?real:f[0])}],S.m==='share'?usd:f[1],true);
+  document.querySelectorAll('#metric button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m))}
+$('metric').onclick=e=>{const m=e.target.dataset.m;if(m){S.m=m;save();cats()}};
+
+/* 2002 to 2025 against prices and population */
+{const b=7,g=infl(b)*D.pop[last]/D.pop[b],mx=Math.max(...CATS.map(([k])=>D.spend[k][last]));
+$('pace').innerHTML=CATS.map(([k,n])=>{const now=D.spend[k][last],kept=D.spend[k][b]*g;return `<div class="row"><b>${n}</b><div class="track" title="${n}: ${mb(now)} in 2025; ${mb(kept)} if it had kept pace"><b style="width:${100*now/mx}%"></b><u style="width:${100*kept/mx}%"></u></div><span><b>+${mb(now-kept)}</b></span></div>`}).join('')}
+
+REVS.forEach(([k,n,d])=>chart($('revs'),n,d,Y,[{v:D.revenue[k].map((v,i)=>100*v/revT[i])}],pct,true));
+
+function bill(){const v=parseFloat(S.bill.replace(/[^0-9.]/g,''))||0;$('split').innerHTML=CATS.map(([k,n])=>`<tr><td>${n}</td><td>${usd(v*D.spend[k][last]/total[last])}</td></tr>`).join('')}
+$('bill').oninput=e=>{S.bill=e.target.value;save();bill()};
+
+{const o=D.outputs,p=D.pupil,ix=y=>y-1995,add=(...a)=>chart($('outs'),...a);
+add('Spending per pupil','DC against the US average, 2025 dollars. Data for 2001 to 2006 is not in the table.',p.years,[{n:'DC',v:p.dc.map((v,i)=>v*infl(ix(p.years[i])))},{n:'US',v:p.us.map((v,i)=>v*infl(ix(p.years[i])))}],usd);
+add('Police officers','Sworn count reported by the police department',o.years,[{v:o.police_officers}],num);
+add('Crime index offenses','Reported each year by the police department',o.years,[{v:o.crime_index_offenses}],num);
+add('City employees','Budgeted full-time equivalents. Residents grew 21% over the same years, city jobs 27%.',o.years,[{v:o.budgeted_employees}],num);
+add('Teachers in DC Public Schools','Charter schools not included',o.years,[{v:o.dcps_teachers}],num);
+add('Debt per resident','2025 dollars. From 2022 this also counts leases, about 10% of the 2025 total.',D.debt.years,[{v:D.debt.total_debt.map((v,i)=>real(v,ix(D.debt.years[i])))}],usd)}
+
+$('all').innerHTML='<thead><tr><th>Year</th>'+CATS.map(c=>`<th>${c[1]}</th>`).join('')+'<th>Total</th><th>Population</th></tr></thead><tbody>'+Y.map((y,i)=>`<tr><td>${y}</td>`+CATS.map(([k])=>`<td>${num(D.spend[k][i]/1e3)}</td>`).join('')+`<td><b>${num(total[i]/1e3)}</b></td><td>${num(D.pop[i])}</td></tr>`).reverse().join('')+'</tbody>';
+
+function save(){window.claude?.hot?.snapshot?.(()=>S)}
+function start(d){Object.assign(S,d||{});$('from').value=S.from;$('to').value=S.to;$('bill').value=S.bill;compare();cats();bill()}
+start();window.claude?.hot?.ready?.(d=>{if(d&&'from' in d)start(d)});
+}
+</script>
+</body>
+</html>
